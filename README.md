@@ -2,13 +2,20 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1701
-**Last updated:** 2026-11-28T12:16:16.790Z
+**Total packages tracked:** 1707
+**Last updated:** 2026-11-28T18:13:38.455Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [formchime/astro-backlist-lite](https://github.com/formchime/astro-backlist-lite) | 0 | Free MIT Astro 7 + Tailwind 4 website starter for a small press or self-publishi... |
+| [formchime/astro-symposium-site-lite](https://github.com/formchime/astro-symposium-site-lite) | 0 | Free MIT one-page Astro 7 + Tailwind 4 website starter for a single-day workshop... |
+| [formchime/astro-club-site-lite](https://github.com/formchime/astro-club-site-lite) | 0 | Free MIT Astro 7 + Tailwind 4 website starter for one amateur sports team: fixtu... |
+| [formchime/astro-extension-kit-lite](https://github.com/formchime/astro-extension-kit-lite) | 0 | Free MIT one-page Astro 7 + Tailwind 4 landing site starter for Chrome extension... |
+| [rhizomatics/hq-stats](https://github.com/rhizomatics/hq-stats) | 0 | Collect stats on downloads, clones, installs and page views for open source prod... |
+| [alessio-create/site-starter](https://github.com/alessio-create/site-starter) | 0 | Astro starter for local service businesses: one content file, SEO + AI-search re... |
+| [formchime/astro-lab-site-lite](https://github.com/formchime/astro-lab-site-lite) | 0 | Free MIT one-page Astro 7 + Tailwind 4 website starter for research labs, with p... |
 | [FXN-Holdings/XOCO-Themes](https://github.com/FXN-Holdings/XOCO-Themes) | 0 | All Xoco Astro themes in one repo (full history from the xoco-* repos) |
 | [shihabiiuc/juris-astro-theme](https://github.com/shihabiiuc/juris-astro-theme) | 0 | A modern, responsive Astro theme for law firms, attorneys, lawyers, and legal pr... |
 | [themesdev/ui](https://github.com/themesdev/ui) | 0 | Free shadcn/ui blocks, page templates and components, plus a native Astro kit. O... |
@@ -22,13 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [smallbench-labs/astro-backlist-lite](https://github.com/smallbench-labs/astro-backlist-lite) | 0 | Free MIT Astro 7 + Tailwind 4 website starter for a small press or self-publishi... |
 | [wasmerio/examples-astro-themes](https://github.com/wasmerio/examples-astro-themes) | 0 | Astro theme templates for Wasmer, split out of wasmerio/examples. Each theme poi... |
 | [nizamdesign/Aesthe-Astro-Theme](https://github.com/nizamdesign/Aesthe-Astro-Theme) | 0 |  |
-| [nizamdesign/Retirio-Astro-Theme](https://github.com/nizamdesign/Retirio-Astro-Theme) | 0 |  |
-| [nizamdesign/Forzia-Astro-Theme](https://github.com/nizamdesign/Forzia-Astro-Theme) | 0 |  |
-| [nizamdesign/Zerixs-Astro-Theme](https://github.com/nizamdesign/Zerixs-Astro-Theme) | 0 |  |
-| [nizamdesign/Nutivo-Astro-Theme](https://github.com/nizamdesign/Nutivo-Astro-Theme) | 0 |  |
-| [nizamdesign/Pixaly-Astro-Theme](https://github.com/nizamdesign/Pixaly-Astro-Theme) | 0 |  |
-| [nizamdesign/Meetzi-Astro-Theme](https://github.com/nizamdesign/Meetzi-Astro-Theme) | 0 |  |
-| [nizamdesign/Revo-Astro-Theme](https://github.com/nizamdesign/Revo-Astro-Theme) | 0 |  |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [H2Sxxa/astro-theme-matcha](https://github.com/H2Sxxa/astro-theme-matcha) | 2 | 2026-11-28 | A minimal Astro blog theme blending Material 3 Expressive mo... |
-| [hansmartensdev/Astro-Orbit](https://github.com/hansmartensdev/Astro-Orbit) | 3 | 2026-11-28 | A free portfolio and blog theme for Astro. A 3D droplet leav... |
-| [BryanHogan/astro-starter-template](https://github.com/BryanHogan/astro-starter-template) | 33 | 2026-11-28 | A modern, clean and bloat-free Astro starter template. Acces... |
-| [FXN-Holdings/XOCO-Themes](https://github.com/FXN-Holdings/XOCO-Themes) | 0 | 2026-11-28 | All Xoco Astro themes in one repo (full history from the xoc... |
-| [topleague/astrowindseven](https://github.com/topleague/astrowindseven) | 0 | 2026-11-28 | Brand new AstroWind Theme for TLT |
-| [shihabiiuc/juris-astro-theme](https://github.com/shihabiiuc/juris-astro-theme) | 0 | 2026-11-28 | A modern, responsive Astro theme for law firms, attorneys, l... |
-| [Evgenii-Zinner/astro-strict-csp](https://github.com/Evgenii-Zinner/astro-strict-csp) | 1 | 2026-11-28 | Zero-dependency Astro integration for strict Content Securit... |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-11-28 | Live preview for Payload CMS on server-rendered and static f... |
-| [arraypress/effects-astro](https://github.com/arraypress/effects-astro) | 1 | 2026-11-28 | WebGL, Canvas and CSS effects for Astro sites: shader backgr... |
-| [sisques-labs/sisques-labs-landing](https://github.com/sisques-labs/sisques-labs-landing) | 0 | 2026-11-28 | Landing page for Sisques Labs, a digital product studio. Bui... |
-| [shihabiiuc/beehives-honeybee-apiary](https://github.com/shihabiiuc/beehives-honeybee-apiary) | 0 | 2026-11-28 | A fast, free Astro e-commerce theme for apiaries and beekeep... |
-| [mcxiaochenn/Dusklight](https://github.com/mcxiaochenn/Dusklight) | 6 | 2026-11-28 | 基于 Astro 与 Svelte 的高饱和磨砂玻璃个人博客主题，配备寒蝉全圆体与 Maple Mono CN、1280... |
-| [smallbench-labs/astro-lab-site-lite](https://github.com/smallbench-labs/astro-lab-site-lite) | 0 | 2026-11-28 | Free MIT one-page Astro 7 + Tailwind 4 website starter for r... |
-| [smallbench-labs/astro-backlist-lite](https://github.com/smallbench-labs/astro-backlist-lite) | 0 | 2026-11-28 | Free MIT Astro 7 + Tailwind 4 website starter for a small pr... |
-| [smallbench-labs/astro-symposium-site-lite](https://github.com/smallbench-labs/astro-symposium-site-lite) | 0 | 2026-11-28 | Free MIT one-page Astro 7 + Tailwind 4 website starter for a... |
-| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-11-28 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
-| [themesdev/ui](https://github.com/themesdev/ui) | 0 | 2026-11-28 | Free shadcn/ui blocks, page templates and components, plus a... |
+| [antoniococan/blogcocan](https://github.com/antoniococan/blogcocan) | 0 | 2026-11-28 | Personal blog with Astro blog theme. |
+| [alessio-create/site-starter](https://github.com/alessio-create/site-starter) | 0 | 2026-11-28 | Astro starter for local service businesses: one content file... |
 | [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-11-28 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [casoon/astro-structured-data](https://github.com/casoon/astro-structured-data) | 2 | 2026-11-28 | Astro integration for automatic JSON-LD structured data gene... |
-| [hugo-vrijswijk/astro-headers-file](https://github.com/hugo-vrijswijk/astro-headers-file) | 2 | 2026-11-28 | Astro integration that uses existing configuration to write ... |
+| [yjl9903/unplugin-analytics](https://github.com/yjl9903/unplugin-analytics) | 6 | 2026-11-28 | Universal Analytics Engines Integration |
+| [IgnacioBarraza/kobo](https://github.com/IgnacioBarraza/kobo) | 0 | 2026-11-28 | Kobo is my brand new portfolio, created to reflect my identi... |
+| [topleague/astrowindseven](https://github.com/topleague/astrowindseven) | 0 | 2026-11-28 | Brand new AstroWind Theme for TLT |
+| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-11-28 | A personal blog built with Astro, based on the Fuwari theme ... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-11-28 | Live preview for Payload CMS on server-rendered and static f... |
+| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 209 | 2026-11-28 | Crisp, minimalistic personal blog theme built with Astro.js ... |
+| [bicho-fyi/bicho-astro](https://github.com/bicho-fyi/bicho-astro) | 0 | 2026-11-28 | Bicho integration for Astro: opt-in browser error capture an... |
+| [GeauxWeisbeck4/weisgarden](https://github.com/GeauxWeisbeck4/weisgarden) | 0 | 2026-11-28 | Digital garden for Andrew Weisbeck. Props to the `astro-them... |
+| [danny-englander/agentic-design-kits](https://github.com/danny-englander/agentic-design-kits) | 1 | 2026-11-28 | Design kits your AI agent can implement, for Astro and Tailw... |
+| [shihabiiuc/juris-astro-theme](https://github.com/shihabiiuc/juris-astro-theme) | 0 | 2026-11-28 | A modern, responsive Astro theme for law firms, attorneys, l... |
+| [nova1751/astro-butterfly](https://github.com/nova1751/astro-butterfly) | 1 | 2026-11-28 | A Butterfly-style blog theme for Astro — static, fast, acces... |
+| [honeok/hlog](https://github.com/honeok/hlog) | 0 | 2026-11-28 | 🐇 about me! |
+| [510208/sh-blog-next](https://github.com/510208/sh-blog-next) | 26 | 2026-11-28 | A simple, lightweight, Chinese-based personal blog template,... |
+| [vite-pwa/astro](https://github.com/vite-pwa/astro) | 322 | 2026-11-28 | Zero-config PWA Integration for Astro |
+| [cevdetch/astro-reels-template](https://github.com/cevdetch/astro-reels-template) | 0 | 2026-11-28 | A reels-style feed of short pieces for Astro: one per screen... |
+| [cevdetch/astro-minimal-template](https://github.com/cevdetch/astro-minimal-template) | 0 | 2026-11-28 | Minimal Astro starter with strictest TypeScript, typed SEO m... |
+| [cevdetch/favseed](https://github.com/cevdetch/favseed) | 0 | 2026-11-28 | One SVG in, an optimised favicon set out. CLI, Astro integra... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-28T18:13 | 7 | 1066 | 1707 |
 | 2026-11-28T12:16 | 6 | 1068 | 1701 |
 | 2026-11-28T06:19 | 5 | 1065 | 1695 |
 | 2026-11-28T00:31 | 10 | 1062 | 1693 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-11-27T00:32 | 3 | 1068 | 1673 |
 | 2026-11-26T18:15 | 2 | 1067 | 1670 |
 | 2026-11-26T12:18 | 3 | 1066 | 1669 |
-| 2026-11-26T06:21 | 0 | 1069 | 1666 |
 
 ---
 
