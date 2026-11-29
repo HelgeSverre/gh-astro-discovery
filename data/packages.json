@@ -2522,7 +2522,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-05-05T06:55:19Z",
     "updated_at": "2026-11-23T11:43:40Z",
-    "pushed_at": "2026-09-15T11:55:10Z",
+    "pushed_at": "2026-11-29T18:11:25Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "avgvstvs96/astro-fouc-killer": {
@@ -9540,7 +9540,7 @@
     "name": "kpab/astro-keel",
     "url": "https://github.com/kpab/astro-keel",
     "description": "Astro Keel — a minimal, neutral, and modern portfolio and blog theme for Astro 7, with a one-line accent color, dark mode, tags, RSS, and Shiki dual themes.",
-    "stars": 25,
+    "stars": 26,
     "forks": 14,
     "topics": [
       "astro",
@@ -9558,7 +9558,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-06-26T19:37:00Z",
-    "updated_at": "2026-10-20T00:10:37Z",
+    "updated_at": "2026-11-29T12:40:26Z",
     "pushed_at": "2026-11-18T04:34:59Z",
     "discovered_at": "2026-06-27T01:11:07.091Z"
   },
@@ -10138,7 +10138,7 @@
     "name": "kpab/astro-haze",
     "url": "https://github.com/kpab/astro-haze",
     "description": "A glassmorphism Astro 7 theme with blog, portfolio & landing pages — SEO, RSS, light/dark, and accessibility built in.",
-    "stars": 22,
+    "stars": 23,
     "forks": 16,
     "topics": [
       "astro",
@@ -10155,7 +10155,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-06-28T04:53:58Z",
-    "updated_at": "2026-11-03T03:39:41Z",
+    "updated_at": "2026-11-29T12:41:00Z",
     "pushed_at": "2026-11-22T13:43:36Z",
     "discovered_at": "2026-07-04T00:55:35.184Z"
   },
@@ -10359,7 +10359,7 @@
     "license": "MIT",
     "created_at": "2026-06-23T08:52:41Z",
     "updated_at": "2026-11-12T11:35:22Z",
-    "pushed_at": "2026-11-27T22:50:53Z",
+    "pushed_at": "2026-11-29T14:59:25Z",
     "discovered_at": "2026-07-09T13:16:41.894Z"
   },
   "lchauvin/astrointegration": {
@@ -10719,7 +10719,7 @@
     "license": "MIT",
     "created_at": "2026-05-25T19:03:24Z",
     "updated_at": "2026-11-05T16:55:30Z",
-    "pushed_at": "2026-11-23T06:57:54Z",
+    "pushed_at": "2026-11-29T14:23:09Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "arsh-pathan/portfolio": {
@@ -11000,7 +11000,7 @@
     "license": "MIT",
     "created_at": "2024-03-02T08:54:31Z",
     "updated_at": "2026-11-24T00:43:20Z",
-    "pushed_at": "2026-11-29T02:04:37Z",
+    "pushed_at": "2026-11-29T17:37:04Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "ezzty/krya-en": {
@@ -11031,7 +11031,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-11-21T12:50:56Z",
-    "pushed_at": "2026-11-29T04:56:55Z",
+    "pushed_at": "2026-11-29T18:09:27Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -11631,7 +11631,7 @@
     "license": "MIT",
     "created_at": "2026-03-15T12:16:54Z",
     "updated_at": "2026-11-11T17:13:39Z",
-    "pushed_at": "2026-11-28T16:56:15Z",
+    "pushed_at": "2026-11-29T16:59:50Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "msradam/adamr.io": {
@@ -13655,7 +13655,7 @@
     "license": "MIT",
     "created_at": "2026-10-18T09:17:20Z",
     "updated_at": "2026-10-18T13:26:49Z",
-    "pushed_at": "2026-10-19T07:06:30Z",
+    "pushed_at": "2026-11-29T12:34:53Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "procyon-creative/astro-theme": {
@@ -14812,7 +14812,7 @@
     "license": "MIT",
     "created_at": "2026-07-11T12:37:55Z",
     "updated_at": "2026-11-16T07:25:28Z",
-    "pushed_at": "2026-11-28T23:10:53Z",
+    "pushed_at": "2026-11-29T18:11:40Z",
     "discovered_at": "2026-07-11T18:24:26.084Z"
   },
   "marcelofpfelix/papyrus": {
@@ -15816,7 +15816,7 @@
     "name": "dodolalorc/astro-navfolio",
     "url": "https://github.com/dodolalorc/astro-navfolio",
     "description": "🌿 基于 Astro 的静谧个人发布主题，融合主页、博客、作品集的数字花园。✨🌿 A serene Astro theme for personal publishing—bringing your homepage, blog, portfolio, and digital garden together. ✨",
-    "stars": 126,
+    "stars": 127,
     "forks": 29,
     "topics": [
       "astro",
@@ -15825,7 +15825,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-05-11T11:29:52Z",
-    "updated_at": "2026-11-27T10:52:43Z",
+    "updated_at": "2026-11-29T12:55:18Z",
     "pushed_at": "2026-11-09T07:04:56Z",
     "discovered_at": "2026-07-19T18:25:09.650Z"
   },
@@ -16163,7 +16163,7 @@
     "license": "MIT",
     "created_at": "2026-05-25T20:56:11Z",
     "updated_at": "2026-11-08T15:23:04Z",
-    "pushed_at": "2026-11-28T13:05:21Z",
+    "pushed_at": "2026-11-29T13:32:40Z",
     "discovered_at": "2026-07-22T12:41:39.306Z"
   },
   "yickminglee/astro-notion-theme": {
@@ -16847,7 +16847,7 @@
     "name": "Astro-Craft-Theme/8-BitQuest",
     "url": "https://github.com/Astro-Craft-Theme/8-BitQuest",
     "description": " A retro pixel-art developer portfolio theme for Astro, the web framework. 20 pages, 39 UI primitives, a contact form that works with JavaScript disabled, and an SEO, motion and icon layer written in-house rather than installed. Astro 7, Tailwind v4, TypeScript strict, ten runtime dependencies.",
-    "stars": 16,
+    "stars": 17,
     "forks": 16,
     "topics": [
       "astro",
@@ -16870,7 +16870,7 @@
     "language": "TypeScript",
     "license": "NOASSERTION",
     "created_at": "2026-07-22T02:27:41Z",
-    "updated_at": "2026-11-27T12:50:11Z",
+    "updated_at": "2026-11-29T13:01:49Z",
     "pushed_at": "2026-08-27T02:55:54Z",
     "discovered_at": "2026-07-31T07:10:13.665Z"
   },
@@ -19521,7 +19521,7 @@
     "license": "MIT",
     "created_at": "2026-08-22T07:29:51Z",
     "updated_at": "2026-11-03T21:31:10Z",
-    "pushed_at": "2026-11-28T21:10:16Z",
+    "pushed_at": "2026-11-29T13:53:22Z",
     "discovered_at": "2026-08-22T18:08:28.955Z"
   },
   "ventusff/astro-inkstone": {
@@ -21684,7 +21684,7 @@
     "license": "MIT",
     "created_at": "2024-06-17T17:08:10Z",
     "updated_at": "2026-11-27T10:35:53Z",
-    "pushed_at": "2026-11-26T01:22:54Z",
+    "pushed_at": "2026-11-29T13:33:15Z",
     "discovered_at": "2026-09-10T20:45:55.536Z"
   },
   "everfu/astro-solitude": {
@@ -22364,7 +22364,7 @@
     "license": "MIT",
     "created_at": "2026-09-26T09:12:10Z",
     "updated_at": "2026-11-24T08:18:07Z",
-    "pushed_at": "2026-11-17T11:26:18Z",
+    "pushed_at": "2026-11-29T18:03:22Z",
     "discovered_at": "2026-09-17T11:28:41.118Z"
   },
   "prathamcodin/portfolio": {
@@ -22941,7 +22941,7 @@
     "license": "MIT",
     "created_at": "2026-09-24T19:47:21Z",
     "updated_at": "2026-11-12T13:39:59Z",
-    "pushed_at": "2026-11-29T12:08:22Z",
+    "pushed_at": "2026-11-29T16:19:29Z",
     "discovered_at": "2026-09-25T00:51:06.537Z"
   },
   "qingkong143/astro-theme-clean": {
@@ -25269,7 +25269,7 @@
     "name": "ondelva/astro-theme-gloss",
     "url": "https://github.com/ondelva/astro-theme-gloss",
     "description": "Gloss: an Astro theme for long essays, with footnotes written by hand in the margin (free, MIT)",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "astro",
@@ -25284,7 +25284,7 @@
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-10-13T05:26:49Z",
-    "updated_at": "2026-10-29T01:08:13Z",
+    "updated_at": "2026-11-29T12:33:27Z",
     "pushed_at": "2026-10-29T01:08:09Z",
     "discovered_at": "2026-10-13T06:38:04.670Z"
   },
@@ -25658,7 +25658,7 @@
     "name": "chintak/astro-sage",
     "url": "https://github.com/chintak/astro-sage",
     "description": "AstroSage — a readability-first Astro blog theme (fork of AstroPaper)",
-    "stars": 14,
+    "stars": 15,
     "forks": 2,
     "topics": [
       "astro",
@@ -25671,7 +25671,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-10-15T22:28:31Z",
-    "updated_at": "2026-11-26T18:09:45Z",
+    "updated_at": "2026-11-29T12:34:52Z",
     "pushed_at": "2026-11-15T19:08:03Z",
     "discovered_at": "2026-10-16T06:31:52.280Z"
   },
@@ -26148,7 +26148,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-11-29T05:54:36Z",
+    "pushed_at": "2026-11-29T17:50:51Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -27741,7 +27741,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-11-29T04:47:03Z",
+    "pushed_at": "2026-11-29T15:55:35Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -28471,7 +28471,7 @@
     "url": "https://github.com/spcaeo/markstage",
     "description": "Edit your Markdown on the real stage. A visual editor for Astro Markdown and JSON sites: writers edit on the site's own design, every save is a clean git diff, no database for content. Self-hosted and source-available (Elastic License 2.0).",
     "stars": 7,
-    "forks": 2,
+    "forks": 3,
     "topics": [
       "astro",
       "astro-cms",
@@ -29048,7 +29048,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T16:47:18Z",
     "updated_at": "2026-11-15T04:47:48Z",
-    "pushed_at": "2026-11-28T16:14:12Z",
+    "pushed_at": "2026-11-29T14:34:26Z",
     "discovered_at": "2026-11-07T18:13:11.847Z"
   },
   "saltedlolly/astro-atmosphere-publishing": {
@@ -29087,7 +29087,7 @@
     "license": "MIT",
     "created_at": "2026-09-09T09:19:59Z",
     "updated_at": "2026-11-10T16:07:38Z",
-    "pushed_at": "2026-11-28T16:03:24Z",
+    "pushed_at": "2026-11-29T16:04:57Z",
     "discovered_at": "2026-11-07T18:13:11.848Z"
   },
   "anatolykoptev/astro-rabbit-kit": {
@@ -30026,47 +30026,6 @@
     "pushed_at": "2025-07-30T20:59:29Z",
     "discovered_at": "2026-11-13T00:32:21.437Z"
   },
-  "churchtao/plainpage": {
-    "name": "ChurchTao/PlainPage",
-    "url": "https://github.com/ChurchTao/PlainPage",
-    "description": "A fast, text-focused, minimalist blog",
-    "stars": 44,
-    "forks": 0,
-    "topics": [
-      "astro",
-      "astro-theme",
-      "blog",
-      "blog-theme",
-      "markdown",
-      "static-site"
-    ],
-    "language": "Astro",
-    "license": "MIT",
-    "created_at": "2024-12-20T08:05:12Z",
-    "updated_at": "2026-10-06T04:20:19Z",
-    "pushed_at": "2025-07-24T02:16:01Z",
-    "discovered_at": "2026-11-13T00:32:21.437Z"
-  },
-  "twolio-studio/twolio-astro-theme": {
-    "name": "Twolio-Studio/twolio-astro-theme",
-    "url": "https://github.com/Twolio-Studio/twolio-astro-theme",
-    "description": "🚀Astro theme for creative web agency websites. Modern, eye-catching, responsive and SEO friendly.",
-    "stars": 2,
-    "forks": 0,
-    "topics": [
-      "astro-theme",
-      "creative-agency",
-      "creative-agency-template",
-      "website-template",
-      "website-theme"
-    ],
-    "language": "Astro",
-    "license": null,
-    "created_at": "2025-06-16T08:49:45Z",
-    "updated_at": "2026-04-20T16:19:56Z",
-    "pushed_at": "2025-07-12T14:50:42Z",
-    "discovered_at": "2026-11-13T00:32:21.437Z"
-  },
   "dashingmza/powerai-astro": {
     "name": "DashingMZA/powerai-astro",
     "url": "https://github.com/DashingMZA/powerai-astro",
@@ -30480,7 +30439,7 @@
     "license": "MIT",
     "created_at": "2026-11-15T11:28:53Z",
     "updated_at": "2026-11-15T13:49:12Z",
-    "pushed_at": "2026-11-15T12:51:42Z",
+    "pushed_at": "2026-11-29T16:33:24Z",
     "discovered_at": "2026-11-15T18:13:34.789Z"
   },
   "wiktorkulas51/kite-astro-template": {
@@ -30699,7 +30658,7 @@
     "license": "MIT",
     "created_at": "2026-11-16T15:23:31Z",
     "updated_at": "2026-11-16T15:23:42Z",
-    "pushed_at": "2026-11-29T12:14:01Z",
+    "pushed_at": "2026-11-29T18:13:25Z",
     "discovered_at": "2026-11-16T18:15:10.054Z"
   },
   "jfordnet/milepost": {
@@ -31609,7 +31568,7 @@
     "license": "MIT",
     "created_at": "2026-11-26T07:10:57Z",
     "updated_at": "2026-11-26T07:18:10Z",
-    "pushed_at": "2026-11-29T09:37:38Z",
+    "pushed_at": "2026-11-29T15:09:21Z",
     "discovered_at": "2026-11-22T12:15:52.262Z"
   },
   "srcery-colors/srcery.sh": {
@@ -31713,7 +31672,7 @@
     "license": "MIT",
     "created_at": "2026-11-22T23:41:31Z",
     "updated_at": "2026-11-22T23:42:18Z",
-    "pushed_at": "2026-11-22T23:42:19Z",
+    "pushed_at": "2026-11-29T13:06:28Z",
     "discovered_at": "2026-11-23T00:35:10.677Z"
   },
   "trevoewu/duoism": {
@@ -32106,7 +32065,7 @@
     "name": "glowing-space/starglow",
     "url": "https://github.com/glowing-space/starglow",
     "description": "A minimal, dark-first Astro theme for blogs, notes and projects, with its own palettes and a little 2000s glow.",
-    "stars": 0,
+    "stars": 2,
     "forks": 0,
     "topics": [
       "astro",
@@ -32119,7 +32078,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-11-24T16:20:13Z",
-    "updated_at": "2026-11-27T20:35:36Z",
+    "updated_at": "2026-11-29T17:32:16Z",
     "pushed_at": "2026-11-27T22:28:29Z",
     "discovered_at": "2026-11-24T18:14:34.128Z"
   },
@@ -32243,7 +32202,7 @@
     "url": "https://github.com/moonoops/astro-phosphor",
     "description": "A 100% static 1990s CRT desk personal site template with 5 switchable retro desktop OS styles (20 presets), bilingual MDX, 5 offline games, and AI Agent Skills — Astro 5 + React 19 + Tailwind CSS v4.",
     "stars": 19,
-    "forks": 5,
+    "forks": 4,
     "topics": [
       "astro",
       "astro-theme",
@@ -33155,7 +33114,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-19T18:43:34Z",
     "updated_at": "2026-11-28T12:51:39Z",
-    "pushed_at": "2026-11-28T12:50:54Z",
+    "pushed_at": "2026-11-29T16:24:37Z",
     "discovered_at": "2026-11-28T18:13:38.441Z"
   },
   "alessio-create/site-starter": {
@@ -33255,7 +33214,7 @@
     "license": "MIT",
     "created_at": "2026-11-28T15:10:09Z",
     "updated_at": "2026-11-29T02:23:27Z",
-    "pushed_at": "2026-11-29T04:23:05Z",
+    "pushed_at": "2026-11-29T13:48:09Z",
     "discovered_at": "2026-11-29T00:35:30.906Z"
   },
   "jchance/astro-livid": {
@@ -33306,5 +33265,80 @@
     "updated_at": "2026-11-29T00:50:49Z",
     "pushed_at": "2026-11-29T00:58:31Z",
     "discovered_at": "2026-11-29T06:20:07.997Z"
+  },
+  "yusaku01/lukurauha-shelf": {
+    "name": "Yusaku01/lukurauha-shelf",
+    "url": "https://github.com/Yusaku01/lukurauha-shelf",
+    "description": "Turn long Markdown, text, and HTML into a quiet, paged reading shelf. Built with Astro and EmDash.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-integration",
+      "bookshelf",
+      "emdash",
+      "markdown",
+      "reading",
+      "self-hosted",
+      "typescript"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-11-29T12:17:18Z",
+    "updated_at": "2026-11-29T13:48:42Z",
+    "pushed_at": "2026-11-29T15:35:26Z",
+    "discovered_at": "2026-11-29T18:13:57.067Z"
+  },
+  "nerd-sniped/astro-loupe": {
+    "name": "nerd-sniped/astro-loupe",
+    "url": "https://github.com/nerd-sniped/astro-loupe",
+    "description": "Loupe: a Starlight template that puts your KiCad board (schematic, PCB, 3D, BOM) beside every page. Static, offline.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "kicad",
+      "pcb",
+      "starlight"
+    ],
+    "language": "MDX",
+    "license": "MIT",
+    "created_at": "2026-11-29T16:50:54Z",
+    "updated_at": "2026-11-29T16:51:16Z",
+    "pushed_at": "2026-11-29T18:04:02Z",
+    "discovered_at": "2026-11-29T18:13:57.068Z"
+  },
+  "andywang505/astro-theme-chapter": {
+    "name": "AndyWang505/astro-theme-chapter",
+    "url": "https://github.com/AndyWang505/astro-theme-chapter",
+    "description": "Astro theme for long-form technical writing: numbered chapters with a synced TOC, post series, and CJK typography.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "blog"
+    ],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-11-29T12:59:35Z",
+    "updated_at": "2026-11-29T15:43:14Z",
+    "pushed_at": "2026-11-29T15:57:24Z",
+    "discovered_at": "2026-11-29T18:13:57.068Z"
+  },
+  "sirmem/blog-frontend": {
+    "name": "SirMem/blog-frontend",
+    "url": "https://github.com/SirMem/blog-frontend",
+    "description": "Minimal static blog built with Astro, OKLCH dynamic theming, and Cloudflare Workers Static Assets",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-11-29T12:24:45Z",
+    "updated_at": "2026-11-29T12:25:02Z",
+    "pushed_at": "2026-11-29T12:24:57Z",
+    "discovered_at": "2026-11-29T18:13:57.068Z"
   }
 }

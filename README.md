@@ -2,13 +2,17 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1712
-**Last updated:** 2026-11-29T12:16:24.763Z
+**Total packages tracked:** 1714
+**Last updated:** 2026-11-29T18:13:57.081Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [nerd-sniped/astro-loupe](https://github.com/nerd-sniped/astro-loupe) | 0 | Loupe: a Starlight template that puts your KiCad board (schematic, PCB, 3D, BOM)... |
+| [AndyWang505/astro-theme-chapter](https://github.com/AndyWang505/astro-theme-chapter) | 0 | Astro theme for long-form technical writing: numbered chapters with a synced TOC... |
+| [SirMem/blog-frontend](https://github.com/SirMem/blog-frontend) | 0 | Minimal static blog built with Astro, OKLCH dynamic theming, and Cloudflare Work... |
+| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | Turn long Markdown, text, and HTML into a quiet, paged reading shelf. Built with... |
 | [jchance/astro-livid](https://github.com/jchance/astro-livid) | 0 | An Astro component for embedding Livid-hosted videos, with typed props and an op... |
 | [edstuurman/astro-justified-gallery](https://github.com/edstuurman/astro-justified-gallery) | 0 | Zero-dependency Astro justified photo gallery, accessible lightbox, and responsi... |
 | [persephonepunch/emdash-uikit-xano](https://github.com/persephonepunch/emdash-uikit-xano) | 0 | EmDash (Astro on Cloudflare Workers) starter: UIkit BEM blocks themed from CRM S... |
@@ -25,10 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [FXN-Holdings/XOCO-Themes](https://github.com/FXN-Holdings/XOCO-Themes) | 0 | All Xoco Astro themes in one repo (full history from the xoco-* repos) |
 | [shihabiiuc/juris-astro-theme](https://github.com/shihabiiuc/juris-astro-theme) | 0 | A modern, responsive Astro theme for law firms, attorneys, lawyers, and legal pr... |
 | [themesdev/ui](https://github.com/themesdev/ui) | 1 | Free shadcn/ui blocks, page templates and components, plus a native Astro kit. O... |
-| [edstuurman/remark-youtube-facade](https://github.com/edstuurman/remark-youtube-facade) | 0 | Remark plugin, Astro integration & click-to-load YouTube facade that caches and ... |
-| [edstuurman/rehype-tech-tooltips](https://github.com/edstuurman/rehype-tech-tooltips) | 0 | Build-time rehype plugin & accessible tooltip runtime turning <abbr> tags and ac... |
-| [edstuurman/rehype-mermaid-a11y](https://github.com/edstuurman/rehype-mermaid-a11y) | 0 | Rehype plugin & zero-dependency lightbox viewer fixing rehype-mermaid ARIA roles... |
-| [astrorocket-dev/Astro-Orbit](https://github.com/astrorocket-dev/Astro-Orbit) | 0 | Astro Orbit is free portfolio and blog theme for Astro 7, with a 3D droplet in t... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -60,25 +60,25 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
 | [antoniococan/blogcocan](https://github.com/antoniococan/blogcocan) | 0 | 2026-11-29 | Personal blog with Astro blog theme. |
-| [topleague/astrowindseven](https://github.com/topleague/astrowindseven) | 0 | 2026-11-29 | Brand new AstroWind Theme for TLT |
-| [Xinglan233/Xinglan233.github.io](https://github.com/Xinglan233/Xinglan233.github.io) | 1 | 2026-11-29 | 使用 Astro Theme Pure 构建的个人博客 |
-| [hardwario/website-ui](https://github.com/hardwario/website-ui) | 0 | 2026-11-29 | Design system for the HARDWARIO websites — brand tokens, Dai... |
-| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 4 | 2026-11-29 | Showcase site for my Home Assistant custom integrations and ... |
-| [pascal-brand38/astro-swiper](https://github.com/pascal-brand38/astro-swiper) | 32 | 2026-11-29 | Astro component for swiper, dedicated to slider / carousel /... |
-| [newgentdigital/auto-param-astro](https://github.com/newgentdigital/auto-param-astro) | 2 | 2026-11-29 | Automatically add your parameters to external links and URLs... |
-| [Rahul-aithal/portfolio](https://github.com/Rahul-aithal/portfolio) | 0 | 2026-11-29 | Blueprint-style personal portfolio — Astro + Tailwind with A... |
-| [arraypress/effects-astro](https://github.com/arraypress/effects-astro) | 1 | 2026-11-29 | WebGL, Canvas and CSS effects for Astro sites: shader backgr... |
-| [hakuei0115/Starlit-Library-Theme](https://github.com/hakuei0115/Starlit-Library-Theme) | 0 | 2026-11-29 | A gentle, starlit technical library theme built with Astro. |
-| [AheheXx1982/silentxx-astro-theme](https://github.com/AheheXx1982/silentxx-astro-theme) | 0 | 2026-11-29 | 基于 Astro 7 的博客主题。A production-tested Astro 7 blog theme. |
-| [Jazee6/astro-blur](https://github.com/Jazee6/astro-blur) | 29 | 2026-11-29 | A static blog theme built with Astro |
-| [astropy/astropy-integration-testing](https://github.com/astropy/astropy-integration-testing) | 4 | 2026-11-29 | Regular integration tests of Coordinated packages with astro... |
-| [LuvGaze/Blog](https://github.com/LuvGaze/Blog) | 1 | 2026-11-29 | ✨ Astro 个人博客 | 暗/亮双主题、双层侧栏(天气·恋爱计时器·音乐·日历·最近更新)、3D 书架、账单仪表盘、... |
-| [Arsh-Pathan/Portfolio](https://github.com/Arsh-Pathan/Portfolio) | 0 | 2026-11-29 | A modern, animated portfolio website built with Astro, Three... |
-| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-11-29 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-11-29 | Inline 🦔 |
-| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-11-29 | Format 🗻 |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-11-29 | Live preview for Payload CMS on server-rendered and static f... |
+| [dodopayments/dualmark](https://github.com/dodopayments/dualmark) | 127 | 2026-11-29 | Open-source AEO (Answer Engine Optimization) infrastructure ... |
 | [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 125 | 2026-11-29 | Lightning-fast Astro 7 starter theme to build anything on: 4... |
-| [RPGM-Tools/rpgm-tools-press](https://github.com/RPGM-Tools/rpgm-tools-press) | 0 | 2026-11-29 | Relics & Reckonings (personal blog) and an automated cross-r... |
+| [nerd-sniped/astro-loupe](https://github.com/nerd-sniped/astro-loupe) | 0 | 2026-11-29 | Loupe: a Starlight template that puts your KiCad board (sche... |
+| [rnt-rez/minrock](https://github.com/rnt-rez/minrock) | 21 | 2026-11-29 | Minimalist, typography-first Astro 7 theme crafted for techn... |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-11-29 | Astro integration for a landing page, docs and OpenAPI refer... |
+| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 209 | 2026-11-29 | Crisp, minimalistic personal blog theme built with Astro.js ... |
+| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-11-29 | A personal blog built with Astro, based on the Fuwari theme ... |
+| [RakibFiha/fiha-astro-theme](https://github.com/RakibFiha/fiha-astro-theme) | 0 | 2026-11-29 | Shared Astro layout, styles and components for bilingual (En... |
+| [rhizomatics/hq-stats](https://github.com/rhizomatics/hq-stats) | 0 | 2026-11-29 | Collect stats on downloads, clones, installs and page views ... |
+| [topleague/astrowindseven](https://github.com/topleague/astrowindseven) | 0 | 2026-11-29 | Brand new AstroWind Theme for TLT |
+| [honeok/hlog](https://github.com/honeok/hlog) | 0 | 2026-11-29 | 🐇 about me! |
+| [AndyWang505/astro-theme-chapter](https://github.com/AndyWang505/astro-theme-chapter) | 0 | 2026-11-29 | Astro theme for long-form technical writing: numbered chapte... |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-11-29 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | 2026-11-29 | Turn long Markdown, text, and HTML into a quiet, paged readi... |
+| [hakuei0115/Starlit-Library-Theme](https://github.com/hakuei0115/Starlit-Library-Theme) | 0 | 2026-11-29 | A gentle, starlit technical library theme built with Astro. |
+| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-11-29 | Astro integration for the Carve markup language |
+| [nova1751/astro-butterfly](https://github.com/nova1751/astro-butterfly) | 1 | 2026-11-29 | A Butterfly-style blog theme for Astro — static, fast, acces... |
+| [freelance-persona/astro-freelance-persona_theme](https://github.com/freelance-persona/astro-freelance-persona_theme) | 0 | 2026-11-29 | A modern, responsive and lightweight theme for freelancing, ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-29T18:13 | 4 | 1073 | 1714 |
 | 2026-11-29T12:16 | 0 | 1077 | 1712 |
 | 2026-11-29T06:20 | 2 | 1076 | 1713 |
 | 2026-11-29T00:35 | 4 | 1072 | 1711 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-11-28T00:31 | 10 | 1062 | 1693 |
 | 2026-11-27T18:14 | 7 | 1066 | 1683 |
 | 2026-11-27T12:18 | 1 | 1070 | 1677 |
-| 2026-11-27T06:21 | 4 | 1067 | 1676 |
 
 ---
 
