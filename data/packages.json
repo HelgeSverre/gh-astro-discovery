@@ -1364,7 +1364,7 @@
     "license": "AGPL-3.0",
     "created_at": "2025-12-14T15:01:12Z",
     "updated_at": "2026-08-11T08:28:01Z",
-    "pushed_at": "2026-11-24T18:26:48Z",
+    "pushed_at": "2026-11-29T10:22:54Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "frostybee/expressive-code-typewriter": {
@@ -2814,7 +2814,7 @@
     "license": null,
     "created_at": "2025-06-08T15:15:06Z",
     "updated_at": "2026-11-10T11:40:30Z",
-    "pushed_at": "2026-11-26T18:31:38Z",
+    "pushed_at": "2026-11-29T11:04:44Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "dorukgezici/astro-decap-cms-oauth": {
@@ -6606,7 +6606,7 @@
     "name": "WhitePaper233/yukina",
     "url": "https://github.com/WhitePaper233/yukina",
     "description": "Simple and Elegant Astro Blog Template.",
-    "stars": 285,
+    "stars": 286,
     "forks": 73,
     "topics": [
       "astro",
@@ -6622,7 +6622,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2024-11-23T08:57:26Z",
-    "updated_at": "2026-11-19T03:32:55Z",
+    "updated_at": "2026-11-29T06:40:45Z",
     "pushed_at": "2026-09-09T02:38:20Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -7669,7 +7669,7 @@
     "license": null,
     "created_at": "2019-12-10T00:02:28Z",
     "updated_at": "2026-10-16T13:15:17Z",
-    "pushed_at": "2026-11-22T07:07:39Z",
+    "pushed_at": "2026-11-29T06:55:53Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
   "hemachander002/airflow-etl-pipeline-with-postgres-and-api-integration-in-astro-cloud-and-aws": {
@@ -12638,7 +12638,7 @@
     "license": "Apache-2.0",
     "created_at": "2024-06-11T08:22:24Z",
     "updated_at": "2026-11-24T14:03:14Z",
-    "pushed_at": "2026-11-26T12:22:35Z",
+    "pushed_at": "2026-11-29T07:18:53Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "risukisu/blog": {
@@ -20348,19 +20348,32 @@
   "ahehexx1982/silentxx-astro-theme": {
     "name": "AheheXx1982/silentxx-astro-theme",
     "url": "https://github.com/AheheXx1982/silentxx-astro-theme",
-    "description": "SilentXx，基于[WIP] 余弦の博客重构版的Astro主题，余弦の博客又是基于Shoka，一个从Hexo复刻过来的Astro主题，这关系看起来既混乱又复杂~",
+    "description": "基于 Astro 7 的博客主题。A production-tested Astro 7 blog theme.",
     "stars": 0,
     "forks": 0,
     "topics": [
       "astro",
+      "astro-blog",
+      "astro-theme",
+      "bilingual",
+      "blog-theme",
+      "dark-mode",
+      "i18n",
+      "knowledge-graph",
       "markdown",
-      "tailwandcss"
+      "react",
+      "seo",
+      "static-site",
+      "table-of-contents",
+      "tailwindcss",
+      "typescript",
+      "vercel"
     ],
     "language": "Astro",
     "license": "MIT",
-    "created_at": "2026-08-30T06:12:57Z",
-    "updated_at": "2026-10-13T13:53:36Z",
-    "pushed_at": "2026-10-13T13:53:32Z",
+    "created_at": "2026-11-29T08:52:41Z",
+    "updated_at": "2026-11-29T08:53:20Z",
+    "pushed_at": "2026-11-29T09:01:16Z",
     "discovered_at": "2026-08-30T06:29:22.287Z"
   },
   "rpgm-tools/rpgm-tools-press": {
@@ -20997,7 +21010,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-09-05T16:53:41Z",
     "updated_at": "2026-11-28T18:15:52Z",
-    "pushed_at": "2026-11-28T21:55:54Z",
+    "pushed_at": "2026-11-29T11:36:53Z",
     "discovered_at": "2026-09-06T12:24:44.262Z"
   },
   "mxlttr/caracals-web": {
@@ -21678,7 +21691,7 @@
     "name": "everfu/astro-solitude",
     "url": "https://github.com/everfu/astro-solitude",
     "description": "Solitude theme for Astro: static blog template, MDX components, typed configuration.",
-    "stars": 18,
+    "stars": 19,
     "forks": 4,
     "topics": [
       "astro",
@@ -21689,7 +21702,7 @@
     "language": "CSS",
     "license": "Apache-2.0",
     "created_at": "2026-09-10T15:53:20Z",
-    "updated_at": "2026-11-17T15:11:20Z",
+    "updated_at": "2026-11-29T08:13:34Z",
     "pushed_at": "2026-11-19T12:08:21Z",
     "discovered_at": "2026-09-11T04:20:16.669Z"
   },
@@ -22136,7 +22149,7 @@
     "license": "MIT",
     "created_at": "2026-07-19T14:32:46Z",
     "updated_at": "2026-11-11T16:36:31Z",
-    "pushed_at": "2026-11-23T04:17:20Z",
+    "pushed_at": "2026-11-29T06:55:17Z",
     "discovered_at": "2026-09-14T12:31:05.550Z"
   },
   "icesniperring/astro-pure-blog": {
@@ -22928,7 +22941,7 @@
     "license": "MIT",
     "created_at": "2026-09-24T19:47:21Z",
     "updated_at": "2026-11-12T13:39:59Z",
-    "pushed_at": "2026-11-29T05:48:44Z",
+    "pushed_at": "2026-11-29T12:08:22Z",
     "discovered_at": "2026-09-25T00:51:06.537Z"
   },
   "qingkong143/astro-theme-clean": {
@@ -23652,7 +23665,7 @@
     "license": null,
     "created_at": "2026-08-24T17:43:30Z",
     "updated_at": "2026-10-06T04:38:35Z",
-    "pushed_at": "2026-11-26T17:50:11Z",
+    "pushed_at": "2026-11-29T10:19:32Z",
     "discovered_at": "2026-10-03T18:51:46.181Z"
   },
   "ali-raza-400/astro.js-and-resend-email-integration": {
@@ -27950,7 +27963,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-11-26T07:40:21Z",
-    "pushed_at": "2026-11-28T09:14:00Z",
+    "pushed_at": "2026-11-29T11:15:00Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -28683,7 +28696,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-10-15T14:20:03Z",
     "updated_at": "2026-11-06T20:08:15Z",
-    "pushed_at": "2026-11-28T19:50:22Z",
+    "pushed_at": "2026-11-29T10:18:22Z",
     "discovered_at": "2026-11-05T12:18:04.877Z"
   },
   "lumithemes/ui-astro": {
@@ -28953,7 +28966,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T05:13:41Z",
     "updated_at": "2026-11-14T04:15:29Z",
-    "pushed_at": "2026-11-28T06:17:26Z",
+    "pushed_at": "2026-11-29T11:53:39Z",
     "discovered_at": "2026-11-07T06:18:04.578Z"
   },
   "markopalski/inkyfingers": {
@@ -30054,41 +30067,6 @@
     "pushed_at": "2025-07-12T14:50:42Z",
     "discovered_at": "2026-11-13T00:32:21.437Z"
   },
-  "valentinmadiot/background-animation-404_js": {
-    "name": "ValentinMadiot/background-animation-404_js",
-    "url": "https://github.com/ValentinMadiot/background-animation-404_js",
-    "description": "Page 404 immersive sur fond spatial, avec blobs animés, planètes flottantes et animation GSAP. Design responsive, message personnalisé et CTA pour revenir sur la page d’accueil.",
-    "stars": 0,
-    "forks": 0,
-    "topics": [
-      "404-animation",
-      "animated-layout",
-      "astro-theme",
-      "blobs-css",
-      "branding-error-page",
-      "css-variables",
-      "error-template",
-      "error-ux-ui",
-      "funny-404",
-      "gsap-effects",
-      "html-css-js",
-      "interactive-cta",
-      "minimal-css",
-      "mobile-navigation",
-      "responsive-error-page",
-      "scroll-effects",
-      "site-accessibility",
-      "space-design",
-      "ufo-graphics",
-      "vanilla-javascript"
-    ],
-    "language": "CSS",
-    "license": null,
-    "created_at": "2025-06-21T07:23:32Z",
-    "updated_at": "2025-06-29T16:56:59Z",
-    "pushed_at": "2025-06-29T16:56:55Z",
-    "discovered_at": "2026-11-13T00:32:21.437Z"
-  },
   "dashingmza/powerai-astro": {
     "name": "DashingMZA/powerai-astro",
     "url": "https://github.com/DashingMZA/powerai-astro",
@@ -30721,7 +30699,7 @@
     "license": "MIT",
     "created_at": "2026-11-16T15:23:31Z",
     "updated_at": "2026-11-16T15:23:42Z",
-    "pushed_at": "2026-11-29T01:54:06Z",
+    "pushed_at": "2026-11-29T12:14:01Z",
     "discovered_at": "2026-11-16T18:15:10.054Z"
   },
   "jfordnet/milepost": {
@@ -31548,8 +31526,8 @@
     "name": "Velocity-Astro/velocity-cms",
     "url": "https://github.com/Velocity-Astro/velocity-cms",
     "description": "Open-source CMS for Astro, from the Velocity Astro starter kit. Visual page builder, content types, forms, CRM and plugins at /admin. Content lives in SQLite, and edits go live in about a second with no rebuild.",
-    "stars": 9,
-    "forks": 2,
+    "stars": 10,
+    "forks": 3,
     "topics": [
       "astro",
       "astro-integration",
@@ -31570,7 +31548,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-11-17T19:17:47Z",
-    "updated_at": "2026-11-28T23:51:56Z",
+    "updated_at": "2026-11-29T11:27:47Z",
     "pushed_at": "2026-11-29T02:03:59Z",
     "discovered_at": "2026-11-22T00:34:33.317Z"
   },
@@ -31631,7 +31609,7 @@
     "license": "MIT",
     "created_at": "2026-11-26T07:10:57Z",
     "updated_at": "2026-11-26T07:18:10Z",
-    "pushed_at": "2026-11-27T09:15:00Z",
+    "pushed_at": "2026-11-29T09:37:38Z",
     "discovered_at": "2026-11-22T12:15:52.262Z"
   },
   "srcery-colors/srcery.sh": {
@@ -32361,7 +32339,7 @@
     "url": "https://github.com/shihabiiuc/therapist",
     "description": " A calm, SEO-ready Astro theme for therapists, counselors and coaches. Includes a self-managing services archive, a paginated masonry blog, a Netlify Forms consult form, a Calendly embed and gentle, accessible animations.",
     "stars": 1,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "astro",
       "astro-blog",
@@ -32569,7 +32547,7 @@
     "url": "https://github.com/shihabiiuc/beehives-honeybee-apiary",
     "description": "A fast, free Astro e-commerce theme for apiaries and beekeepers selling raw honey and hive products. Static HTML, MDX products, View Transitions.",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "astro",
       "astro-template",

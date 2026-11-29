@@ -725,9 +725,9 @@
     "created_at": "2025-06-21T07:23:32Z",
     "updated_at": "2025-06-29T16:56:59Z",
     "pushed_at": "2025-06-29T16:56:55Z",
-    "discovered_at": "2026-05-18T10:54:54.925Z",
-    "archived_at": "2026-11-12T18:14:57.349Z",
-    "archive_reason": "Stale: not seen in search results and last pushed 501 days ago"
+    "discovered_at": "2026-11-13T00:32:21.437Z",
+    "archived_at": "2026-11-29T12:16:24.752Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 517 days ago"
   },
   "ak0r/astro-flexoki": {
     "name": "ak0r/astro-flexoki",
