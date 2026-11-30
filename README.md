@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1715
-**Last updated:** 2026-11-30T00:36:05.838Z
+**Last updated:** 2026-11-30T06:30:37.043Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [yuanzui-cf/nayuta](https://github.com/yuanzui-cf/nayuta) | 15 | 2026-11-30 | A homepage & blog theme powered by Astro |
-| [srcery-colors/srcery.sh](https://github.com/srcery-colors/srcery.sh) | 11 | 2026-11-30 | Contains the source for the project website. |
-| [danny-englander/agentic-design-kits](https://github.com/danny-englander/agentic-design-kits) | 1 | 2026-11-30 | Design kits your AI agent can implement, for Astro and Tailw... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-11-30 | Live preview for Payload CMS on server-rendered and static f... |
+| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 4 | 2026-11-30 | Showcase site for my Home Assistant custom integrations and ... |
+| [ecelustka/astro-glyphcut](https://github.com/ecelustka/astro-glyphcut) | 3 | 2026-11-30 | Astro font provider that subsets fonts to the glyphs your si... |
+| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-11-30 | Inline 🦔 |
+| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-11-30 | Format 🗻 |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-11-30 | Astro integration for a landing page, docs and OpenAPI refer... |
+| [x1ao-yu/blog](https://github.com/x1ao-yu/blog) | 0 | 2026-11-30 | Astro blog theme template. |
+| [Ashish-CodeJourney/satteri-plugins](https://github.com/Ashish-CodeJourney/satteri-plugins) | 13 | 2026-11-30 | Ports of remark and rehype plugins to Sätteri, the Rust mark... |
+| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | 2026-11-30 | Turn long Markdown, text, and HTML into a quiet, paged readi... |
+| [Velocity-Astro/velocity-cms](https://github.com/Velocity-Astro/velocity-cms) | 10 | 2026-11-30 | Open-source CMS for Astro, from the Velocity Astro starter k... |
+| [yjl9903/unplugin-analytics](https://github.com/yjl9903/unplugin-analytics) | 6 | 2026-11-30 | Universal Analytics Engines Integration |
+| [netlify-templates/astro-platform-starter](https://github.com/netlify-templates/astro-platform-starter) | 159 | 2026-11-30 | A modern starter based on Astro.js, Tailwind CSS, and Netlif... |
+| [sec-ml/nought](https://github.com/sec-ml/nought) | 0 | 2026-11-30 | An Astro starter theme |
+| [julien-deramond/component-anatomy](https://github.com/julien-deramond/component-anatomy) | 28 | 2026-11-30 | Framework-agnostic interactive component anatomy for design ... |
+| [antoniococan/blogcocan](https://github.com/antoniococan/blogcocan) | 0 | 2026-11-30 | Personal blog with Astro blog theme. |
+| [satheez/jwt-decoder](https://github.com/satheez/jwt-decoder) | 0 | 2026-11-30 | JWT Explorer - A powerful, client-side JWT decoder and explo... |
+| [Xinglan233/Xinglan233.github.io](https://github.com/Xinglan233/Xinglan233.github.io) | 1 | 2026-11-30 | 使用 Astro Theme Pure 构建的个人博客 |
 | [superhighfives/astro-effect-ui](https://github.com/superhighfives/astro-effect-ui) | 0 | 2026-11-30 | Effect UI components as Astro islands: rendered on the serve... |
-| [guillevc/astro-toolbar-ua](https://github.com/guillevc/astro-toolbar-ua) | 0 | 2026-11-30 | Astro dev toolbar app for switching user agent strings |
-| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 125 | 2026-11-29 | A free, lightning-fast, production-ready Astro 7 starter the... |
-| [drk1rd/mediakiln](https://github.com/drk1rd/mediakiln) | 1 | 2026-11-29 | Bake the media in a static site so it's ready to stream: fas... |
-| [takomitkm/astro-theme-mustom](https://github.com/takomitkm/astro-theme-mustom) | 0 | 2026-11-29 | Mustom theme Astro ver. - static output, zero framework runt... |
-| [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-11-29 | A cinematic, multi-atmosphere Astro theme for personal publi... |
-| [nerd-sniped/astro-loupe](https://github.com/nerd-sniped/astro-loupe) | 0 | 2026-11-29 | Loupe: a Starlight template that puts your KiCad board (sche... |
-| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 4 | 2026-11-29 | Showcase site for my Home Assistant custom integrations and ... |
-| [antoniococan/blogcocan](https://github.com/antoniococan/blogcocan) | 0 | 2026-11-29 | Personal blog with Astro blog theme. |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-11-29 | Live preview for Payload CMS on server-rendered and static f... |
-| [CieriS/mani-verdi](https://github.com/CieriS/mani-verdi) | 5 | 2026-11-29 | Showcase website for Mani Verdi, a professional gardener bas... |
-| [advanced-astro/split](https://github.com/advanced-astro/split) | 6 | 2026-11-29 | Port of Split template by One Page Love to Astro 👨‍🚀 |
-| [GeauxWeisbeck4/weisgarden](https://github.com/GeauxWeisbeck4/weisgarden) | 0 | 2026-11-29 | Digital garden for Andrew Weisbeck. Props to the `astro-them... |
-| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-11-29 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
-| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 204 | 2026-11-29 | The i18n integration for Astro 🧑‍🚀 |
-| [ezhuk/astro-hash](https://github.com/ezhuk/astro-hash) | 0 | 2026-11-29 | Astro Integration to automatically generate Subresource Inte... |
-| [langehelp-software/bearminion](https://github.com/langehelp-software/bearminion) | 0 | 2026-11-29 | The BearMinion for the bare minimum. A git-based CMS for Ast... |
+| [jonasgeiler/astro-html-minifier-next](https://github.com/jonasgeiler/astro-html-minifier-next) | 3 | 2026-11-30 | 🔌 Minify Astro HTML assets using html-minifier-next! |
+| [astronomic-dev/search](https://github.com/astronomic-dev/search) | 1 | 2026-11-30 | Astronomic Search: typo-tolerant site search in a dialog for... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-11-30T06:30 | 0 | 1078 | 1715 |
 | 2026-11-30T00:36 | 1 | 1077 | 1715 |
 | 2026-11-29T18:13 | 4 | 1073 | 1714 |
 | 2026-11-29T12:16 | 0 | 1077 | 1712 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-11-28T12:16 | 6 | 1068 | 1701 |
 | 2026-11-28T06:19 | 5 | 1065 | 1695 |
 | 2026-11-28T00:31 | 10 | 1062 | 1693 |
-| 2026-11-27T18:14 | 7 | 1066 | 1683 |
 
 ---
 
