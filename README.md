@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1724
-**Last updated:** 2026-12-01T06:29:45.230Z
+**Last updated:** 2026-12-01T12:24:45.021Z
 
 ## 📦 Recently Discovered
 
@@ -14,7 +14,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [qamarjunaid02/hennaglow-astro-theme](https://github.com/qamarjunaid02/hennaglow-astro-theme) | 0 |  |
 | [waynehamadi/astro-loader-datacircle](https://github.com/waynehamadi/astro-loader-datacircle) | 0 | Astro content loaders for Datacircle's open API: every GTM API, the best plans f... |
 | [jeremy665/astro-llms-txt-kit](https://github.com/jeremy665/astro-llms-txt-kit) | 0 | Zero-dependency Astro integration that generates a spec-compliant /llms.txt file... |
-| [nuskey8/astroscrap](https://github.com/nuskey8/astroscrap) | 5 | An Astro integration for creating sites built with bidirectional links, similar ... |
+| [nuskey8/astroscrap](https://github.com/nuskey8/astroscrap) | 6 | An Astro integration for creating sites built with bidirectional links, similar ... |
 | [aymu-dev/flowy-astro-template](https://github.com/aymu-dev/flowy-astro-template) | 0 | Free clean SaaS template for lead-generation software: gradient product mockups,... |
 | [aymu-dev/botly-astro-template](https://github.com/aymu-dev/botly-astro-template) | 0 | Free soft pastel SaaS template with a dashboard hero, HTML product mockups, pric... |
 | [aymu-dev/zippy-astro-template](https://github.com/aymu-dev/zippy-astro-template) | 0 | Free clean violet SaaS and fintech template: phone mockups, pricing with plan co... |
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-01 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
-| [topleague/astrowindseven](https://github.com/topleague/astrowindseven) | 0 | 2026-12-01 | Brand new AstroWind Theme for TLT |
-| [vovaddk/beacon](https://github.com/vovaddk/beacon) | 0 | 2026-12-01 | Multi-page marketing site for a fictional incident-response ... |
-| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-01 | Modern static blog theme with distinctive anime-style featur... |
+| [ezzty/astro-sintu-theme](https://github.com/ezzty/astro-sintu-theme) | 0 | 2026-12-01 | Astro Single-column Astro blog theme |
 | [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 126 | 2026-12-01 | A free, lightning-fast, production-ready Astro 7 starter the... |
-| [AVGVSTVS96/astro-fouc-killer](https://github.com/AVGVSTVS96/astro-fouc-killer) | 1 | 2026-12-01 | Eliminate Dark Mode FOUC (Flash Of Unstyled Content) in Astr... |
-| [hansmartensdev/Astro-Orbit](https://github.com/hansmartensdev/Astro-Orbit) | 3 | 2026-12-01 | A free portfolio and blog theme for Astro. A 3D droplet leav... |
-| [dgesteves/ondocs](https://github.com/dgesteves/ondocs) | 13 | 2026-12-01 | Open-source Ask AI for your docs, with an MCP server for age... |
-| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | 2026-12-01 | Turn long Markdown, text, and HTML into a quiet, paged readi... |
-| [glowing-space/starglow](https://github.com/glowing-space/starglow) | 2 | 2026-12-01 | A minimal, dark-first Astro theme for blogs, notes and proje... |
-| [IgnacioBarraza/kobo](https://github.com/IgnacioBarraza/kobo) | 0 | 2026-12-01 | Kobo is my brand new portfolio, created to reflect my identi... |
-| [felix-berlin/astro-matomo](https://github.com/felix-berlin/astro-matomo) | 21 | 2026-12-01 | Matomo integration for Astro |
-| [GeauxWeisbeck4/weisgarden](https://github.com/GeauxWeisbeck4/weisgarden) | 0 | 2026-12-01 | Digital garden for Andrew Weisbeck. Props to the `astro-them... |
+| [MainKode-Indonesia/MainKode](https://github.com/MainKode-Indonesia/MainKode) | 0 | 2026-12-01 | MainKode is a fast, dark-themed developer portfolio and proj... |
+| [aziontech/docs](https://github.com/aziontech/docs) | 14 | 2026-12-01 | Documentation for Azion's services and features. |
+| [mearashadowfax/DomusPicturae](https://github.com/mearashadowfax/DomusPicturae) | 4 | 2026-12-01 | Open-source multilingual Astro + Keystatic website template ... |
+| [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 9 | 2026-12-01 | An Astro Prometheus nodejs middleware integration for Astro |
+| [VisruthSK/website-theme](https://github.com/VisruthSK/website-theme) | 0 | 2026-12-01 | An Astro 7 theme for long-form writing, built on astro-erudi... |
+| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-12-01 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
+| [mcp-tool-shop-org/site-theme](https://github.com/mcp-tool-shop-org/site-theme) | 2 | 2026-12-01 | Multi-template Astro toolkit for landing pages, docs, produc... |
+| [Respectify/respectify-astro-integration](https://github.com/Respectify/respectify-astro-integration) | 0 | 2026-12-01 |  |
+| [florian-lefebvre/astro-integration-template](https://github.com/florian-lefebvre/astro-integration-template) | 72 | 2026-12-01 | Publish integrations within minutes. |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-01 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
 | [qamarjunaid02/hennaglow-astro-theme](https://github.com/qamarjunaid02/hennaglow-astro-theme) | 0 | 2026-12-01 |  |
-| [sandikodev/sandikodev.github.io](https://github.com/sandikodev/sandikodev.github.io) | 0 | 2026-12-01 | Personal blog with dual design system: modern blog theme + i... |
-| [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | 2026-12-01 | Well configurable breadcrumb component for Astro.js. Create ... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 0 | 2026-12-01 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
 | [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-01 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [jonasgeiler/astro-html-minifier-next](https://github.com/jonasgeiler/astro-html-minifier-next) | 3 | 2026-12-01 | 🔌 Minify Astro HTML assets using html-minifier-next! |
-| [ecelustka/astro-glyphcut](https://github.com/ecelustka/astro-glyphcut) | 3 | 2026-12-01 | Astro font provider that subsets fonts to the glyphs your si... |
-| [LekoArts/astro-loaders](https://github.com/LekoArts/astro-loaders) | 24 | 2026-12-01 | Loaders for Astro's Content Layer |
+| [xingcanlee/astro-wisp](https://github.com/xingcanlee/astro-wisp) | 1 | 2026-12-01 | Wisp —— 技术博客主题（Astro 7 + Tailwind 4 + MDX + KaTeX + Pele + E... |
+| [DamTchorzewski/portfolio-website-template](https://github.com/DamTchorzewski/portfolio-website-template) | 0 | 2026-12-01 | Developer portfolio site built with Astro: projects and case... |
+| [r-hashi01/astlide](https://github.com/r-hashi01/astlide) | 9 | 2026-12-01 | Slides that live in your Astro site: write decks in MDX or M... |
+| [hakuei0115/Starlit-Library-Theme](https://github.com/hakuei0115/Starlit-Library-Theme) | 0 | 2026-12-01 | A gentle, starlit technical library theme built with Astro. |
+| [dodopayments/dualmark](https://github.com/dodopayments/dualmark) | 127 | 2026-12-01 | Open-source AEO (Answer Engine Optimization) infrastructure ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-01T12:24 | 0 | 1083 | 1724 |
 | 2026-12-01T06:29 | 2 | 1081 | 1724 |
 | 2026-12-01T00:46 | 0 | 1083 | 1722 |
 | 2026-11-30T18:17 | 2 | 1081 | 1722 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-11-29T18:13 | 4 | 1073 | 1714 |
 | 2026-11-29T12:16 | 0 | 1077 | 1712 |
 | 2026-11-29T06:20 | 2 | 1076 | 1713 |
-| 2026-11-29T00:35 | 4 | 1072 | 1711 |
 
 ---
 
