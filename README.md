@@ -2,14 +2,15 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1726
-**Last updated:** 2026-12-02T06:27:54.277Z
+**Total packages tracked:** 1727
+**Last updated:** 2026-12-02T12:24:09.541Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
-| [H2Sxxa/astro-theme-spectrum](https://github.com/H2Sxxa/astro-theme-spectrum) | 0 |  |
+| [QuasarMind-byte/eason-blog](https://github.com/QuasarMind-byte/eason-blog) | 0 | A fast, multilingual blog theme for Astro. |
+| [H2Sxxa/astro-theme-spectrum](https://github.com/H2Sxxa/astro-theme-spectrum) | 0 | Flat Constructivist Astro theme with Allo variable typography, MDX docs, Tailwin... |
 | [atuinsh/astro-vhs](https://github.com/atuinsh/astro-vhs) | 4 | Astro plugin for rendering charmbracelet/vhs tapes |
 | [astrogo2000/Astro-Aurora](https://github.com/astrogo2000/Astro-Aurora) | 0 | Lightning-fast and free Astro 7 theme for a SaaS site: a moving violet light beh... |
 | [vovaddk/beacon](https://github.com/vovaddk/beacon) | 0 | Multi-page marketing site for a fictional incident-response SaaS: animated evacu... |
@@ -28,7 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [SirMem/blog-frontend](https://github.com/SirMem/blog-frontend) | 0 | Minimal static blog built with Astro, OKLCH dynamic theming, and Cloudflare Work... |
 | [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | Turn long Markdown, text, and HTML into a quiet, paged reading shelf. Built with... |
 | [jchance/astro-livid](https://github.com/jchance/astro-livid) | 0 | An Astro component for embedding Livid-hosted videos, with typed props and an op... |
-| [edstuurman/astro-justified-gallery](https://github.com/edstuurman/astro-justified-gallery) | 0 | Zero-dependency Astro justified photo gallery, accessible lightbox, and responsi... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [casoon/pages-theme](https://github.com/casoon/pages-theme) | 0 | 2026-12-02 | Shared Astro theme for the GitHub Pages sites of CASOON open... |
-| [MikeYan01/mikeyan01.github.io](https://github.com/MikeYan01/mikeyan01.github.io) | 0 | 2026-12-02 | My blog powered by Astro & Firefly Theme. |
-| [kitschpatrol/astro-feed-kit](https://github.com/kitschpatrol/astro-feed-kit) | 9 | 2026-12-02 | Astro integration for full-content RSS, Atom, and JSON feeds... |
-| [crrashh1542/astro-theme-rudeus](https://github.com/crrashh1542/astro-theme-rudeus) | 5 | 2026-12-02 | 一个简洁明亮的 Astro 博客主题 / A light blog theme built with Astro. |
+| [QuasarMind-byte/eason-blog](https://github.com/QuasarMind-byte/eason-blog) | 0 | 2026-12-02 | A fast, multilingual blog theme for Astro. |
+| [dgesteves/ondocs](https://github.com/dgesteves/ondocs) | 13 | 2026-12-02 | Open-source Ask AI for your docs, with an MCP server for age... |
+| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 126 | 2026-12-02 | A free, lightning-fast, production-ready Astro 7 starter the... |
+| [xingwangzhe/stalux](https://github.com/xingwangzhe/stalux) | 42 | 2026-12-02 | Astro 博客主题，支持中文字体子集和 Pagefind 搜索。可从源码运行，也可作为 Astro 集成安装。 |
+| [glowing-space/starglow](https://github.com/glowing-space/starglow) | 2 | 2026-12-02 | A minimal, dark-first Astro theme for blogs, notes and proje... |
+| [spcaeo/markstage](https://github.com/spcaeo/markstage) | 10 | 2026-12-02 | Edit your Markdown on the real stage. A visual editor for As... |
+| [langehelp-software/bearminion](https://github.com/langehelp-software/bearminion) | 0 | 2026-12-02 | The BearMinion for the bare minimum. A git-based CMS for Ast... |
+| [H2Sxxa/astro-theme-spectrum](https://github.com/H2Sxxa/astro-theme-spectrum) | 0 | 2026-12-02 | Flat Constructivist Astro theme with Allo variable typograph... |
 | [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-02 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-12-02 | A personal blog built with Astro, based on the Fuwari theme ... |
+| [xingcanlee/astro-wisp](https://github.com/xingcanlee/astro-wisp) | 1 | 2026-12-02 | Wisp —— 技术博客主题（Astro 7 + Tailwind 4 + MDX + KaTeX + Pele + E... |
+| [phcdevworks/spectre-ui-astro](https://github.com/phcdevworks/spectre-ui-astro) | 3 | 2026-12-02 | Astro UI component library for the Spectre design system. SS... |
+| [kitschpatrol/astro-media-kit](https://github.com/kitschpatrol/astro-media-kit) | 4 | 2026-12-02 | Astro components for images and video. |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-02 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [nhedger/astro-downgrade-heading](https://github.com/nhedger/astro-downgrade-heading) | 0 | 2026-12-02 | Downgrade Markdown Headings in Astro |
+| [crrashh1542/astro-theme-rudeus](https://github.com/crrashh1542/astro-theme-rudeus) | 5 | 2026-12-02 | 一个简洁明亮的 Astro 博客主题 / A light blog theme built with Astro. |
 | [hakuei0115/Starlit-Library-Theme](https://github.com/hakuei0115/Starlit-Library-Theme) | 0 | 2026-12-02 | A gentle, starlit technical library theme built with Astro. |
-| [jonasgeiler/astro-html-minifier-next](https://github.com/jonasgeiler/astro-html-minifier-next) | 3 | 2026-12-02 | 🔌 Minify Astro HTML assets using html-minifier-next! |
-| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 0 | 2026-12-02 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
-| [x1ao-yu/blog](https://github.com/x1ao-yu/blog) | 0 | 2026-12-02 | Astro blog theme template. |
-| [l3onkers/l3onkers.github.io](https://github.com/l3onkers/l3onkers.github.io) | 1 | 2026-12-02 | 🧬 My personal website with a list of my projects that help ... |
-| [jay1803/astro-reading-theme](https://github.com/jay1803/astro-reading-theme) | 0 | 2026-12-02 |  |
-| [kpab/astro-keel](https://github.com/kpab/astro-keel) | 26 | 2026-12-02 | Astro Keel — a minimal, neutral, and modern portfolio and bl... |
+| [LemonAdorable/astro-theme-iris](https://github.com/LemonAdorable/astro-theme-iris) | 17 | 2026-12-02 | ⭐A simple, fast and powerful blog & document theme built by ... |
 | [RakibFiha/fiha-astro-theme](https://github.com/RakibFiha/fiha-astro-theme) | 0 | 2026-12-02 | Shared Astro layout, styles and components for bilingual (En... |
-| [kitschpatrol/astro-html-kit](https://github.com/kitschpatrol/astro-html-kit) | 2 | 2026-12-02 | Astro integration and middleware to clean up your HTML. |
-| [kitschpatrol/astro-mdx-kit](https://github.com/kitschpatrol/astro-mdx-kit) | 4 | 2026-12-02 | Astro integration for MDX directive-to-component mapping, el... |
 | [qamarjunaid02/hennaglow-astro-theme](https://github.com/qamarjunaid02/hennaglow-astro-theme) | 0 | 2026-12-02 |  |
-| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 209 | 2026-12-02 | Crisp, minimalistic personal blog theme built with Astro.js ... |
-| [H2Sxxa/astro-theme-spectrum](https://github.com/H2Sxxa/astro-theme-spectrum) | 0 | 2026-12-02 |  |
-| [LekoArts/astro-loaders](https://github.com/LekoArts/astro-loaders) | 24 | 2026-12-02 | Loaders for Astro's Content Layer |
+| [casoon/pages-theme](https://github.com/casoon/pages-theme) | 0 | 2026-12-02 | Shared Astro theme for the GitHub Pages sites of CASOON open... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-02T12:24 | 1 | 1082 | 1727 |
 | 2026-12-02T06:27 | 1 | 1083 | 1726 |
 | 2026-12-02T00:40 | 1 | 1083 | 1725 |
 | 2026-12-01T18:20 | 0 | 1083 | 1724 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-11-30T18:17 | 2 | 1081 | 1722 |
 | 2026-11-30T12:18 | 7 | 1075 | 1720 |
 | 2026-11-30T06:30 | 0 | 1078 | 1715 |
-| 2026-11-30T00:36 | 1 | 1077 | 1715 |
 
 ---
 
