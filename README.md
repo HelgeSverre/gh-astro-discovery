@@ -2,13 +2,14 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1730
-**Last updated:** 2026-12-03T06:28:32.799Z
+**Total packages tracked:** 1731
+**Last updated:** 2026-12-03T12:24:46.041Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [agnilem/fidus-astro](https://github.com/agnilem/fidus-astro) | 0 | Fidus: a calm, editorial theme for law and advisory firms, for Astro and Next.js |
 | [OsakaSaul/getfoxchat-integrations](https://github.com/OsakaSaul/getfoxchat-integrations) | 0 | GetFoxChat modules for Drupal, PrestaShop, OpenCart, Magento 2, Astro, Docusauru... |
 | [khalidabuhakmeh/starlight-pr-review](https://github.com/khalidabuhakmeh/starlight-pr-review) | 0 | Review documentation pull requests on your rendered Starlight site: inline comme... |
 | [bonkey/astro-claude-comments](https://github.com/bonkey/astro-claude-comments) | 0 | Comment on a page of your Astro dev site, with or without selected text, and Cla... |
@@ -28,7 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [aymu-dev/peaky-astro-template](https://github.com/aymu-dev/peaky-astro-template) | 0 | Free dark SaaS and fintech template with a dashboard hero, chart feature rows, p... |
 | [superhighfives/astro-effect-ui](https://github.com/superhighfives/astro-effect-ui) | 0 | Effect UI components as Astro islands: rendered on the server, hydrated in the b... |
 | [nerd-sniped/astro-loupe](https://github.com/nerd-sniped/astro-loupe) | 0 | Loupe: a Starlight template that puts your KiCad board (schematic, PCB, 3D, BOM)... |
-| [AndyWang505/astro-theme-chapter](https://github.com/AndyWang505/astro-theme-chapter) | 0 | Astro theme for long-form technical writing: numbered chapters with a synced TOC... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -50,7 +50,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | Inline 🦔 |
 | [lin-stephanie/astro-antfustyle-theme](https://github.com/lin-stephanie/astro-antfustyle-theme) | 277 | A flexible and feature-rich Astro theme for developers and creators. |
 | [Gothsec/dark-minimal](https://github.com/Gothsec/dark-minimal) | 276 | Official Astro theme portfolio template built with React, TypeScript & Tailwind ... |
-| [davidvkimball/astro-modular](https://github.com/davidvkimball/astro-modular) | 242 | A flexible Astro blog theme designed for Obsidian users. |
+| [davidvkimball/astro-modular](https://github.com/davidvkimball/astro-modular) | 243 | A flexible Astro blog theme designed for Obsidian users. |
 | [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | Well configurable breadcrumb component for Astro.js. Create breadcrumbs complete... |
 | [themefisher/pinwheel-astro](https://github.com/themefisher/pinwheel-astro) | 230 | Pinwheel is a multipurpose SaaS theme built with Astro and TailwindCSS. |
 | [michael-andreuzza/microstore](https://github.com/michael-andreuzza/microstore) | 224 | A free and simple theme for Astro where you can embed your Gumroad or lemonsquee... |
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [MikeYan01/mikeyan01.github.io](https://github.com/MikeYan01/mikeyan01.github.io) | 0 | 2026-12-03 | My blog powered by Astro & Firefly Theme. |
-| [hakuei0115/Starlit-Library-Theme](https://github.com/hakuei0115/Starlit-Library-Theme) | 0 | 2026-12-03 | A gentle, starlit technical library theme built with Astro. |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-03 | Live preview for Payload CMS on server-rendered and static f... |
-| [crrashh1542/astro-theme-rudeus](https://github.com/crrashh1542/astro-theme-rudeus) | 5 | 2026-12-03 | 一个简洁明亮的 Astro 博客主题 / A light blog theme built with Astro. |
-| [jay1803/astro-reading-theme](https://github.com/jay1803/astro-reading-theme) | 0 | 2026-12-03 |  |
-| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | 2026-12-03 | Turn long Markdown, text, and HTML into a quiet, paged readi... |
-| [joshruggles/astro-palette](https://github.com/joshruggles/astro-palette) | 21 | 2026-12-03 | A blog and personal site theme for Astro with a terminal loo... |
-| [LekoArts/astro-loaders](https://github.com/LekoArts/astro-loaders) | 24 | 2026-12-03 | Loaders for Astro's Content Layer |
-| [khamudom/kham-token-website](https://github.com/khamudom/kham-token-website) | 0 | 2026-12-03 | Portfolio site for Kham Udom, design engineer / UX engineer:... |
-| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 126 | 2026-12-03 | A free, lightning-fast, production-ready Astro 7 starter the... |
-| [xingcanlee/astro-wisp](https://github.com/xingcanlee/astro-wisp) | 1 | 2026-12-03 | Wisp —— 技术博客主题（Astro 7 + Tailwind 4 + MDX + KaTeX + Pele + E... |
-| [OsakaSaul/getfoxchat-integrations](https://github.com/OsakaSaul/getfoxchat-integrations) | 0 | 2026-12-03 | GetFoxChat modules for Drupal, PrestaShop, OpenCart, Magento... |
-| [rennerdo30/docs-template](https://github.com/rennerdo30/docs-template) | 0 | 2026-12-03 | Luminous Void: a dark-first theme plugin for Astro Starlight... |
-| [H2Sxxa/astro-theme-matcha](https://github.com/H2Sxxa/astro-theme-matcha) | 2 | 2026-12-03 | A minimal Astro blog theme blending Material 3 Expressive mo... |
-| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-03 | Inline 🦔 |
-| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-03 | Astro integration for the Carve markup language |
+| [bonkey/astro-claude-comments](https://github.com/bonkey/astro-claude-comments) | 0 | 2026-12-03 | Comment on a page of your Astro dev site, with or without se... |
+| [pirateandfox/pagestack](https://github.com/pirateandfox/pagestack) | 0 | 2026-12-03 | A self-hosted block editor for Astro sites. Content stays in... |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-03 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [MartinSA04/StudyCompanion](https://github.com/MartinSA04/StudyCompanion) | 0 | 2026-12-03 | Framework for creating study companion webpages. |
+| [rhizomatics/hq-stats](https://github.com/rhizomatics/hq-stats) | 0 | 2026-12-03 | Collect stats on downloads, clones, installs and page views ... |
+| [AlinaDev252/portfolio-site](https://github.com/AlinaDev252/portfolio-site) | 0 | 2026-12-03 | Portfolio: storefront themes, checkout UX and Shopify work. ... |
+| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-12-03 | A personal blog built with Astro, based on the Fuwari theme ... |
+| [GeauxWeisbeck4/weisgarden](https://github.com/GeauxWeisbeck4/weisgarden) | 0 | 2026-12-03 | Digital garden for Andrew Weisbeck. Props to the `astro-them... |
+| [ffrusdev/ffrusdev.github.io](https://github.com/ffrusdev/ffrusdev.github.io) | 0 | 2026-12-03 | Dead Channel CRT-themed portfolio (Astro + Three.js) |
 | [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 9 | 2026-12-03 | An Astro Prometheus nodejs middleware integration for Astro |
-| [ecelustka/astro-glyphcut](https://github.com/ecelustka/astro-glyphcut) | 3 | 2026-12-03 | Astro font provider that subsets fonts to the glyphs your si... |
 | [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-12-03 | Format 🗻 |
-| [jonasgeiler/astro-html-minifier-next](https://github.com/jonasgeiler/astro-html-minifier-next) | 3 | 2026-12-03 | 🔌 Minify Astro HTML assets using html-minifier-next! |
+| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-03 | Inline 🦔 |
+| [agnilem/fidus-astro](https://github.com/agnilem/fidus-astro) | 0 | 2026-12-03 | Fidus: a calm, editorial theme for law and advisory firms, f... |
+| [pawcoding/astro-integration-pocketbase](https://github.com/pawcoding/astro-integration-pocketbase) | 18 | 2026-12-03 | A integration for Astro adding a toolbar for users of astro-... |
+| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 126 | 2026-12-03 | A free, lightning-fast, production-ready Astro 7 starter the... |
+| [pawcoding/astro-loader-pocketbase](https://github.com/pawcoding/astro-loader-pocketbase) | 63 | 2026-12-03 | A content loader for Astro that uses the PocketBase API |
+| [hakuei0115/Starlit-Library-Theme](https://github.com/hakuei0115/Starlit-Library-Theme) | 0 | 2026-12-03 | A gentle, starlit technical library theme built with Astro. |
+| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | 2026-12-03 | Turn long Markdown, text, and HTML into a quiet, paged readi... |
+| [casoon/pages-theme](https://github.com/casoon/pages-theme) | 0 | 2026-12-03 | Shared Astro theme for the GitHub Pages sites of CASOON open... |
+| [khamudom/kham-token-website](https://github.com/khamudom/kham-token-website) | 0 | 2026-12-03 | Portfolio site for Kham Udom, design engineer / UX engineer:... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-03T12:24 | 1 | 1085 | 1731 |
 | 2026-12-03T06:28 | 1 | 1085 | 1730 |
 | 2026-12-03T00:43 | 2 | 1083 | 1729 |
 | 2026-12-02T18:21 | 0 | 1083 | 1727 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-01T18:20 | 0 | 1083 | 1724 |
 | 2026-12-01T12:24 | 0 | 1083 | 1724 |
 | 2026-12-01T06:29 | 2 | 1081 | 1724 |
-| 2026-12-01T00:46 | 0 | 1083 | 1722 |
 
 ---
 
