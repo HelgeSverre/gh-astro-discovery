@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1734
-**Last updated:** 2026-12-03T18:18:01.578Z
+**Last updated:** 2026-12-04T00:49:14.332Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [n0ctanedev/starlight-n0ct](https://github.com/n0ctanedev/starlight-n0ct) | 1 | 2026-12-03 | An Opinionated, Integrations-included Starlight-Docs (Astro)... |
-| [khalidabuhakmeh/starlight-pr-review](https://github.com/khalidabuhakmeh/starlight-pr-review) | 0 | 2026-12-03 | Review documentation pull requests on your rendered Starligh... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-04 | Live preview for Payload CMS on server-rendered and static f... |
+| [unixwin/unixwin.dev](https://github.com/unixwin/unixwin.dev) | 0 | 2026-12-04 | UNIXWIN organization portal — unixwin.dev · Astro static sit... |
+| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 5 | 2026-12-04 | Showcase site for my Home Assistant custom integrations and ... |
+| [valentineus/popov.link](https://github.com/valentineus/popov.link) | 1 | 2026-12-04 | A fast and minimalist personal website and blog powered by A... |
+| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-03 | Inline 🦔 |
+| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-12-03 | Format 🗻 |
+| [danny-englander/agentic-design-kits](https://github.com/danny-englander/agentic-design-kits) | 1 | 2026-12-03 | Design kits your AI agent can implement, for Astro and Tailw... |
+| [hakuei0115/Starlit-Library-Theme](https://github.com/hakuei0115/Starlit-Library-Theme) | 0 | 2026-12-03 | A gentle, starlit technical library theme built with Astro. |
+| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-03 | Astro integration for the Carve markup language |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-03 | Astro integration for a landing page, docs and OpenAPI refer... |
 | [aziontech/docs](https://github.com/aziontech/docs) | 14 | 2026-12-03 | Documentation for Azion's services and features. |
-| [shishkin/astro-asciidoc](https://github.com/shishkin/astro-asciidoc) | 44 | 2026-12-03 | Support AsciiDoc pages in Astro |
-| [jay1803/astro-reading-theme](https://github.com/jay1803/astro-reading-theme) | 0 | 2026-12-03 |  |
-| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-03 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
-| [bonkey/astro-claude-comments](https://github.com/bonkey/astro-claude-comments) | 0 | 2026-12-03 | Comment on a page of your Astro dev site, with or without se... |
-| [caret-collective/astro-snapshot](https://github.com/caret-collective/astro-snapshot) | 15 | 2026-12-03 | An Astro integration for generating screenshots of your page... |
-| [0xdres/astro-devosfera](https://github.com/0xdres/astro-devosfera) | 193 | 2026-12-03 | Astro v7 theme built on AstroPaper. global search, image gal... |
-| [nuskey8/astroscrap](https://github.com/nuskey8/astroscrap) | 8 | 2026-12-03 | An Astro integration for creating sites built with bidirecti... |
-| [casoon/astro-structured-data](https://github.com/casoon/astro-structured-data) | 2 | 2026-12-03 | Astro integration for automatic JSON-LD structured data gene... |
-| [casoon/astro-webvitals](https://github.com/casoon/astro-webvitals) | 16 | 2026-12-03 | Track Core Web Vitals & accessibility issues in your Astro s... |
-| [casoon/astro-site-files](https://github.com/casoon/astro-site-files) | 6 | 2026-12-03 | Astro integration that generates robots.txt, llms.txt, sitem... |
-| [casoon/astro-speed-measure](https://github.com/casoon/astro-speed-measure) | 3 | 2026-12-03 | Measure Astro build performance with integration and Vite ti... |
-| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-12-03 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
+| [GeauxWeisbeck4/weisgarden](https://github.com/GeauxWeisbeck4/weisgarden) | 0 | 2026-12-03 | Digital garden for Andrew Weisbeck. Props to the `astro-them... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 0 | 2026-12-03 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 9 | 2026-12-03 | An Astro Prometheus nodejs middleware integration for Astro |
 | [sitoanorma/astro](https://github.com/sitoanorma/astro) | 0 | 2026-12-03 | Integrazione Astro per il banner dei cookie di SitoANorma: C... |
-| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 127 | 2026-12-03 | A free, lightning-fast, production-ready Astro 7 starter the... |
-| [astropy/astropy-integration-testing](https://github.com/astropy/astropy-integration-testing) | 4 | 2026-12-03 | Regular integration tests of Coordinated packages with astro... |
-| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-03 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
-| [jagreehal/starlight-shadcn](https://github.com/jagreehal/starlight-shadcn) | 0 | 2026-12-03 | shadcn + React Aria theme for Astro Starlight |
+| [dadangseo/toko-on-bandung](https://github.com/dadangseo/toko-on-bandung) | 0 | 2026-12-03 | Elegant dark-themed ecommerce store built with Astro, Tailwi... |
+| [stoicneko/blogs](https://github.com/stoicneko/blogs) | 0 | 2026-12-03 | Personal blog built with Astro and astro-theme-pure |
+| [yuanzui-cf/nayuta](https://github.com/yuanzui-cf/nayuta) | 15 | 2026-12-03 | A homepage & blog theme powered by Astro |
+| [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | 2026-12-03 | Well configurable breadcrumb component for Astro.js. Create ... |
+| [ecelustka/astro-glyphcut](https://github.com/ecelustka/astro-glyphcut) | 3 | 2026-12-03 | Astro font provider that subsets fonts to the glyphs your si... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-04T00:49 | 0 | 1090 | 1734 |
 | 2026-12-03T18:18 | 3 | 1086 | 1734 |
 | 2026-12-03T12:24 | 1 | 1085 | 1731 |
 | 2026-12-03T06:28 | 1 | 1085 | 1730 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-02T06:27 | 1 | 1083 | 1726 |
 | 2026-12-02T00:40 | 1 | 1083 | 1725 |
 | 2026-12-01T18:20 | 0 | 1083 | 1724 |
-| 2026-12-01T12:24 | 0 | 1083 | 1724 |
 
 ---
 
