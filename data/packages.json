@@ -264,7 +264,7 @@
     "license": "GPL-3.0",
     "created_at": "2022-11-25T16:23:18Z",
     "updated_at": "2026-11-25T09:10:06Z",
-    "pushed_at": "2026-12-04T00:58:05Z",
+    "pushed_at": "2026-12-04T07:53:09Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "hideoo/starlight-package-managers": {
@@ -2283,7 +2283,7 @@
     "license": "MIT",
     "created_at": "2026-04-13T23:25:59Z",
     "updated_at": "2026-11-12T00:58:23Z",
-    "pushed_at": "2026-12-04T05:01:11Z",
+    "pushed_at": "2026-12-04T06:51:23Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "kitschpatrol/astro-html-kit": {
@@ -2305,7 +2305,7 @@
     "license": "MIT",
     "created_at": "2026-04-28T04:48:36Z",
     "updated_at": "2026-11-10T16:08:44Z",
-    "pushed_at": "2026-12-02T04:22:17Z",
+    "pushed_at": "2026-12-04T06:30:43Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "kitschpatrol/astro-feed-kit": {
@@ -2328,7 +2328,7 @@
     "license": "MIT",
     "created_at": "2026-04-28T04:46:17Z",
     "updated_at": "2026-11-22T01:40:26Z",
-    "pushed_at": "2026-12-02T06:13:35Z",
+    "pushed_at": "2026-12-04T06:33:51Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "kitschpatrol/astro-mdx-kit": {
@@ -2352,7 +2352,7 @@
     "license": "MIT",
     "created_at": "2026-03-23T05:42:13Z",
     "updated_at": "2026-11-10T16:08:16Z",
-    "pushed_at": "2026-12-02T04:17:09Z",
+    "pushed_at": "2026-12-04T06:40:22Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "pascal-brand38/astro-leaflet": {
@@ -2814,7 +2814,7 @@
     "license": null,
     "created_at": "2025-06-08T15:15:06Z",
     "updated_at": "2026-11-10T11:40:30Z",
-    "pushed_at": "2026-11-30T23:57:29Z",
+    "pushed_at": "2026-12-04T08:16:56Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "dorukgezici/astro-decap-cms-oauth": {
@@ -2860,7 +2860,7 @@
     "license": "MIT",
     "created_at": "2024-10-16T14:43:11Z",
     "updated_at": "2026-10-26T19:48:03Z",
-    "pushed_at": "2026-11-26T18:34:46Z",
+    "pushed_at": "2026-12-04T08:19:27Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "pascal-brand38/astro-splide": {
@@ -5165,7 +5165,7 @@
     "name": "netlify-templates/astro-platform-starter",
     "url": "https://github.com/netlify-templates/astro-platform-starter",
     "description": "A modern starter based on Astro.js, Tailwind CSS, and Netlify Core Primitives (Edge Functions, Image CDN, Blob Store).",
-    "stars": 159,
+    "stars": 158,
     "forks": 527,
     "topics": [
       "astro-template",
@@ -5178,7 +5178,7 @@
     "language": "Astro",
     "license": null,
     "created_at": "2024-04-02T12:12:23Z",
-    "updated_at": "2026-11-21T22:00:46Z",
+    "updated_at": "2026-12-04T11:48:49Z",
     "pushed_at": "2026-12-01T16:32:55Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -5236,7 +5236,7 @@
     "name": "nbakh16/career-portfolio-template",
     "url": "https://github.com/nbakh16/career-portfolio-template",
     "description": "Showcase your career, skills and projects highlights with this modern Astro-powered SSG portfolio template —fast, customizable, and deploy-ready.",
-    "stars": 42,
+    "stars": 43,
     "forks": 26,
     "topics": [
       "astro-theme",
@@ -5254,7 +5254,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-02-22T09:13:08Z",
-    "updated_at": "2026-11-23T21:28:59Z",
+    "updated_at": "2026-12-04T07:33:54Z",
     "pushed_at": "2026-09-05T13:13:41Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -8717,7 +8717,7 @@
     "name": "LemonAdorable/astro-theme-iris",
     "url": "https://github.com/LemonAdorable/astro-theme-iris",
     "description": "⭐A simple, fast and powerful blog & document theme built by Astro to build you own knowledge base",
-    "stars": 17,
+    "stars": 18,
     "forks": 2,
     "topics": [
       "astro",
@@ -8739,7 +8739,7 @@
     "language": "Astro",
     "license": "Apache-2.0",
     "created_at": "2025-12-28T14:11:14Z",
-    "updated_at": "2026-11-18T10:03:58Z",
+    "updated_at": "2026-12-04T09:19:09Z",
     "pushed_at": "2026-12-03T13:40:04Z",
     "discovered_at": "2026-05-21T13:24:03.425Z"
   },
@@ -9098,7 +9098,7 @@
     "license": "AGPL-3.0",
     "created_at": "2015-04-08T23:37:53Z",
     "updated_at": "2026-10-30T15:25:02Z",
-    "pushed_at": "2026-11-13T11:33:47Z",
+    "pushed_at": "2026-12-04T11:33:30Z",
     "discovered_at": "2026-06-03T01:26:14.918Z"
   },
   "webrating/starfolio": {
@@ -11031,7 +11031,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-03T15:01:14Z",
-    "pushed_at": "2026-12-03T15:30:18Z",
+    "pushed_at": "2026-12-04T11:50:59Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -14812,7 +14812,7 @@
     "license": "MIT",
     "created_at": "2026-07-11T12:37:55Z",
     "updated_at": "2026-11-16T07:25:28Z",
-    "pushed_at": "2026-12-04T05:21:13Z",
+    "pushed_at": "2026-12-04T11:27:54Z",
     "discovered_at": "2026-07-11T18:24:26.084Z"
   },
   "marcelofpfelix/papyrus": {
@@ -17510,7 +17510,7 @@
     "name": "CnBarrier404/astro-theme-misthaven",
     "url": "https://github.com/CnBarrier404/astro-theme-misthaven",
     "description": "A clean and minimalist Astro blog theme with calm colors, spacious layouts, and a comfortable reading experience. It is designed for sharing, ideas, and everyday life.",
-    "stars": 15,
+    "stars": 16,
     "forks": 2,
     "topics": [
       "astro",
@@ -17521,7 +17521,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-07-29T11:30:37Z",
-    "updated_at": "2026-12-01T15:07:09Z",
+    "updated_at": "2026-12-04T06:24:16Z",
     "pushed_at": "2026-11-19T15:17:31Z",
     "discovered_at": "2026-08-04T12:48:06.957Z"
   },
@@ -18588,7 +18588,7 @@
     "name": "dgddgd314/astro-bento-blog-template",
     "url": "https://github.com/dgddgd314/astro-bento-blog-template",
     "description": "A bento-style Astro blog theme with a block editor, tag archive, and post network.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "astro",
@@ -18602,7 +18602,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-08-14T15:54:03Z",
-    "updated_at": "2026-10-20T09:32:48Z",
+    "updated_at": "2026-12-04T06:25:02Z",
     "pushed_at": "2026-08-14T17:05:59Z",
     "discovered_at": "2026-08-14T18:22:59.684Z"
   },
@@ -21818,7 +21818,7 @@
     "license": "MIT",
     "created_at": "2026-09-11T11:24:00Z",
     "updated_at": "2026-10-28T23:04:58Z",
-    "pushed_at": "2026-11-28T12:42:48Z",
+    "pushed_at": "2026-12-04T10:14:06Z",
     "discovered_at": "2026-09-11T20:51:52.885Z"
   },
   "mrinvicto/interrupt-theme-astro": {
@@ -21915,7 +21915,7 @@
     "url": "https://github.com/njbSaab/astro-njx-muse",
     "description": "Premium womenswear storefront: Astro + Tailwind v4 — ink-navy editorial, transparent-to-solid masthead, hover mega menu, Shop the Look hotspots.",
     "stars": 3,
-    "forks": 3,
+    "forks": 4,
     "topics": [
       "astro",
       "astro-template",
@@ -23665,7 +23665,7 @@
     "license": null,
     "created_at": "2026-08-24T17:43:30Z",
     "updated_at": "2026-10-06T04:38:35Z",
-    "pushed_at": "2026-11-29T10:19:32Z",
+    "pushed_at": "2026-12-04T08:47:39Z",
     "discovered_at": "2026-10-03T18:51:46.181Z"
   },
   "ali-raza-400/astro.js-and-resend-email-integration": {
@@ -26148,7 +26148,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-12-04T03:34:49Z",
+    "pushed_at": "2026-12-04T10:44:07Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -26556,7 +26556,7 @@
     "license": "MIT",
     "created_at": "2026-10-16T09:48:59Z",
     "updated_at": "2026-11-12T16:53:51Z",
-    "pushed_at": "2026-12-03T14:42:27Z",
+    "pushed_at": "2026-12-04T08:58:04Z",
     "discovered_at": "2026-10-22T00:48:03.116Z"
   },
   "aiduet/lone": {
@@ -26694,7 +26694,7 @@
     "name": "formgong-hq/lattice-astro",
     "url": "https://github.com/formgong-hq/lattice-astro",
     "description": "Lattice — free Astro portfolio template with a working Formgong contact form",
-    "stars": 2,
+    "stars": 3,
     "forks": 1,
     "topics": [
       "astro-theme",
@@ -26705,7 +26705,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-10-22T14:51:15Z",
-    "updated_at": "2026-11-19T11:38:40Z",
+    "updated_at": "2026-12-04T08:32:51Z",
     "pushed_at": "2026-10-22T14:51:24Z",
     "discovered_at": "2026-10-22T18:22:33.795Z"
   },
@@ -28775,7 +28775,7 @@
     "license": "MIT",
     "created_at": "2026-11-06T00:08:06Z",
     "updated_at": "2026-11-24T08:26:30Z",
-    "pushed_at": "2026-12-03T07:55:42Z",
+    "pushed_at": "2026-12-04T10:00:33Z",
     "discovered_at": "2026-11-06T06:21:36.246Z"
   },
   "shuyuncong/blog": {
@@ -28966,7 +28966,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T05:13:41Z",
     "updated_at": "2026-11-14T04:15:29Z",
-    "pushed_at": "2026-12-03T14:49:16Z",
+    "pushed_at": "2026-12-04T08:12:29Z",
     "discovered_at": "2026-11-07T06:18:04.578Z"
   },
   "markopalski/inkyfingers": {
@@ -29867,7 +29867,7 @@
     "license": "MIT",
     "created_at": "2026-11-12T02:24:39Z",
     "updated_at": "2026-11-25T22:24:19Z",
-    "pushed_at": "2026-11-25T11:24:01Z",
+    "pushed_at": "2026-12-04T11:49:09Z",
     "discovered_at": "2026-11-12T06:21:21.032Z"
   },
   "inkstudioagency/mindblossom-astro-theme": {
@@ -30085,7 +30085,7 @@
     "name": "esafev/twoism",
     "url": "https://github.com/esafev/twoism",
     "description": "Astro template for a small personal site with notes and dithered pictures",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "topics": [
       "astro",
@@ -30101,8 +30101,8 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-11-13T20:35:31Z",
-    "updated_at": "2026-12-04T04:05:52Z",
-    "pushed_at": "2026-12-01T18:23:20Z",
+    "updated_at": "2026-12-04T08:38:34Z",
+    "pushed_at": "2026-12-04T09:22:59Z",
     "discovered_at": "2026-11-14T00:30:55.875Z"
   },
   "tsglz/astro-theme-typography": {
@@ -31437,7 +31437,7 @@
     "name": "Velocity-Astro/velocity-cms",
     "url": "https://github.com/Velocity-Astro/velocity-cms",
     "description": "Open-source CMS for Astro, from the Velocity Astro starter kit. Visual page builder, content types, forms, CRM and plugins at /admin. Content lives in SQLite, and edits go live in about a second with no rebuild.",
-    "stars": 10,
+    "stars": 11,
     "forks": 2,
     "topics": [
       "astro",
@@ -31459,7 +31459,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-11-17T19:17:47Z",
-    "updated_at": "2026-11-29T11:27:47Z",
+    "updated_at": "2026-12-04T09:15:16Z",
     "pushed_at": "2026-12-01T15:14:14Z",
     "discovered_at": "2026-11-22T00:34:33.317Z"
   },
@@ -31486,7 +31486,7 @@
     "name": "southwellmedia/velocity",
     "url": "https://github.com/southwellmedia/velocity",
     "description": "Velocity — open-source Astro 7 starter kit with AI agent support. 70 components, Tailwind v4, i18n, strict CSP.",
-    "stars": 120,
+    "stars": 121,
     "forks": 32,
     "topics": [
       "astro",
@@ -31500,7 +31500,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-01-30T01:49:17Z",
-    "updated_at": "2026-11-30T18:49:55Z",
+    "updated_at": "2026-12-04T09:14:42Z",
     "pushed_at": "2026-12-01T00:45:11Z",
     "discovered_at": "2026-11-22T00:34:33.318Z"
   },
@@ -31520,7 +31520,7 @@
     "license": "MIT",
     "created_at": "2026-11-26T07:10:57Z",
     "updated_at": "2026-11-26T07:18:10Z",
-    "pushed_at": "2026-12-03T22:50:50Z",
+    "pushed_at": "2026-12-04T09:32:40Z",
     "discovered_at": "2026-11-22T12:15:52.262Z"
   },
   "srcery-colors/srcery.sh": {
@@ -31631,7 +31631,7 @@
     "name": "Trevoewu/duoism",
     "url": "https://github.com/Trevoewu/duoism",
     "description": "A bilingual, dual-tone Astro theme with automatic Atkinson image dithering, math typesetting, and wide-screen TOC. Derived from Twoism.",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "astro",
@@ -31645,7 +31645,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-23T07:05:25Z",
-    "updated_at": "2026-12-03T12:13:11Z",
+    "updated_at": "2026-12-04T08:53:19Z",
     "pushed_at": "2026-11-23T07:41:02Z",
     "discovered_at": "2026-11-23T12:18:57.274Z"
   },
@@ -32369,11 +32369,11 @@
       "variable-fonts",
       "view-transitions"
     ],
-    "language": "TypeScript",
+    "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-27T02:07:16Z",
-    "updated_at": "2026-12-03T03:55:42Z",
-    "pushed_at": "2026-12-04T04:38:33Z",
+    "updated_at": "2026-12-04T10:40:08Z",
+    "pushed_at": "2026-12-04T09:40:04Z",
     "discovered_at": "2026-11-27T06:21:53.866Z"
   },
   "tianyaooooo/academic-homepage-template": {
@@ -33491,7 +33491,7 @@
     "license": null,
     "created_at": "2026-11-30T13:43:08Z",
     "updated_at": "2026-11-30T13:43:19Z",
-    "pushed_at": "2026-12-02T07:06:05Z",
+    "pushed_at": "2026-12-04T10:20:09Z",
     "discovered_at": "2026-11-30T18:17:15.044Z"
   },
   "vovaddk/beacon": {
@@ -33638,7 +33638,7 @@
     "license": "MIT",
     "created_at": "2026-12-02T19:13:15Z",
     "updated_at": "2026-12-02T19:13:28Z",
-    "pushed_at": "2026-12-04T01:03:43Z",
+    "pushed_at": "2026-12-04T10:12:01Z",
     "discovered_at": "2026-12-03T00:43:03.365Z"
   },
   "osakasaul/getfoxchat-integrations": {
@@ -33727,7 +33727,58 @@
     "license": null,
     "created_at": "2026-09-12T16:13:24Z",
     "updated_at": "2026-12-03T16:55:34Z",
-    "pushed_at": "2026-12-03T20:16:24Z",
+    "pushed_at": "2026-12-04T09:46:34Z",
     "discovered_at": "2026-12-03T18:18:01.567Z"
+  },
+  "betterlib/astro-spec": {
+    "name": "betterlib/astro-spec",
+    "url": "https://github.com/betterlib/astro-spec",
+    "description": "OpenAPI, docs, clients and mocks from the Zod schemas of your Astro Actions",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "api-documentation",
+      "astro",
+      "astro-actions",
+      "astro-integration",
+      "codegen",
+      "json-schema",
+      "msw",
+      "openapi",
+      "openapi3",
+      "typescript",
+      "withastro",
+      "zod"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-12-03T10:24:12Z",
+    "updated_at": "2026-12-04T12:07:51Z",
+    "pushed_at": "2026-12-04T12:06:31Z",
+    "discovered_at": "2026-12-04T12:18:17.316Z"
+  },
+  "betterlib/astro-flash": {
+    "name": "betterlib/astro-flash",
+    "url": "https://github.com/betterlib/astro-flash",
+    "description": "Flash messages for Astro that survive one redirect, with Actions integration",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-actions",
+      "astro-integration",
+      "csrf",
+      "flash",
+      "flash-messages",
+      "middleware",
+      "typescript",
+      "withastro"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-03T10:24:55Z",
+    "updated_at": "2026-12-04T06:43:56Z",
+    "pushed_at": "2026-12-04T06:39:49Z",
+    "discovered_at": "2026-12-04T12:18:17.316Z"
   }
 }
