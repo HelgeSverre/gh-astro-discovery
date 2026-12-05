@@ -1324,5 +1324,44 @@
     "discovered_at": "2026-05-18T10:54:54.925Z",
     "archived_at": "2026-11-26T18:15:17.460Z",
     "archive_reason": "Stale: not seen in search results and last pushed 613 days ago"
+  },
+  "yuhanawa/create-astro-theme": {
+    "name": "Yuhanawa/create-astro-theme",
+    "url": "https://github.com/Yuhanawa/create-astro-theme",
+    "description": "pnpm create astro-theme@latest",
+    "stars": 3,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "create-astro-theme"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2024-12-07T15:35:59Z",
+    "updated_at": "2025-11-24T06:02:29Z",
+    "pushed_at": "2025-11-24T06:02:25Z",
+    "discovered_at": "2026-05-18T10:54:54.925Z",
+    "archived_at": "2026-12-05T18:13:24.850Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 376 days ago"
+  },
+  "abdullahoztuurkk/abdullahoztuurkk.github.io": {
+    "name": "AbdullahOztuurkk/AbdullahOztuurkk.github.io",
+    "url": "https://github.com/AbdullahOztuurkk/AbdullahOztuurkk.github.io",
+    "description": "Personal Website",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-theme"
+    ],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2021-08-29T15:47:14Z",
+    "updated_at": "2026-10-14T12:05:12Z",
+    "pushed_at": "2025-11-22T13:59:11Z",
+    "discovered_at": "2026-05-18T10:54:54.925Z",
+    "archived_at": "2026-12-05T18:13:24.850Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 378 days ago"
   }
 }
