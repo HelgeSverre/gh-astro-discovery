@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1737
-**Last updated:** 2026-12-04T18:15:15.305Z
+**Last updated:** 2026-12-05T00:31:40.046Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [achimismaili/easy-web](https://github.com/achimismaili/easy-web) | 0 | 2026-12-04 | Baseline @easy-web/* package family: shared Astro components... |
-| [hibira-io/astro](https://github.com/hibira-io/astro) | 0 | 2026-12-04 | Hibira for Astro: Live Chat widget on every page, plus realt... |
-| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-04 | Astro integration for the Carve markup language |
-| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-12-04 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
-| [jaamd/jaamd](https://github.com/jaamd/jaamd) | 4 | 2026-12-04 | Markdown, refined.  |
-| [casoon/astro-structured-data](https://github.com/casoon/astro-structured-data) | 2 | 2026-12-04 | Astro integration for automatic JSON-LD structured data gene... |
-| [casoon/pages-theme](https://github.com/casoon/pages-theme) | 0 | 2026-12-04 | Shared Astro theme for the GitHub Pages sites of CASOON open... |
-| [casoon/astro-site-files](https://github.com/casoon/astro-site-files) | 6 | 2026-12-04 | Astro integration that generates robots.txt, llms.txt, sitem... |
-| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 0 | 2026-12-04 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
-| [aziontech/docs](https://github.com/aziontech/docs) | 14 | 2026-12-04 | Documentation for Azion's services and features. |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-04 | Live preview for Payload CMS on server-rendered and static f... |
-| [dadangseo/toko-on-bandung](https://github.com/dadangseo/toko-on-bandung) | 0 | 2026-12-04 | Elegant dark-themed ecommerce store built with Astro, Tailwi... |
-| [jalcalaroot/jalcalaroot.github.io](https://github.com/jalcalaroot/jalcalaroot.github.io) | 0 | 2026-12-04 | Personal site and blog — Astro, matrix/terminal theme, deplo... |
-| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-12-04 | A personal blog built with Astro, based on the Fuwari theme ... |
-| [bonkey/astro-claude-comments](https://github.com/bonkey/astro-claude-comments) | 0 | 2026-12-04 | Comment on a page of your Astro dev site, with or without se... |
+| [achimismaili/easy-web](https://github.com/achimismaili/easy-web) | 0 | 2026-12-05 | Baseline @easy-web/* package family: shared Astro components... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 0 | 2026-12-05 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [hansmartensdev/Astro-Orbit](https://github.com/hansmartensdev/Astro-Orbit) | 3 | 2026-12-04 | A free portfolio and blog theme for Astro. A 3D droplet leav... |
 | [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 127 | 2026-12-04 | A free, lightning-fast, production-ready Astro 7 starter the... |
-| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 204 | 2026-12-04 | The i18n integration for Astro 🧑‍🚀 |
-| [kitschpatrol/astro-media-kit](https://github.com/kitschpatrol/astro-media-kit) | 4 | 2026-12-04 | Astro components for images and video. |
-| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-04 | Modern static blog theme with distinctive anime-style featur... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-04 | Live preview for Payload CMS on server-rendered and static f... |
+| [MainKode-Indonesia/MainKode](https://github.com/MainKode-Indonesia/MainKode) | 0 | 2026-12-04 | MainKode is a fast, dark-themed developer portfolio and proj... |
 | [RPGM-Tools/rpgm-tools-press](https://github.com/RPGM-Tools/rpgm-tools-press) | 0 | 2026-12-04 | Relics & Reckonings (personal blog) and an automated cross-r... |
+| [casoon/astro-structured-data](https://github.com/casoon/astro-structured-data) | 2 | 2026-12-04 | Astro integration for automatic JSON-LD structured data gene... |
+| [casoon/astro-webvitals](https://github.com/casoon/astro-webvitals) | 16 | 2026-12-04 | Track Core Web Vitals & accessibility issues in your Astro s... |
+| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-12-04 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
+| [casoon/astro-site-files](https://github.com/casoon/astro-site-files) | 6 | 2026-12-04 | Astro integration that generates robots.txt, llms.txt, sitem... |
+| [casoon/astro-speed-measure](https://github.com/casoon/astro-speed-measure) | 3 | 2026-12-04 | Measure Astro build performance with integration and Vite ti... |
+| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-04 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
+| [pirateandfox/pagestack](https://github.com/pirateandfox/pagestack) | 0 | 2026-12-04 | A self-hosted block editor for Astro sites. Content stays in... |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-04 | Astro integration for a landing page, docs and OpenAPI refer... |
+| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 204 | 2026-12-04 | The i18n integration for Astro 🧑‍🚀 |
+| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 209 | 2026-12-04 | Crisp, minimalistic personal blog theme built with Astro.js ... |
+| [markd3ng/KIRARI](https://github.com/markd3ng/KIRARI) | 0 | 2026-12-04 | ✨A static blog template built with Astro. |
+| [pixelvault-dev/astro](https://github.com/pixelvault-dev/astro) | 0 | 2026-12-04 | Official Astro integration for PixelVault — responsive Pixel... |
+| [adamhl8/astro-validate-env](https://github.com/adamhl8/astro-validate-env) | 4 | 2026-12-04 | An environment variable validation integration for Astro |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-05T00:31 | 0 | 1089 | 1737 |
 | 2026-12-04T18:15 | 1 | 1089 | 1737 |
 | 2026-12-04T12:18 | 2 | 1088 | 1736 |
 | 2026-12-04T06:21 | 0 | 1090 | 1734 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-03T06:28 | 1 | 1085 | 1730 |
 | 2026-12-03T00:43 | 2 | 1083 | 1729 |
 | 2026-12-02T18:21 | 0 | 1083 | 1727 |
-| 2026-12-02T12:24 | 1 | 1082 | 1727 |
 
 ---
 
