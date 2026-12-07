@@ -2,13 +2,14 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1749
-**Last updated:** 2026-12-06T18:13:21.668Z
+**Total packages tracked:** 1750
+**Last updated:** 2026-12-07T00:34:21.506Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [chrismerkand/icon-bridge](https://github.com/chrismerkand/icon-bridge) | 0 | One icon system. Every framework. Framework-first icon runtime for React, Vue, S... |
 | [incluud/accessible-astro-dashboard](https://github.com/incluud/accessible-astro-dashboard) | 220 | An Accessible Admin Dashboard Theme for Astro with a login page and a dashboard ... |
 | [Secd0g/InkWindow](https://github.com/Secd0g/InkWindow) | 0 | A clean, modern blog theme with excellent readability and beautiful typography. ... |
 | [HexBlank/astro-theme-grove](https://github.com/HexBlank/astro-theme-grove) | 0 |  |
@@ -28,7 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [betterlib/astro-flash](https://github.com/betterlib/astro-flash) | 1 | Flash messages for Astro that survive one redirect, with Actions integration |
 | [handgull/handgull-portfolio](https://github.com/handgull/handgull-portfolio) | 0 | Welcome to my simple portfolio, is made with an astro theme and just tweaked a l... |
 | [dadangseo/toko-on-bandung](https://github.com/dadangseo/toko-on-bandung) | 0 | Elegant dark-themed ecommerce store built with Astro, Tailwind CSS, Nano Stores,... |
-| [sitoanorma/astro](https://github.com/sitoanorma/astro) | 0 | Integrazione Astro per il banner dei cookie di SitoANorma: Consent Mode, tracker... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [chrismerkand/icon-bridge](https://github.com/chrismerkand/icon-bridge) | 0 | 2026-12-07 | One icon system. Every framework. Framework-first icon runti... |
+| [drk1rd/mediakiln](https://github.com/drk1rd/mediakiln) | 1 | 2026-12-06 | Bake the media in a static site so it's ready to stream: fas... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-06 | Live preview for Payload CMS on server-rendered and static f... |
+| [mearashadowfax/DataNova](https://github.com/mearashadowfax/DataNova) | 169 | 2026-12-06 | Open-source Astro website template with TailwindCSS, Keystat... |
+| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-06 | Astro integration for the Carve markup language |
+| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-06 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
+| [moicsam/portfolio](https://github.com/moicsam/portfolio) | 0 | 2026-12-06 | My portfolio, built from an Astro template with a Catppuccin... |
+| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 5 | 2026-12-06 | Showcase site for my Home Assistant custom integrations and ... |
+| [honeok/hlog](https://github.com/honeok/hlog) | 0 | 2026-12-06 | about me! |
+| [theisel/astro-portabletext](https://github.com/theisel/astro-portabletext) | 109 | 2026-12-06 | A flexible library for rendering Portable Text content in As... |
+| [mcxiaochenn/astro-theme-anzhiyu](https://github.com/mcxiaochenn/astro-theme-anzhiyu) | 1 | 2026-12-06 | Anzhiyu 的外貌，Astro 的心 —— 基于 Astro 重构的 AnZhiYu 个人博客主题，保留完整视觉与交... |
+| [mcxiaochenn/Dusklight](https://github.com/mcxiaochenn/Dusklight) | 6 | 2026-12-06 | 基于 Astro 与 Svelte 的高饱和磨砂玻璃个人博客主题，配备寒蝉全圆体与 Maple Mono CN、1280... |
+| [yeskunall/astro-umami](https://github.com/yeskunall/astro-umami) | 69 | 2026-12-06 | 📈 Astro integration to add Umami Analytics to your website |
+| [planetarium1001/astro-versicarium](https://github.com/planetarium1001/astro-versicarium) | 0 | 2026-12-06 |  |
+| [khamudom/kham-token-website](https://github.com/khamudom/kham-token-website) | 0 | 2026-12-06 | Portfolio site for Kham Udom, design engineer / UX engineer:... |
 | [kpab/astro-kepler](https://github.com/kpab/astro-kepler) | 13 | 2026-12-06 | Kepler — a versatile Astro 7 theme for blogs, portfolios, an... |
 | [sisques-labs/sisques-labs-landing](https://github.com/sisques-labs/sisques-labs-landing) | 0 | 2026-12-06 | Landing page for Sisques Labs, a digital product studio. Bui... |
 | [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 9 | 2026-12-06 | An Astro Prometheus nodejs middleware integration for Astro |
-| [khamudom/kham-token-website](https://github.com/khamudom/kham-token-website) | 0 | 2026-12-06 | Portfolio site for Kham Udom, design engineer / UX engineer:... |
 | [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-06 | Astro integration for a landing page, docs and OpenAPI refer... |
 | [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-12-06 | A cinematic, multi-atmosphere Astro theme for personal publi... |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-06 | Live preview for Payload CMS on server-rendered and static f... |
-| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-12-06 | A personal blog built with Astro, based on the Fuwari theme ... |
-| [TamakiRuri/TamakiRuri.github.io](https://github.com/TamakiRuri/TamakiRuri.github.io) | 1 | 2026-12-06 | Ruri’s Blog. Built with Astro and Fuwari theme |
-| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 127 | 2026-12-06 | A free, lightning-fast, production-ready Astro 7 starter the... |
-| [CnBarrier404/astro-theme-misthaven](https://github.com/CnBarrier404/astro-theme-misthaven) | 16 | 2026-12-06 | A clean and minimalist Astro blog theme with calm colors, sp... |
-| [mychiffonn/website](https://github.com/mychiffonn/website) | 7 | 2026-12-06 | Personal academic website built with Astro (al-folio alterna... |
-| [RakibFiha/fiha-astro-theme](https://github.com/RakibFiha/fiha-astro-theme) | 0 | 2026-12-06 | Shared Astro layout, styles and components for bilingual (En... |
-| [nhedger/astro-downgrade-heading](https://github.com/nhedger/astro-downgrade-heading) | 0 | 2026-12-06 | Downgrade Markdown Headings in Astro |
-| [sitoanorma/astro](https://github.com/sitoanorma/astro) | 0 | 2026-12-06 | Integrazione Astro per il banner dei cookie di SitoANorma: C... |
-| [RPeGio/RPeGio_Blog](https://github.com/RPeGio/RPeGio_Blog) | 0 | 2026-12-06 | 基于Astro & Pure theme搭建的个人博客 |
-| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-06 | Astro integration for the Carve markup language |
-| [achimismaili/easy-web](https://github.com/achimismaili/easy-web) | 0 | 2026-12-06 | Baseline @easy-web/* package family: shared Astro components... |
-| [honeok/hlog](https://github.com/honeok/hlog) | 0 | 2026-12-06 | about me! |
-| [dadangseo/toko-on-bandung](https://github.com/dadangseo/toko-on-bandung) | 0 | 2026-12-06 | Elegant dark-themed ecommerce store built with Astro, Tailwi... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-07T00:34 | 1 | 1097 | 1750 |
 | 2026-12-06T18:13 | 0 | 1097 | 1749 |
 | 2026-12-06T12:15 | 3 | 1093 | 1749 |
 | 2026-12-06T06:19 | 0 | 1095 | 1746 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-05T06:19 | 0 | 1089 | 1737 |
 | 2026-12-05T00:31 | 0 | 1089 | 1737 |
 | 2026-12-04T18:15 | 1 | 1089 | 1737 |
-| 2026-12-04T12:18 | 2 | 1088 | 1736 |
 
 ---
 
