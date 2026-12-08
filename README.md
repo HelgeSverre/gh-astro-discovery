@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1758
-**Last updated:** 2026-12-08T12:18:08.749Z
+**Last updated:** 2026-12-08T18:16:02.930Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [yaeouk-rajab/portfolio](https://github.com/yaeouk-rajab/portfolio) | 0 | 2026-12-08 | Personal developer portfolio: Astro + Tailwind, dark termina... |
-| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 204 | 2026-12-08 | The i18n integration for Astro 🧑‍🚀 |
-| [xingcanlee/astro-wisp](https://github.com/xingcanlee/astro-wisp) | 1 | 2026-12-08 | Wisp —— 技术博客主题（Astro 7 + Tailwind 4 + MDX + KaTeX + Pele + E... |
-| [nova1751/astro-butterfly](https://github.com/nova1751/astro-butterfly) | 2 | 2026-12-08 | A Butterfly-style blog theme for Astro — static, fast, acces... |
-| [iamquadcore/astro-quanopy-theme](https://github.com/iamquadcore/astro-quanopy-theme) | 0 | 2026-12-08 | An Astro blog theme |
-| [RPGM-Tools/rpgm-tools-press](https://github.com/RPGM-Tools/rpgm-tools-press) | 0 | 2026-12-08 | Relics & Reckonings (personal blog) and an automated cross-r... |
-| [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-12-08 | A cinematic, multi-atmosphere Astro theme for personal publi... |
-| [jay1803/astro-reading-theme](https://github.com/jay1803/astro-reading-theme) | 0 | 2026-12-08 |  |
-| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-08 | Modern static blog theme with distinctive anime-style featur... |
-| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-08 | Inline 🦔 |
-| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-12-08 | Format 🗻 |
-| [leon-wbr/astro-inertia](https://github.com/leon-wbr/astro-inertia) | 0 | 2026-12-08 | Render any Inertia v3 server's pages with Astro components, ... |
+| [mearashadowfax/DataNova](https://github.com/mearashadowfax/DataNova) | 169 | 2026-12-08 | Open-source Astro website template with TailwindCSS, Keystat... |
+| [netlify-templates/astro-platform-starter](https://github.com/netlify-templates/astro-platform-starter) | 158 | 2026-12-08 | A modern starter based on Astro.js, Tailwind CSS, and Netlif... |
 | [anatolykoptev/astro-landing-kit](https://github.com/anatolykoptev/astro-landing-kit) | 0 | 2026-12-08 | Composable landing-page primitives for Astro — independent l... |
-| [spcaeo/markstage](https://github.com/spcaeo/markstage) | 11 | 2026-12-08 | Edit your Markdown on the real stage. A visual editor for As... |
-| [ElfenB/starlight-static-glossary](https://github.com/ElfenB/starlight-static-glossary) | 1 | 2026-12-08 | Starlight plugin that links glossary terms in your docs at b... |
+| [langehelp-software/bearminion](https://github.com/langehelp-software/bearminion) | 0 | 2026-12-08 | The BearMinion for the bare minimum. A git-based CMS for Ast... |
+| [mcp-tool-shop-org/site-theme](https://github.com/mcp-tool-shop-org/site-theme) | 2 | 2026-12-08 | Multi-template Astro toolkit for landing pages, docs, produc... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-08 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [sisques-labs/sisques-labs-landing](https://github.com/sisques-labs/sisques-labs-landing) | 0 | 2026-12-08 | Landing page for Sisques Labs, a digital product studio. Bui... |
+| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 127 | 2026-12-08 | A free, lightning-fast, production-ready Astro 7 starter the... |
+| [nova1751/astro-butterfly](https://github.com/nova1751/astro-butterfly) | 2 | 2026-12-08 | A Butterfly-style blog theme for Astro — static, fast, acces... |
+| [chocofly233/chocofly233.github.io](https://github.com/chocofly233/chocofly233.github.io) | 0 | 2026-12-08 | 基于 Astro 与 Axi-Theme 的个人博客 |
+| [CnBarrier404/astro-theme-misthaven](https://github.com/CnBarrier404/astro-theme-misthaven) | 16 | 2026-12-08 | A clean and minimalist Astro blog theme with calm colors, sp... |
+| [dileepadev/blog-dileepa-dev](https://github.com/dileepadev/blog-dileepa-dev) | 0 | 2026-12-08 | This is my blog. |
+| [Sensinum/astro-strapi-loader](https://github.com/Sensinum/astro-strapi-loader) | 18 | 2026-12-08 | Integration of Astro with Strapi CMS that enables easy data ... |
+| [iamquadcore/astro-quanopy-theme](https://github.com/iamquadcore/astro-quanopy-theme) | 0 | 2026-12-08 | An Astro blog theme |
 | [mearashadowfax/DomusPicturae](https://github.com/mearashadowfax/DomusPicturae) | 4 | 2026-12-08 | Open-source multilingual Astro + Keystatic website template ... |
-| [yplog/astro-fedifeed](https://github.com/yplog/astro-fedifeed) | 6 | 2026-12-08 | An Astro component that renders the latest posts of a Mastod... |
-| [tsglz/astro-theme-typography](https://github.com/tsglz/astro-theme-typography) | 0 | 2026-12-08 | Rediscover the beauty of typography. |
-| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 6 | 2026-12-08 | Showcase site for my Home Assistant custom integrations and ... |
-| [Tortoiz-Themes/mizar-astro](https://github.com/Tortoiz-Themes/mizar-astro) | 1 | 2026-12-08 | A free link-in-bio theme for Astro: your own Linktree-style ... |
+| [honeok/hlog](https://github.com/honeok/hlog) | 0 | 2026-12-08 | about me! |
+| [LuvGaze/Blog](https://github.com/LuvGaze/Blog) | 1 | 2026-12-08 | ✨ Astro 个人博客 | 暗/亮双主题、双层侧栏(天气·恋爱计时器·音乐·日历·最近更新)、3D 书架、账单仪表盘、... |
+| [spcaeo/markstage](https://github.com/spcaeo/markstage) | 11 | 2026-12-08 | Edit your Markdown on the real stage. A visual editor for As... |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-08 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [nuskey8/astroscrap](https://github.com/nuskey8/astroscrap) | 9 | 2026-12-08 | An Astro integration for creating sites built with bidirecti... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-08T18:16 | 0 | 1101 | 1758 |
 | 2026-12-08T12:18 | 1 | 1100 | 1758 |
 | 2026-12-08T06:21 | 0 | 1100 | 1757 |
 | 2026-12-08T00:30 | 2 | 1098 | 1757 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-07T00:34 | 1 | 1097 | 1750 |
 | 2026-12-06T18:13 | 0 | 1097 | 1749 |
 | 2026-12-06T12:15 | 3 | 1093 | 1749 |
-| 2026-12-06T06:19 | 0 | 1095 | 1746 |
 
 ---
 

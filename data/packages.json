@@ -1413,7 +1413,7 @@
     "url": "https://github.com/theisel/astro-portabletext",
     "description": "An Astro-native renderer for the Portable Text content format.",
     "stars": 109,
-    "forks": 8,
+    "forks": 7,
     "topics": [
       "astro",
       "astro-component",
@@ -4299,7 +4299,7 @@
     "license": "MIT",
     "created_at": "2026-02-22T11:15:22Z",
     "updated_at": "2026-11-12T02:04:39Z",
-    "pushed_at": "2026-12-07T14:35:46Z",
+    "pushed_at": "2026-12-08T17:56:04Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "altner/astro-justified-gallery-layout": {
@@ -5180,7 +5180,7 @@
     "license": null,
     "created_at": "2024-04-02T12:12:23Z",
     "updated_at": "2026-12-04T11:48:49Z",
-    "pushed_at": "2026-12-08T00:42:26Z",
+    "pushed_at": "2026-12-08T17:58:05Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "leonism/astro-batavia": {
@@ -5288,7 +5288,7 @@
     "url": "https://github.com/CloudCannon/jetstream-astro-template",
     "description": "A polished Astro template built on the Component Starter, designed to showcase CloudCannon’s key features and editing capabilities.",
     "stars": 16,
-    "forks": 3,
+    "forks": 4,
     "topics": [
       "astro",
       "astro-template",
@@ -5376,7 +5376,7 @@
     "license": "MIT",
     "created_at": "2025-02-12T17:16:15Z",
     "updated_at": "2026-11-21T06:39:25Z",
-    "pushed_at": "2026-12-07T11:23:26Z",
+    "pushed_at": "2026-12-08T18:03:03Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "zsancc/astro-argon": {
@@ -6182,7 +6182,7 @@
     "license": "MIT",
     "created_at": "2026-02-16T20:16:49Z",
     "updated_at": "2026-11-12T11:30:35Z",
-    "pushed_at": "2026-12-08T10:11:17Z",
+    "pushed_at": "2026-12-08T13:53:09Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "0xdres/astro-devosfera": {
@@ -6477,7 +6477,7 @@
     "license": "MIT",
     "created_at": "2026-01-29T14:40:07Z",
     "updated_at": "2026-11-04T13:12:33Z",
-    "pushed_at": "2026-11-04T13:12:32Z",
+    "pushed_at": "2026-12-08T16:47:50Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "cloudcannon/sendit-astro-template": {
@@ -9142,7 +9142,7 @@
     "name": "atomiechen/astroprint",
     "url": "https://github.com/atomiechen/astroprint",
     "description": "Print-ready Markdown documents for Astro, with normal web preview, paged preview, and PDF export.",
-    "stars": 13,
+    "stars": 14,
     "forks": 1,
     "topics": [
       "astro-integration",
@@ -9156,7 +9156,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-05-16T18:03:17Z",
-    "updated_at": "2026-10-15T09:00:12Z",
+    "updated_at": "2026-12-08T14:35:28Z",
     "pushed_at": "2026-09-19T13:00:44Z",
     "discovered_at": "2026-06-05T13:18:04.752Z"
   },
@@ -9410,7 +9410,7 @@
     "url": "https://github.com/freshjuice-dev/zest",
     "description": "A lightweight, zero-dependency cookie consent toolkit for GDPR/CCPA compliance.",
     "stars": 53,
-    "forks": 42,
+    "forks": 41,
     "topics": [
       "11ty",
       "11ty-plugin",
@@ -10501,7 +10501,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-08T06:20:52Z",
+    "pushed_at": "2026-12-08T17:55:39Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10966,7 +10966,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-04T23:42:41Z",
-    "pushed_at": "2026-12-07T13:23:15Z",
+    "pushed_at": "2026-12-08T17:34:53Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -11400,7 +11400,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-12-06T06:18:21Z",
     "updated_at": "2026-11-11T09:01:50Z",
-    "pushed_at": "2026-12-08T09:53:25Z",
+    "pushed_at": "2026-12-08T14:49:57Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "wangjacks/capsule-x": {
@@ -11797,7 +11797,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-06-28T16:30:26Z",
     "updated_at": "2026-10-28T20:11:10Z",
-    "pushed_at": "2026-12-07T19:04:29Z",
+    "pushed_at": "2026-12-08T17:41:31Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "foxmoe/korikura-theme": {
@@ -14833,7 +14833,7 @@
     "license": "MIT",
     "created_at": "2026-04-12T13:00:57Z",
     "updated_at": "2026-11-11T23:23:22Z",
-    "pushed_at": "2026-12-08T09:12:17Z",
+    "pushed_at": "2026-12-08T17:57:09Z",
     "discovered_at": "2026-07-12T07:02:40.569Z"
   },
   "kevynf/logflow-theme": {
@@ -17457,7 +17457,7 @@
     "license": "MIT",
     "created_at": "2026-07-29T11:30:37Z",
     "updated_at": "2026-12-04T06:24:16Z",
-    "pushed_at": "2026-12-07T17:22:29Z",
+    "pushed_at": "2026-12-08T16:48:21Z",
     "discovered_at": "2026-08-04T12:48:06.957Z"
   },
   "opacedigitalagency/astro-visual-editor": {
@@ -22084,7 +22084,7 @@
     "license": "MIT",
     "created_at": "2026-07-19T14:32:46Z",
     "updated_at": "2026-11-11T16:36:31Z",
-    "pushed_at": "2026-12-05T16:08:39Z",
+    "pushed_at": "2026-12-08T16:04:29Z",
     "discovered_at": "2026-09-14T12:31:05.550Z"
   },
   "icesniperring/astro-pure-blog": {
@@ -22124,7 +22124,7 @@
     "license": "MIT",
     "created_at": "2026-09-15T14:09:05Z",
     "updated_at": "2026-11-30T19:25:20Z",
-    "pushed_at": "2026-12-08T08:26:28Z",
+    "pushed_at": "2026-12-08T16:07:24Z",
     "discovered_at": "2026-09-15T21:10:38.607Z"
   },
   "pierquinto/astrology-standard": {
@@ -23049,7 +23049,7 @@
     "name": "SingyanLabs/Quasar-Astro-Theme",
     "url": "https://github.com/SingyanLabs/Quasar-Astro-Theme",
     "description": "A cosmic-inspired Astro theme, grounded in terrestrial stability. Designed for simplicity, performance, and seamless content creation.     一款灵感源自宇宙的 Astro 主题，以地球的稳定性为基础。设计简洁、性能卓越，为流畅地书写博客而生。",
-    "stars": 5,
+    "stars": 4,
     "forks": 0,
     "topics": [
       "astro",
@@ -23066,7 +23066,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-07-17T15:53:19Z",
-    "updated_at": "2026-12-05T08:32:13Z",
+    "updated_at": "2026-12-08T12:22:14Z",
     "pushed_at": "2026-12-05T09:16:29Z",
     "discovered_at": "2026-09-27T18:22:20.934Z"
   },
@@ -26491,7 +26491,7 @@
     "license": "MIT",
     "created_at": "2026-10-16T09:48:59Z",
     "updated_at": "2026-11-12T16:53:51Z",
-    "pushed_at": "2026-12-05T09:06:50Z",
+    "pushed_at": "2026-12-08T17:56:14Z",
     "discovered_at": "2026-10-22T00:48:03.116Z"
   },
   "aiduet/lone": {
@@ -26977,7 +26977,7 @@
     "name": "max-ostapenko/starlight-md-txt",
     "url": "https://github.com/max-ostapenko/starlight-md-txt",
     "description": "Starlight plugin to expose documentation pages as raw, agent-friendly Markdown at .md.txt URLs",
-    "stars": 2,
+    "stars": 3,
     "forks": 1,
     "topics": [
       "astro",
@@ -26990,7 +26990,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-06-17T19:18:51Z",
-    "updated_at": "2026-11-03T00:23:27Z",
+    "updated_at": "2026-12-08T16:09:03Z",
     "pushed_at": "2026-12-01T13:52:04Z",
     "discovered_at": "2026-10-26T00:51:13.576Z"
   },
@@ -27515,7 +27515,7 @@
     "license": "MIT",
     "created_at": "2026-10-04T16:48:12Z",
     "updated_at": "2026-11-08T22:49:17Z",
-    "pushed_at": "2026-12-04T18:23:51Z",
+    "pushed_at": "2026-12-08T12:59:13Z",
     "discovered_at": "2026-10-28T12:21:10.021Z"
   },
   "contentrain/contentrain-starter-astro-landing": {
@@ -27676,7 +27676,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-07T15:05:37Z",
+    "pushed_at": "2026-12-08T15:00:41Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -28187,7 +28187,7 @@
     "license": "MIT",
     "created_at": "2025-05-30T10:47:59Z",
     "updated_at": "2026-11-03T20:34:11Z",
-    "pushed_at": "2026-11-14T03:08:47Z",
+    "pushed_at": "2026-12-08T16:43:56Z",
     "discovered_at": "2026-11-02T12:19:17.498Z"
   },
   "itboy365/firefly": {
@@ -28433,7 +28433,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-04T00:01:14Z",
     "updated_at": "2026-12-04T12:21:13Z",
-    "pushed_at": "2026-12-08T08:51:36Z",
+    "pushed_at": "2026-12-08T15:59:47Z",
     "discovered_at": "2026-11-04T00:31:00.233Z"
   },
   "themesengine/software-engineer-portfolio-astro-theme": {
@@ -28983,7 +28983,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T16:47:18Z",
     "updated_at": "2026-12-08T11:14:20Z",
-    "pushed_at": "2026-12-08T11:52:38Z",
+    "pushed_at": "2026-12-08T17:31:56Z",
     "discovered_at": "2026-11-07T18:13:11.847Z"
   },
   "saltedlolly/astro-atmosphere-publishing": {
@@ -29022,7 +29022,7 @@
     "license": "MIT",
     "created_at": "2026-09-09T09:19:59Z",
     "updated_at": "2026-12-01T19:06:38Z",
-    "pushed_at": "2026-12-06T21:01:07Z",
+    "pushed_at": "2026-12-08T16:04:56Z",
     "discovered_at": "2026-11-07T18:13:11.848Z"
   },
   "anatolykoptev/astro-rabbit-kit": {
@@ -29868,7 +29868,7 @@
     "license": null,
     "created_at": "2026-11-12T17:08:12Z",
     "updated_at": "2026-11-12T17:53:00Z",
-    "pushed_at": "2026-12-08T12:13:34Z",
+    "pushed_at": "2026-12-08T14:57:29Z",
     "discovered_at": "2026-11-12T18:14:57.348Z"
   },
   "smallbench-labs/astro-lab-site-lite": {
@@ -30127,7 +30127,7 @@
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-11-14T14:44:45Z",
-    "updated_at": "2026-12-07T15:09:42Z",
+    "updated_at": "2026-12-08T13:12:25Z",
     "pushed_at": "2026-11-18T09:36:05Z",
     "discovered_at": "2026-11-14T18:13:11.711Z"
   },
@@ -30719,7 +30719,7 @@
     "license": "MIT",
     "created_at": "2026-11-18T14:18:50Z",
     "updated_at": "2026-11-19T18:06:24Z",
-    "pushed_at": "2026-12-08T05:05:19Z",
+    "pushed_at": "2026-12-08T13:45:18Z",
     "discovered_at": "2026-11-19T00:33:02.150Z"
   },
   "adaptiveagentstudio/astro-integration-tracker-updates": {
@@ -30855,7 +30855,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-19T15:50:26Z",
     "updated_at": "2026-11-19T15:50:39Z",
-    "pushed_at": "2026-12-07T08:59:47Z",
+    "pushed_at": "2026-12-08T17:05:36Z",
     "discovered_at": "2026-11-19T18:14:45.993Z"
   },
   "thanatophilia/blog": {
@@ -31713,7 +31713,7 @@
     "license": "MIT",
     "created_at": "2026-11-24T02:47:03Z",
     "updated_at": "2026-11-24T02:47:18Z",
-    "pushed_at": "2026-12-01T15:10:46Z",
+    "pushed_at": "2026-12-08T14:34:53Z",
     "discovered_at": "2026-11-24T06:21:14.333Z"
   },
   "xsynaptic/astro-comments": {
@@ -32120,7 +32120,7 @@
     "license": "MIT",
     "created_at": "2026-11-25T09:54:01Z",
     "updated_at": "2026-11-25T17:35:16Z",
-    "pushed_at": "2026-12-08T11:10:29Z",
+    "pushed_at": "2026-12-08T16:39:26Z",
     "discovered_at": "2026-11-25T18:14:14.304Z"
   },
   "shipthemes/smoketest": {
@@ -32976,7 +32976,7 @@
     "url": "https://github.com/rhizomatics/hq-stats",
     "description": "Collect stats on downloads, clones, installs and page views for open source products. Part of the HQ suite",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "analytics",
       "astro",
@@ -33001,7 +33001,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-19T18:43:34Z",
     "updated_at": "2026-11-28T12:51:39Z",
-    "pushed_at": "2026-12-04T01:32:43Z",
+    "pushed_at": "2026-12-08T14:29:31Z",
     "discovered_at": "2026-11-28T18:13:38.441Z"
   },
   "alessio-create/site-starter": {
@@ -33272,7 +33272,7 @@
     "url": "https://github.com/nuskey8/astroscrap",
     "description": "An Astro integration for creating sites built with bidirectional links, similar to Cosense (formerly Scrapbox).",
     "stars": 9,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "astro",
       "astro-integration"
@@ -33281,7 +33281,7 @@
     "license": "MIT",
     "created_at": "2026-11-30T10:29:17Z",
     "updated_at": "2026-12-06T22:35:13Z",
-    "pushed_at": "2026-12-06T09:43:00Z",
+    "pushed_at": "2026-12-08T14:58:04Z",
     "discovered_at": "2026-11-30T12:18:40.244Z"
   },
   "aymu-dev/flowy-astro-template": {
@@ -33669,7 +33669,7 @@
     "name": "betterlib/astro-spec",
     "url": "https://github.com/betterlib/astro-spec",
     "description": "OpenAPI, docs, clients and mocks from the Zod schemas of your Astro Actions",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [
       "api-documentation",
@@ -33688,7 +33688,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-12-03T10:24:12Z",
-    "updated_at": "2026-12-05T00:44:21Z",
+    "updated_at": "2026-12-08T12:22:30Z",
     "pushed_at": "2026-12-04T13:19:19Z",
     "discovered_at": "2026-12-04T12:18:17.316Z"
   },
@@ -33747,7 +33747,7 @@
     "name": "MuhammadAhmadZia/astro-seo-check",
     "url": "https://github.com/MuhammadAhmadZia/astro-seo-check",
     "description": "Catch SEO mistakes in Astro and static sites at build time. Free, open source (npm), with an agent skill for Claude Code, Codex and Cursor.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "agent-skills",
@@ -33763,7 +33763,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-12-05T05:20:46Z",
-    "updated_at": "2026-12-05T06:47:23Z",
+    "updated_at": "2026-12-08T16:55:40Z",
     "pushed_at": "2026-12-05T05:21:05Z",
     "discovered_at": "2026-12-05T12:15:59.564Z"
   },
@@ -33771,7 +33771,7 @@
     "name": "MuhammadAhmadZia/astro-ai-ready",
     "url": "https://github.com/MuhammadAhmadZia/astro-ai-ready",
     "description": "Generate llms.txt and llms-full.txt for any Astro site on every build. Free, open source (npm), with an agent skill for Claude Code, Codex and Cursor.",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [
       "agent-skills",
@@ -33787,7 +33787,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-12-05T05:01:49Z",
-    "updated_at": "2026-12-05T06:47:04Z",
+    "updated_at": "2026-12-08T16:55:44Z",
     "pushed_at": "2026-12-05T05:02:06Z",
     "discovered_at": "2026-12-05T12:15:59.564Z"
   },
@@ -34298,7 +34298,7 @@
     "license": "MIT",
     "created_at": "2026-12-08T08:21:49Z",
     "updated_at": "2026-12-08T10:49:01Z",
-    "pushed_at": "2026-12-08T08:32:00Z",
+    "pushed_at": "2026-12-08T12:33:52Z",
     "discovered_at": "2026-12-08T12:18:08.740Z"
   }
 }
