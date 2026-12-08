@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1757
-**Last updated:** 2026-12-08T00:30:58.146Z
+**Last updated:** 2026-12-08T06:21:16.067Z
 
 ## 📦 Recently Discovered
 
@@ -48,7 +48,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [WhitePaper233/yukina](https://github.com/WhitePaper233/yukina) | 288 | Simple and Elegant Astro Blog Template. |
 | [robertguss/Astro-Theme-Creek](https://github.com/robertguss/Astro-Theme-Creek) | 286 | A theme for Astro |
 | [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | Inline 🦔 |
-| [lin-stephanie/astro-antfustyle-theme](https://github.com/lin-stephanie/astro-antfustyle-theme) | 278 | A flexible and feature-rich Astro theme for developers and creators. |
+| [lin-stephanie/astro-antfustyle-theme](https://github.com/lin-stephanie/astro-antfustyle-theme) | 279 | A flexible and feature-rich Astro theme for developers and creators. |
 | [Gothsec/dark-minimal](https://github.com/Gothsec/dark-minimal) | 277 | Official Astro theme portfolio template built with React, TypeScript & Tailwind ... |
 | [davidvkimball/astro-modular](https://github.com/davidvkimball/astro-modular) | 244 | A flexible Astro blog theme designed for Obsidian users. |
 | [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | Well configurable breadcrumb component for Astro.js. Create breadcrumbs complete... |
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [LekoArts/astro-loaders](https://github.com/LekoArts/astro-loaders) | 24 | 2026-12-08 | Loaders for Astro's Content Layer |
-| [leon-wbr/astro-inertia](https://github.com/leon-wbr/astro-inertia) | 0 | 2026-12-07 | Render any Inertia v3 server's pages with Astro components, ... |
-| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-07 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [chrismerkand/icon-bridge](https://github.com/chrismerkand/icon-bridge) | 0 | 2026-12-07 | One icon system. Every framework. Framework-first icon runti... |
-| [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | 2026-12-07 | Well configurable breadcrumb component for Astro.js. Create ... |
-| [ncollin/portfolio](https://github.com/ncollin/portfolio) | 1 | 2026-12-07 | Personal portfolio built with Astro and a two-brand design s... |
-| [ecelustka/astro-glyphcut](https://github.com/ecelustka/astro-glyphcut) | 3 | 2026-12-07 | Astro font provider that subsets fonts to the glyphs your si... |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-07 | Live preview for Payload CMS on server-rendered and static f... |
-| [TeamNexum/NexumWebsite](https://github.com/TeamNexum/NexumWebsite) | 0 | 2026-12-07 | Site vitrine de Nexum : un clic, tout ton setup. Astro, thèm... |
-| [BlackWild/astro-myst](https://github.com/BlackWild/astro-myst) | 0 | 2026-12-07 | MyST Markdown loader for Astro. |
-| [arnoldwender/wm-project-astro-components](https://github.com/arnoldwender/wm-project-astro-components) | 48 | 2026-12-07 | 150+ production-ready, accessible, GDPR-compliant Astro comp... |
-| [AdaptiveAgentStudio/astro-integration-tracker-updates](https://github.com/AdaptiveAgentStudio/astro-integration-tracker-updates) | 0 | 2026-12-07 | Installazione e aggiornamenti di Astro Integration Tracker p... |
-| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-12-07 | A personal blog built with Astro, based on the Fuwari theme ... |
-| [satheez/jwt-decoder](https://github.com/satheez/jwt-decoder) | 0 | 2026-12-07 | JWT Explorer - A powerful, client-side JWT decoder and explo... |
-| [advanced-astro/split](https://github.com/advanced-astro/split) | 6 | 2026-12-07 | Port of Split template by One Page Love to Astro 👨‍🚀 |
-| [yeskunall/astro-umami](https://github.com/yeskunall/astro-umami) | 69 | 2026-12-07 | 📈 Astro integration to add Umami Analytics to your website |
-| [aziontech/docs](https://github.com/aziontech/docs) | 14 | 2026-12-07 | Documentation for Azion's services and features. |
-| [advanced-astro/rocketbase](https://github.com/advanced-astro/rocketbase) | 4 | 2026-12-07 | 🚀 This Astro template offers more than 'Just the Basics', p... |
-| [ollijunes/markdown-copies](https://github.com/ollijunes/markdown-copies) | 0 | 2026-12-07 | Give every page of a static site a Markdown copy, a link to ... |
-| [hammadxcm/fyniti](https://github.com/hammadxcm/fyniti) | 4 | 2026-12-07 | FYNITI — IT Solutions & Digital Innovation | Astro 6 + Tailw... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-08 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [chrismerkand/icon-bridge](https://github.com/chrismerkand/icon-bridge) | 0 | 2026-12-08 | One icon system. Every framework. Framework-first icon runti... |
+| [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-12-08 | A cinematic, multi-atmosphere Astro theme for personal publi... |
+| [x1ao-yu/blog](https://github.com/x1ao-yu/blog) | 0 | 2026-12-08 | Astro blog theme template. |
+| [dgesteves/ondocs](https://github.com/dgesteves/ondocs) | 13 | 2026-12-08 | Open-source Ask AI for your docs, with an MCP server for age... |
+| [ecelustka/astro-glyphcut](https://github.com/ecelustka/astro-glyphcut) | 3 | 2026-12-08 | Astro font provider that subsets fonts to the glyphs your si... |
+| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-08 | Inline 🦔 |
+| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-08 | Modern static blog theme with distinctive anime-style featur... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-08 | Live preview for Payload CMS on server-rendered and static f... |
+| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-08 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-08 | Astro integration for a landing page, docs and OpenAPI refer... |
+| [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | 2026-12-08 | Well configurable breadcrumb component for Astro.js. Create ... |
+| [xingcanlee/astro-wisp](https://github.com/xingcanlee/astro-wisp) | 1 | 2026-12-08 | Wisp —— 技术博客主题（Astro 7 + Tailwind 4 + MDX + KaTeX + Pele + E... |
+| [ncollin/portfolio](https://github.com/ncollin/portfolio) | 1 | 2026-12-08 | Personal portfolio built with Astro and a two-brand design s... |
+| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 5 | 2026-12-08 | Showcase site for my Home Assistant custom integrations and ... |
+| [MarkOpalski/inkyfingers](https://github.com/MarkOpalski/inkyfingers) | 1 | 2026-12-08 | astro paper theme, inky fingers. |
+| [spcaeo/markstage](https://github.com/spcaeo/markstage) | 11 | 2026-12-08 | Edit your Markdown on the real stage. A visual editor for As... |
+| [IgnacioBarraza/kobo](https://github.com/IgnacioBarraza/kobo) | 0 | 2026-12-08 | Kobo is my brand new portfolio, created to reflect my identi... |
+| [felix-berlin/astro-matomo](https://github.com/felix-berlin/astro-matomo) | 21 | 2026-12-08 | Matomo integration for Astro |
+| [kokitree/Inkline](https://github.com/kokitree/Inkline) | 0 | 2026-12-08 | Inkline is a minimal, writer-first blog theme for Astro. It ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-08T06:21 | 0 | 1100 | 1757 |
 | 2026-12-08T00:30 | 2 | 1098 | 1757 |
 | 2026-12-07T18:15 | 0 | 1100 | 1755 |
 | 2026-12-07T12:18 | 1 | 1100 | 1755 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-06T12:15 | 3 | 1093 | 1749 |
 | 2026-12-06T06:19 | 0 | 1095 | 1746 |
 | 2026-12-06T00:33 | 1 | 1094 | 1746 |
-| 2026-12-05T18:13 | 4 | 1090 | 1745 |
 
 ---
 
