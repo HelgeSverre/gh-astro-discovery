@@ -2,13 +2,16 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1760
-**Last updated:** 2026-12-09T06:25:11.152Z
+**Total packages tracked:** 1763
+**Last updated:** 2026-12-09T12:21:52.418Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [sidhanth-povil/astrosuite-seo](https://github.com/sidhanth-povil/astrosuite-seo) | 0 | All-in-one SEO for Astro: robots.txt, sitemap, schema.org, llms.txt, broken-link... |
+| [julfabre/astro-inline-edit](https://github.com/julfabre/astro-inline-edit) | 0 | Edit your Astro site's texts directly on the page in dev mode. YAML files in you... |
+| [doyzfin/launchdeck-astro-lite](https://github.com/doyzfin/launchdeck-astro-lite) | 0 | Free MIT Astro + Tailwind CSS waitlist and coming-soon starter. Lite edition of ... |
 | [Inkstudioagency/Novaform-Astro-Theme-V2](https://github.com/Inkstudioagency/Novaform-Astro-Theme-V2) | 0 |  |
 | [jambasoft/devartia-astro-theme](https://github.com/jambasoft/devartia-astro-theme) | 0 |  |
 | [ElfenB/starlight-static-glossary](https://github.com/ElfenB/starlight-static-glossary) | 1 | Starlight plugin that links glossary terms in your docs at build time, generates... |
@@ -26,9 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [HexBlank/astro-theme-grove](https://github.com/HexBlank/astro-theme-grove) | 0 |  |
 | [chrismerkand/astro-icon-bridge](https://github.com/chrismerkand/astro-icon-bridge) | 0 | A unified icon integration for Astro, bridging SVG collections, framework compon... |
 | [ppixiu/astro-theme-code](https://github.com/ppixiu/astro-theme-code) | 10 | 一个简单的 Astro 博客主题。 |
-| [ethanmakes/astro-folio](https://github.com/ethanmakes/astro-folio) | 2 | Folio — a clean, fast blog theme for Astro, rebuilt from astro-gyoza on the late... |
-| [aymu-dev/free-astro-themes](https://github.com/aymu-dev/free-astro-themes) | 2 | 5 free, multi-page Astro themes and templates for SaaS and fintech, with inner p... |
-| [bonkey/astro-agentic-editor](https://github.com/bonkey/astro-agentic-editor) | 0 | Comment on a page of your Astro dev site, with or without selected text, and an ... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [casoon/astro-webvitals](https://github.com/casoon/astro-webvitals) | 16 | 2026-12-09 | Track Core Web Vitals & accessibility issues in your Astro s... |
-| [casoon/pages-theme](https://github.com/casoon/pages-theme) | 0 | 2026-12-09 | Shared Astro theme for the GitHub Pages sites of CASOON open... |
-| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-09 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [l3onkers/l3onkers.github.io](https://github.com/l3onkers/l3onkers.github.io) | 1 | 2026-12-09 | 🧬 My personal website with a list of my projects that help ... |
-| [nuskey8/astroscrap](https://github.com/nuskey8/astroscrap) | 9 | 2026-12-09 | An Astro integration for creating sites built with bidirecti... |
-| [spcaeo/markstage](https://github.com/spcaeo/markstage) | 11 | 2026-12-09 | Edit your Markdown on the real stage. A visual editor for As... |
+| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 1 | 2026-12-09 | Turn long Markdown, text into a quiet, paged reading shelf. ... |
 | [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-09 | Modern static blog theme with distinctive anime-style featur... |
-| [xsynaptic/astro-comments](https://github.com/xsynaptic/astro-comments) | 0 | 2026-12-09 | Static, moderated comments for Astro sites: a submission han... |
-| [nova1751/astro-butterfly](https://github.com/nova1751/astro-butterfly) | 2 | 2026-12-09 | A Butterfly-style blog theme for Astro — static, fast, acces... |
-| [kpab/astro-keel](https://github.com/kpab/astro-keel) | 27 | 2026-12-09 | Astro Keel — a minimal, neutral, and modern portfolio and bl... |
-| [Inkstudioagency/Novaform-Astro-Theme-V2](https://github.com/Inkstudioagency/Novaform-Astro-Theme-V2) | 0 | 2026-12-09 |  |
-| [talisraeli/talisrae.li](https://github.com/talisraeli/talisrae.li) | 0 | 2026-12-09 | WinForms-themed portfolio of Tal Israeli, a software enginee... |
-| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 204 | 2026-12-09 | The i18n integration for Astro 🧑‍🚀 |
-| [felix-berlin/astro-matomo](https://github.com/felix-berlin/astro-matomo) | 21 | 2026-12-09 | Matomo integration for Astro |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-09 | Live preview for Payload CMS on server-rendered and static f... |
-| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-09 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
-| [shishkin/astro-asciidoc](https://github.com/shishkin/astro-asciidoc) | 44 | 2026-12-09 | Support AsciiDoc pages in Astro |
-| [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | 2026-12-09 | Well configurable breadcrumb component for Astro.js. Create ... |
-| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 127 | 2026-12-09 | A free, lightning-fast, production-ready Astro 7 starter the... |
-| [achimismaili/easy-web](https://github.com/achimismaili/easy-web) | 0 | 2026-12-09 | Baseline @easy-web/* package family: shared Astro components... |
+| [yaeouk-rajab/portfolio](https://github.com/yaeouk-rajab/portfolio) | 0 | 2026-12-09 | Personal developer portfolio: Astro + Tailwind, dark termina... |
+| [monakit/monakit](https://github.com/monakit/monakit) | 57 | 2026-12-09 | An Astro theme featuring multi-format content including know... |
+| [Xinglan233/Xinglan233.github.io](https://github.com/Xinglan233/Xinglan233.github.io) | 1 | 2026-12-09 | 使用 Astro Theme Pure 构建的个人博客 |
+| [spcaeo/markstage](https://github.com/spcaeo/markstage) | 11 | 2026-12-09 | Edit your Markdown on the real stage. A visual editor for As... |
+| [yeskunall/astro-umami](https://github.com/yeskunall/astro-umami) | 69 | 2026-12-09 | 📈 Astro integration to add Umami Analytics to your website |
+| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-12-09 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
+| [sidhanth-povil/astrosuite-seo](https://github.com/sidhanth-povil/astrosuite-seo) | 0 | 2026-12-09 | All-in-one SEO for Astro: robots.txt, sitemap, schema.org, l... |
+| [JustGoodUI/ovidius-astro-theme](https://github.com/JustGoodUI/ovidius-astro-theme) | 116 | 2026-12-09 | Ovidius - a single-author blog theme for Astro.js. |
+| [maiobarbero/astro_academia](https://github.com/maiobarbero/astro_academia) | 75 | 2026-12-09 | Astro Academia is an Astro template for a personal academic ... |
+| [julfabre/astro-inline-edit](https://github.com/julfabre/astro-inline-edit) | 0 | 2026-12-09 | Edit your Astro site's texts directly on the page in dev mod... |
+| [casoon/astro-structured-data](https://github.com/casoon/astro-structured-data) | 2 | 2026-12-09 | Astro integration for automatic JSON-LD structured data gene... |
+| [casoon/astro-site-files](https://github.com/casoon/astro-site-files) | 6 | 2026-12-09 | Astro integration that generates robots.txt, llms.txt, sitem... |
+| [anatolykoptev/astro-landing-kit](https://github.com/anatolykoptev/astro-landing-kit) | 0 | 2026-12-09 | Composable landing-page primitives for Astro — independent l... |
+| [xingwangzhe/stalux](https://github.com/xingwangzhe/stalux) | 42 | 2026-12-09 | Astro 博客主题，支持中文字体子集和 Pagefind 搜索。可从源码运行，也可作为 Astro 集成安装。 |
+| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-09 | Inline 🦔 |
+| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-12-09 | Format 🗻 |
+| [ElfenB/starlight-static-glossary](https://github.com/ElfenB/starlight-static-glossary) | 1 | 2026-12-09 | Starlight plugin that links glossary terms in your docs at b... |
+| [casoon/astro-webvitals](https://github.com/casoon/astro-webvitals) | 16 | 2026-12-09 | Track Core Web Vitals & accessibility issues in your Astro s... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-09T12:21 | 3 | 1099 | 1763 |
 | 2026-12-09T06:25 | 1 | 1099 | 1760 |
 | 2026-12-09T00:31 | 1 | 1100 | 1759 |
 | 2026-12-08T18:16 | 0 | 1101 | 1758 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-07T18:15 | 0 | 1100 | 1755 |
 | 2026-12-07T12:18 | 1 | 1100 | 1755 |
 | 2026-12-07T06:29 | 5 | 1095 | 1754 |
-| 2026-12-07T00:34 | 1 | 1097 | 1750 |
 
 ---
 
