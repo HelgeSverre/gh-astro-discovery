@@ -210,7 +210,7 @@
     "license": "MIT",
     "created_at": "2023-07-25T17:55:52Z",
     "updated_at": "2026-10-17T05:33:11Z",
-    "pushed_at": "2026-12-09T01:37:09Z",
+    "pushed_at": "2026-12-10T00:59:22Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "aziontech/docs": {
@@ -304,7 +304,7 @@
     "license": "MIT",
     "created_at": "2024-12-04T21:29:15Z",
     "updated_at": "2026-10-03T14:56:59Z",
-    "pushed_at": "2026-12-08T22:58:48Z",
+    "pushed_at": "2026-12-10T02:54:08Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "twocaretcat/tally": {
@@ -2629,7 +2629,7 @@
     "license": "MIT",
     "created_at": "2023-06-08T03:40:53Z",
     "updated_at": "2026-12-09T11:51:38Z",
-    "pushed_at": "2026-12-09T19:02:06Z",
+    "pushed_at": "2026-12-10T04:13:45Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "roedwin-afk/astro-blog-kit": {
@@ -5180,7 +5180,7 @@
     "license": null,
     "created_at": "2024-04-02T12:12:23Z",
     "updated_at": "2026-12-04T11:48:49Z",
-    "pushed_at": "2026-12-08T17:58:05Z",
+    "pushed_at": "2026-12-10T00:57:30Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "leonism/astro-batavia": {
@@ -5502,7 +5502,7 @@
     "name": "D-Sketon/astro-theme-reimu",
     "url": "https://github.com/D-Sketon/astro-theme-reimu",
     "description": "一款博丽灵梦风格的Astro主题 | A Hakurei Reimu style Astro theme. 💘Touhou💘",
-    "stars": 81,
+    "stars": 82,
     "forks": 10,
     "topics": [
       "astro",
@@ -5523,7 +5523,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2024-02-10T13:01:41Z",
-    "updated_at": "2026-12-09T03:19:48Z",
+    "updated_at": "2026-12-10T06:07:35Z",
     "pushed_at": "2026-05-13T15:14:18Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -5596,7 +5596,7 @@
     "license": "MIT",
     "created_at": "2023-08-30T09:47:25Z",
     "updated_at": "2026-11-12T00:16:20Z",
-    "pushed_at": "2026-12-07T21:50:25Z",
+    "pushed_at": "2026-12-10T01:16:28Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "protomorph/astromorph": {
@@ -5737,7 +5737,7 @@
     "license": null,
     "created_at": "2023-08-12T22:06:38Z",
     "updated_at": "2026-09-25T13:01:57Z",
-    "pushed_at": "2026-12-07T21:33:00Z",
+    "pushed_at": "2026-12-10T01:47:10Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "crrashh1542/astro-theme-rudeus": {
@@ -6948,7 +6948,7 @@
     "name": "lxchapu/astro-gyoza",
     "url": "https://github.com/lxchapu/astro-gyoza",
     "description": "A simple and cute static blog template built with Astro and React.🥟🥟🥟",
-    "stars": 316,
+    "stars": 315,
     "forks": 126,
     "topics": [
       "astro",
@@ -6958,7 +6958,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2024-04-26T09:06:47Z",
-    "updated_at": "2026-12-08T07:04:50Z",
+    "updated_at": "2026-12-10T03:27:53Z",
     "pushed_at": "2026-08-06T12:23:30Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -10501,7 +10501,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-08T17:55:39Z",
+    "pushed_at": "2026-12-10T05:42:20Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -11400,7 +11400,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-12-06T06:18:21Z",
     "updated_at": "2026-11-11T09:01:50Z",
-    "pushed_at": "2026-12-09T18:35:45Z",
+    "pushed_at": "2026-12-10T05:07:24Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "wangjacks/capsule-x": {
@@ -11797,7 +11797,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-06-28T16:30:26Z",
     "updated_at": "2026-10-28T20:11:10Z",
-    "pushed_at": "2026-12-09T17:58:18Z",
+    "pushed_at": "2026-12-10T04:13:26Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "foxmoe/korikura-theme": {
@@ -13224,7 +13224,7 @@
     "license": null,
     "created_at": "2025-08-13T02:14:34Z",
     "updated_at": "2026-11-11T07:17:32Z",
-    "pushed_at": "2026-11-18T12:45:22Z",
+    "pushed_at": "2026-12-10T05:02:41Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "t-morris/astro-colony": {
@@ -14834,7 +14834,7 @@
     "license": "MIT",
     "created_at": "2026-04-12T13:00:57Z",
     "updated_at": "2026-11-11T23:23:22Z",
-    "pushed_at": "2026-12-09T10:17:55Z",
+    "pushed_at": "2026-12-10T05:23:14Z",
     "discovered_at": "2026-07-12T07:02:40.569Z"
   },
   "kevynf/logflow-theme": {
@@ -18264,7 +18264,7 @@
     "license": "MIT",
     "created_at": "2026-05-30T16:26:28Z",
     "updated_at": "2026-11-11T23:28:00Z",
-    "pushed_at": "2026-12-09T01:39:33Z",
+    "pushed_at": "2026-12-10T06:05:20Z",
     "discovered_at": "2026-08-12T12:24:34.892Z"
   },
   "markopalski/markoastro": {
@@ -20631,7 +20631,7 @@
     "url": "https://github.com/rightdoor/citrus-grid",
     "description": "A lightweight static blog theme based on Astro.",
     "stars": 9,
-    "forks": 4,
+    "forks": 3,
     "topics": [
       "astro",
       "astro-theme",
@@ -25356,7 +25356,7 @@
     "license": "MIT",
     "created_at": "2026-09-20T00:51:54Z",
     "updated_at": "2026-10-15T01:14:30Z",
-    "pushed_at": "2026-10-15T01:14:27Z",
+    "pushed_at": "2026-12-10T02:04:03Z",
     "discovered_at": "2026-10-14T06:32:17.175Z"
   },
   "otnc/astro-adapter-cloudflare-pages": {
@@ -25484,7 +25484,7 @@
     "license": "MIT",
     "created_at": "2026-10-02T08:24:51Z",
     "updated_at": "2026-11-11T05:48:37Z",
-    "pushed_at": "2026-10-31T20:37:57Z",
+    "pushed_at": "2026-12-10T03:07:25Z",
     "discovered_at": "2026-10-15T00:46:47.674Z"
   },
   "blackwild/astro-myst": {
@@ -27899,7 +27899,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-08T10:55:47Z",
-    "pushed_at": "2026-12-08T07:33:40Z",
+    "pushed_at": "2026-12-10T01:27:52Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -30112,8 +30112,8 @@
     "name": "xocothemes/lucenta",
     "url": "https://github.com/xocothemes/lucenta",
     "description": "Lucenta is an Astro theme for design studios, creative agencies and portfolios that want the work to do the talking. ",
-    "stars": 9,
-    "forks": 4,
+    "stars": 10,
+    "forks": 5,
     "topics": [
       "astro-tailwind",
       "astro-template",
@@ -30128,7 +30128,7 @@
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-11-14T14:44:45Z",
-    "updated_at": "2026-12-09T10:09:06Z",
+    "updated_at": "2026-12-10T01:55:36Z",
     "pushed_at": "2026-11-18T09:36:05Z",
     "discovered_at": "2026-11-14T18:13:11.711Z"
   },
@@ -30427,7 +30427,7 @@
     "license": "MIT",
     "created_at": "2025-03-21T11:31:07Z",
     "updated_at": "2026-11-16T03:27:44Z",
-    "pushed_at": "2026-12-09T14:02:36Z",
+    "pushed_at": "2026-12-10T04:03:28Z",
     "discovered_at": "2026-11-16T06:33:23.764Z"
   },
   "g96mediaa-bot/nanak-fab": {
@@ -32273,7 +32273,7 @@
     "url": "https://github.com/hansmartensdev/Astro-Orbit",
     "description": "A free portfolio and blog theme for Astro. A 3D droplet leaves the hero as you scroll, opens into a card and lands as the first project card. In English, Spanish, French and Dutch. Make it yours in one settings file. https://hansmartens.dev",
     "stars": 3,
-    "forks": 3,
+    "forks": 4,
     "topics": [],
     "language": "Astro",
     "license": "MIT",
@@ -32394,7 +32394,7 @@
     "url": "https://github.com/shihabiiuc/beehives-honeybee-apiary",
     "description": "A fast, free Astro e-commerce theme for apiaries and beekeepers selling raw honey and hive products. Static HTML, MDX products, View Transitions.",
     "stars": 2,
-    "forks": 4,
+    "forks": 5,
     "topics": [
       "astro",
       "astro-template",
@@ -34481,5 +34481,19 @@
     "updated_at": "2025-07-21T11:33:47Z",
     "pushed_at": "2026-12-09T20:02:21Z",
     "discovered_at": "2026-12-10T00:35:59.313Z"
+  },
+  "ban-takumi/ban-takumi.github.io": {
+    "name": "Ban-Takumi/ban-takumi.github.io",
+    "url": "https://github.com/Ban-Takumi/ban-takumi.github.io",
+    "description": "Portfolio site built with Astro (Mizuki theme)",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "Apache-2.0",
+    "created_at": "2026-12-10T04:18:37Z",
+    "updated_at": "2026-12-10T04:20:04Z",
+    "pushed_at": "2026-12-10T04:44:13Z",
+    "discovered_at": "2026-12-10T06:25:33.672Z"
   }
 }
