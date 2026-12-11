@@ -162,7 +162,7 @@
     "license": "CC0-1.0",
     "created_at": "2022-04-20T05:59:04Z",
     "updated_at": "2026-11-18T16:22:38Z",
-    "pushed_at": "2026-12-10T12:51:01Z",
+    "pushed_at": "2026-12-11T13:33:23Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "playform/format": {
@@ -191,7 +191,7 @@
     "license": "CC0-1.0",
     "created_at": "2023-10-13T12:09:23Z",
     "updated_at": "2026-11-25T00:37:36Z",
-    "pushed_at": "2026-12-10T12:46:54Z",
+    "pushed_at": "2026-12-11T13:29:40Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "shishkin/astro-asciidoc": {
@@ -236,7 +236,7 @@
     "license": "MIT",
     "created_at": "2021-06-07T13:16:35Z",
     "updated_at": "2026-11-12T16:23:30Z",
-    "pushed_at": "2026-12-10T22:10:34Z",
+    "pushed_at": "2026-12-11T18:10:09Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "felix-berlin/astro-breadcrumbs": {
@@ -264,7 +264,7 @@
     "license": "GPL-3.0",
     "created_at": "2022-11-25T16:23:18Z",
     "updated_at": "2026-12-06T00:06:52Z",
-    "pushed_at": "2026-12-11T08:02:23Z",
+    "pushed_at": "2026-12-11T16:11:17Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "hideoo/starlight-package-managers": {
@@ -304,7 +304,7 @@
     "license": "MIT",
     "created_at": "2024-12-04T21:29:15Z",
     "updated_at": "2026-10-03T14:56:59Z",
-    "pushed_at": "2026-12-10T21:49:48Z",
+    "pushed_at": "2026-12-11T12:35:17Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "twocaretcat/tally": {
@@ -623,7 +623,7 @@
     "license": "MIT",
     "created_at": "2024-03-03T06:28:58Z",
     "updated_at": "2026-10-28T16:37:32Z",
-    "pushed_at": "2026-12-10T21:12:25Z",
+    "pushed_at": "2026-12-11T14:33:21Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "obaronai/astro-ai-readiness": {
@@ -2603,7 +2603,7 @@
     "license": "MIT",
     "created_at": "2024-10-02T03:36:36Z",
     "updated_at": "2026-12-05T12:03:16Z",
-    "pushed_at": "2026-12-11T12:06:31Z",
+    "pushed_at": "2026-12-11T12:25:44Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "jlarmstrongiv/astro-i18n-aut": {
@@ -3722,7 +3722,7 @@
     "name": "jop-software/astro-cookieconsent",
     "url": "https://github.com/jop-software/astro-cookieconsent",
     "description": "Simple to use Cookie Consent for Astro",
-    "stars": 85,
+    "stars": 86,
     "forks": 6,
     "topics": [
       "astro",
@@ -3735,7 +3735,7 @@
     "language": "TypeScript",
     "license": "GPL-3.0",
     "created_at": "2023-05-29T21:23:08Z",
-    "updated_at": "2026-11-12T19:57:30Z",
+    "updated_at": "2026-12-11T16:35:45Z",
     "pushed_at": "2024-10-24T20:55:32Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
@@ -6182,7 +6182,7 @@
     "license": "MIT",
     "created_at": "2026-02-16T20:16:49Z",
     "updated_at": "2026-11-12T11:30:35Z",
-    "pushed_at": "2026-12-09T15:57:59Z",
+    "pushed_at": "2026-12-11T16:41:14Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "0xdres/astro-devosfera": {
@@ -10487,7 +10487,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-11T06:42:26Z",
+    "pushed_at": "2026-12-11T17:32:33Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10882,7 +10882,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-07-31T05:13:19Z",
     "updated_at": "2026-11-10T15:51:37Z",
-    "pushed_at": "2026-12-11T05:36:01Z",
+    "pushed_at": "2026-12-11T16:46:39Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "dahailaila/firefly": {
@@ -10921,7 +10921,7 @@
     "license": "MIT",
     "created_at": "2024-03-02T08:54:31Z",
     "updated_at": "2026-11-24T00:43:20Z",
-    "pushed_at": "2026-12-06T13:50:56Z",
+    "pushed_at": "2026-12-11T15:57:56Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "ezzty/krya-en": {
@@ -10952,7 +10952,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-04T23:42:41Z",
-    "pushed_at": "2026-12-10T20:38:47Z",
+    "pushed_at": "2026-12-11T16:19:10Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -11288,7 +11288,7 @@
     "license": null,
     "created_at": "2026-02-12T03:30:49Z",
     "updated_at": "2026-10-31T01:17:50Z",
-    "pushed_at": "2026-11-23T08:10:40Z",
+    "pushed_at": "2026-12-11T15:45:08Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "ocavue/astro-theme-toggle": {
@@ -11386,7 +11386,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-12-06T06:18:21Z",
     "updated_at": "2026-11-11T09:01:50Z",
-    "pushed_at": "2026-12-11T06:46:31Z",
+    "pushed_at": "2026-12-11T16:02:24Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "wangjacks/capsule-x": {
@@ -14797,7 +14797,7 @@
     "license": "MIT",
     "created_at": "2026-07-10T21:05:21Z",
     "updated_at": "2026-11-18T01:27:43Z",
-    "pushed_at": "2026-12-06T13:44:31Z",
+    "pushed_at": "2026-12-11T14:00:29Z",
     "discovered_at": "2026-07-12T07:02:40.569Z"
   },
   "anatolykoptev/astro-landing-kit": {
@@ -16770,7 +16770,7 @@
     "url": "https://github.com/Astro-Craft-Theme/8-BitQuest",
     "description": " A retro pixel-art developer portfolio theme for Astro, the web framework. 20 pages, 39 UI primitives, a contact form that works with JavaScript disabled, and an SEO, motion and icon layer written in-house rather than installed. Astro 7, Tailwind v4, TypeScript strict, ten runtime dependencies.",
     "stars": 17,
-    "forks": 17,
+    "forks": 16,
     "topics": [
       "astro",
       "astro-template",
@@ -17451,8 +17451,8 @@
     "name": "OpaceDigitalAgency/astro-visual-editor",
     "url": "https://github.com/OpaceDigitalAgency/astro-visual-editor",
     "description": "Astro Visual Editor for front-end text and SEO editing, drag-and-drop sections, reviewed changes and validated Astro source writes.",
-    "stars": 18,
-    "forks": 4,
+    "stars": 19,
+    "forks": 5,
     "topics": [
       "astro",
       "astro-integration",
@@ -17478,7 +17478,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-08-04T12:31:07Z",
-    "updated_at": "2026-11-24T13:28:03Z",
+    "updated_at": "2026-12-11T16:33:41Z",
     "pushed_at": "2026-11-03T17:19:57Z",
     "discovered_at": "2026-08-04T18:38:33.744Z"
   },
@@ -19280,7 +19280,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-05-19T13:00:25Z",
     "updated_at": "2026-12-10T07:34:28Z",
-    "pushed_at": "2026-12-05T18:11:06Z",
+    "pushed_at": "2026-12-11T17:01:17Z",
     "discovered_at": "2026-08-21T00:23:10.606Z"
   },
   "pageel/pageel-theme-starter": {
@@ -22004,7 +22004,7 @@
     "license": "MIT",
     "created_at": "2026-06-01T01:38:45Z",
     "updated_at": "2026-12-10T20:06:00Z",
-    "pushed_at": "2026-12-11T10:01:53Z",
+    "pushed_at": "2026-12-11T16:04:20Z",
     "discovered_at": "2026-09-14T04:37:54.156Z"
   },
   "casoon/astro-post-audit": {
@@ -22027,7 +22027,7 @@
     "license": "MIT",
     "created_at": "2026-02-25T12:59:57Z",
     "updated_at": "2026-12-10T20:05:59Z",
-    "pushed_at": "2026-12-11T07:08:41Z",
+    "pushed_at": "2026-12-11T16:19:07Z",
     "discovered_at": "2026-09-14T04:37:54.156Z"
   },
   "ahsanrahat12/rahat_ahsan_website": {
@@ -23986,7 +23986,7 @@
     "license": "MIT",
     "created_at": "2026-09-25T11:42:45Z",
     "updated_at": "2026-12-09T12:52:39Z",
-    "pushed_at": "2026-12-11T12:11:09Z",
+    "pushed_at": "2026-12-11T18:15:24Z",
     "discovered_at": "2026-10-05T12:32:44.350Z"
   },
   "shirinbauer/astro-theme-masthead": {
@@ -27663,7 +27663,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-11T03:42:54Z",
+    "pushed_at": "2026-12-11T15:08:04Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -27863,7 +27863,7 @@
     "name": "juju35/homeassistant-projects",
     "url": "https://github.com/juju35/homeassistant-projects",
     "description": "Showcase site for my Home Assistant custom integrations and Lovelace cards: screenshots and animations in light and dark themes, documentation from each README, one-click HACS install.",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "topics": [
       "astro",
@@ -27884,7 +27884,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
-    "updated_at": "2026-12-08T10:55:47Z",
+    "updated_at": "2026-12-11T12:35:54Z",
     "pushed_at": "2026-12-10T16:39:46Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
@@ -28970,7 +28970,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T16:47:18Z",
     "updated_at": "2026-12-08T11:14:20Z",
-    "pushed_at": "2026-12-11T11:30:00Z",
+    "pushed_at": "2026-12-11T18:09:35Z",
     "discovered_at": "2026-11-07T18:13:11.847Z"
   },
   "saltedlolly/astro-atmosphere-publishing": {
@@ -29009,7 +29009,7 @@
     "license": "MIT",
     "created_at": "2026-09-09T09:19:59Z",
     "updated_at": "2026-12-01T19:06:38Z",
-    "pushed_at": "2026-12-08T16:04:56Z",
+    "pushed_at": "2026-12-11T16:04:23Z",
     "discovered_at": "2026-11-07T18:13:11.848Z"
   },
   "anatolykoptev/astro-rabbit-kit": {
@@ -29977,7 +29977,7 @@
     "license": "MIT",
     "created_at": "2026-10-14T22:20:24Z",
     "updated_at": "2026-11-17T00:17:08Z",
-    "pushed_at": "2026-12-10T14:26:18Z",
+    "pushed_at": "2026-12-11T16:18:05Z",
     "discovered_at": "2026-11-13T18:13:50.063Z"
   },
   "pirateandfox/pagestack": {
@@ -30038,7 +30038,7 @@
     "license": "MIT",
     "created_at": "2025-09-15T02:05:03Z",
     "updated_at": "2026-11-14T05:33:49Z",
-    "pushed_at": "2026-12-11T03:58:19Z",
+    "pushed_at": "2026-12-11T15:28:44Z",
     "discovered_at": "2026-11-14T06:18:15.622Z"
   },
   "smallbench-labs/astro-symposium-site-lite": {
@@ -30172,7 +30172,7 @@
     "license": "MIT",
     "created_at": "2025-11-28T02:40:09Z",
     "updated_at": "2026-11-15T01:49:05Z",
-    "pushed_at": "2026-12-11T08:15:28Z",
+    "pushed_at": "2026-12-11T15:49:42Z",
     "discovered_at": "2026-11-15T06:19:30.297Z"
   },
   "juliolv/portfolio": {
@@ -30652,7 +30652,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-17T07:39:53Z",
     "updated_at": "2026-11-19T19:10:48Z",
-    "pushed_at": "2026-12-11T03:58:22Z",
+    "pushed_at": "2026-12-11T18:06:40Z",
     "discovered_at": "2026-11-17T12:18:27.768Z"
   },
   "strockise/paynexus-astro-theme": {
@@ -31878,7 +31878,7 @@
     "license": null,
     "created_at": "2026-11-24T01:57:54Z",
     "updated_at": "2026-11-24T03:01:23Z",
-    "pushed_at": "2026-12-10T23:44:18Z",
+    "pushed_at": "2026-12-11T15:30:51Z",
     "discovered_at": "2026-11-24T06:21:14.337Z"
   },
   "eskopp/astrostudium": {
@@ -32265,14 +32265,14 @@
     "license": "MIT",
     "created_at": "2026-11-28T00:55:38Z",
     "updated_at": "2026-12-06T16:24:01Z",
-    "pushed_at": "2026-12-07T13:23:04Z",
+    "pushed_at": "2026-12-11T18:05:04Z",
     "discovered_at": "2026-11-27T00:32:08.826Z"
   },
   "h2sxxa/astro-theme-matcha": {
     "name": "H2Sxxa/astro-theme-matcha",
     "url": "https://github.com/H2Sxxa/astro-theme-matcha",
     "description": "A minimal Astro blog theme blending Material 3 Expressive motion, variable typography, and an OKLCH hue-driven color system.",
-    "stars": 5,
+    "stars": 6,
     "forks": 1,
     "topics": [
       "astro",
@@ -32294,7 +32294,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-27T02:07:16Z",
-    "updated_at": "2026-12-08T03:33:59Z",
+    "updated_at": "2026-12-11T15:11:11Z",
     "pushed_at": "2026-12-04T12:19:51Z",
     "discovered_at": "2026-11-27T06:21:53.866Z"
   },
@@ -32682,7 +32682,7 @@
     "license": "MIT",
     "created_at": "2026-11-25T22:03:26Z",
     "updated_at": "2026-11-28T02:40:15Z",
-    "pushed_at": "2026-12-09T14:06:41Z",
+    "pushed_at": "2026-12-11T14:06:32Z",
     "discovered_at": "2026-11-28T06:19:46.916Z"
   },
   "astrorocket-dev/astro-orbit": {
@@ -32988,7 +32988,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-19T18:43:34Z",
     "updated_at": "2026-12-11T10:58:37Z",
-    "pushed_at": "2026-12-10T11:35:26Z",
+    "pushed_at": "2026-12-11T18:15:06Z",
     "discovered_at": "2026-11-28T18:13:38.441Z"
   },
   "alessio-create/site-starter": {
@@ -33160,7 +33160,7 @@
     "license": "MIT",
     "created_at": "2026-11-29T12:17:18Z",
     "updated_at": "2026-12-09T04:14:20Z",
-    "pushed_at": "2026-12-11T11:32:04Z",
+    "pushed_at": "2026-12-11T15:35:56Z",
     "discovered_at": "2026-11-29T18:13:57.067Z"
   },
   "nerd-sniped/astro-loupe": {
@@ -33198,7 +33198,7 @@
     "license": "MIT",
     "created_at": "2026-11-29T12:59:35Z",
     "updated_at": "2026-12-11T03:55:21Z",
-    "pushed_at": "2026-11-29T15:57:24Z",
+    "pushed_at": "2026-12-11T13:00:53Z",
     "discovered_at": "2026-11-29T18:13:57.068Z"
   },
   "sirmem/blog-frontend": {
@@ -33334,7 +33334,7 @@
     "license": "MIT",
     "created_at": "2026-11-30T08:32:09Z",
     "updated_at": "2026-11-30T08:33:14Z",
-    "pushed_at": "2026-12-11T07:25:31Z",
+    "pushed_at": "2026-12-11T15:26:15Z",
     "discovered_at": "2026-11-30T12:18:40.244Z"
   },
   "aymu-dev/cloudy-astro-template": {
@@ -34526,7 +34526,7 @@
     "license": "MIT",
     "created_at": "2026-12-10T08:56:56Z",
     "updated_at": "2026-12-11T07:32:11Z",
-    "pushed_at": "2026-12-10T10:33:53Z",
+    "pushed_at": "2026-12-11T13:20:13Z",
     "discovered_at": "2026-12-10T12:21:59.034Z"
   },
   "kcjiang/astro-theme-scroll": {
@@ -34625,7 +34625,7 @@
   "unc1ear/portfolio": {
     "name": "UnC1ear/Portfolio",
     "url": "https://github.com/UnC1ear/Portfolio",
-    "description": "基于 Astro、TypeScript 与 Tailwind CSS 构建的零后端开源静态作品集系统，支持构建期图片优化、分类搜索、明暗双主题与全屏看图灯箱（GPL-3.0）",
+    "description": "基于 Astro + Tailwind CSS 的零后端开源静态作品集画廊，内置全屏灯箱、明暗主题与双语。Zero-backend static portfolio & gallery with lightbox, dark mode & i18n.",
     "stars": 1,
     "forks": 1,
     "topics": [
@@ -34653,8 +34653,72 @@
     "language": "Astro",
     "license": "GPL-3.0",
     "created_at": "2026-09-12T06:13:47Z",
-    "updated_at": "2026-12-11T11:35:07Z",
-    "pushed_at": "2026-12-11T11:38:49Z",
+    "updated_at": "2026-12-11T13:42:54Z",
+    "pushed_at": "2026-12-11T14:44:37Z",
     "discovered_at": "2026-12-11T12:20:08.532Z"
+  },
+  "criativiarte/astro-starter": {
+    "name": "criativiarte/astro-starter",
+    "url": "https://github.com/criativiarte/astro-starter",
+    "description": "Starter Astro com Sveltia CMS, Tailwind e deploy no Cloudflare Workers. Posts, política de privacidade (LGPD), consentimento de cookies, WhatsApp e formulário de contato.",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "astro-starter",
+      "astrojs",
+      "blog-template",
+      "cloudflare-workers",
+      "cookie-consent",
+      "git-based-cms",
+      "lgpd",
+      "pt-br",
+      "starter-template",
+      "static-sites",
+      "sveltiacms",
+      "tailwindcss",
+      "whatsapp"
+    ],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-07-09T22:08:39Z",
+    "updated_at": "2026-12-11T17:56:39Z",
+    "pushed_at": "2026-12-11T17:49:15Z",
+    "discovered_at": "2026-12-11T18:17:16.311Z"
+  },
+  "abstractcooler/abstract-cooler-theme": {
+    "name": "AbstractCooler/abstract-cooler-theme",
+    "url": "https://github.com/AbstractCooler/abstract-cooler-theme",
+    "description": "Abstract Cooler — hub de gaming, cinema și tech. Site Astro cu CMS, publicat pe abstractcooler.ro.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "blog",
+      "cinema",
+      "gaming",
+      "sveltia-cms",
+      "tech",
+      "vercel"
+    ],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-10-27T21:08:07Z",
+    "updated_at": "2026-12-11T16:20:53Z",
+    "pushed_at": "2026-12-11T16:44:08Z",
+    "discovered_at": "2026-12-11T18:17:16.311Z"
+  },
+  "kononeko520/blog": {
+    "name": "kononeko520/blog",
+    "url": "https://github.com/kononeko520/blog",
+    "description": "Kuroneko dark theme Astro blog",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-12-11T14:00:39Z",
+    "updated_at": "2026-12-11T14:01:38Z",
+    "pushed_at": "2026-12-11T15:09:58Z",
+    "discovered_at": "2026-12-11T18:17:16.311Z"
   }
 }
