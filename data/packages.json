@@ -210,7 +210,7 @@
     "license": "MIT",
     "created_at": "2023-07-25T17:55:52Z",
     "updated_at": "2026-10-17T05:33:11Z",
-    "pushed_at": "2026-12-11T19:30:50Z",
+    "pushed_at": "2026-12-12T09:05:55Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "aziontech/docs": {
@@ -1165,7 +1165,7 @@
     "url": "https://github.com/blackspike/blackspike-astro-landing-page",
     "description": "A free, modern, Astro landing page theme made with Tailwind to help kick start your next Astro project",
     "stars": 73,
-    "forks": 46,
+    "forks": 45,
     "topics": [
       "astro",
       "astrojs",
@@ -5171,7 +5171,7 @@
     "url": "https://github.com/netlify-templates/astro-platform-starter",
     "description": "A modern starter based on Astro.js, Tailwind CSS, and Netlify Core Primitives (Edge Functions, Image CDN, Blob Store).",
     "stars": 158,
-    "forks": 528,
+    "forks": 529,
     "topics": [
       "astro-template",
       "astro-theme",
@@ -6194,7 +6194,7 @@
     "url": "https://github.com/0xdres/astro-devosfera",
     "description": "Astro v7 theme built on AstroPaper. global search, image galleries with lightbox, custom typography, cursor glow effects, and a modern UI",
     "stars": 195,
-    "forks": 33,
+    "forks": 34,
     "topics": [
       "astro",
       "astro-template",
@@ -7064,7 +7064,7 @@
     "name": "oxygenna-themes/mizu-light-astro-theme",
     "url": "https://github.com/oxygenna-themes/mizu-light-astro-theme",
     "description": "Mizu Light is a product launch template designed specifically for modern SaaS products, digital launches, and ambitious startups. ",
-    "stars": 35,
+    "stars": 36,
     "forks": 18,
     "topics": [
       "astro",
@@ -7086,7 +7086,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2025-12-23T13:08:32Z",
-    "updated_at": "2026-11-25T07:31:06Z",
+    "updated_at": "2026-12-12T11:15:53Z",
     "pushed_at": "2026-09-17T11:13:30Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
@@ -8816,7 +8816,7 @@
     "license": "MIT",
     "created_at": "2026-05-28T10:06:24Z",
     "updated_at": "2026-11-23T10:24:35Z",
-    "pushed_at": "2026-12-12T06:06:47Z",
+    "pushed_at": "2026-12-12T09:33:49Z",
     "discovered_at": "2026-05-28T13:32:42.597Z"
   },
   "felixicaza/capo": {
@@ -10284,7 +10284,7 @@
     "license": "MIT",
     "created_at": "2026-06-23T08:52:41Z",
     "updated_at": "2026-11-12T11:35:22Z",
-    "pushed_at": "2026-12-06T23:11:57Z",
+    "pushed_at": "2026-12-12T11:16:44Z",
     "discovered_at": "2026-07-09T13:16:41.894Z"
   },
   "lchauvin/astrointegration": {
@@ -10491,7 +10491,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-12T05:47:40Z",
+    "pushed_at": "2026-12-12T08:25:06Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10865,7 +10865,7 @@
     "url": "https://github.com/mychiffonn/website",
     "description": "Personal academic website built with Astro (al-folio alternative)",
     "stars": 7,
-    "forks": 2,
+    "forks": 0,
     "topics": [
       "academic",
       "academic-website",
@@ -11390,7 +11390,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-12-06T06:18:21Z",
     "updated_at": "2026-11-11T09:01:50Z",
-    "pushed_at": "2026-12-12T05:31:27Z",
+    "pushed_at": "2026-12-12T09:36:26Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "wangjacks/capsule-x": {
@@ -18254,7 +18254,7 @@
     "license": "MIT",
     "created_at": "2026-05-30T16:26:28Z",
     "updated_at": "2026-11-11T23:28:00Z",
-    "pushed_at": "2026-12-11T07:55:37Z",
+    "pushed_at": "2026-12-12T08:01:04Z",
     "discovered_at": "2026-08-12T12:24:34.892Z"
   },
   "markopalski/markoastro": {
@@ -19268,7 +19268,7 @@
     "name": "Yuimi-chaya/Yuimi-chaya.github.io",
     "url": "https://github.com/Yuimi-chaya/Yuimi-chaya.github.io",
     "description": "一个个人博客仓库,里面有着多个主题,包含 一个我最喜爱的角色专属,一个通用的手帐清新二次元系,一个极简风格.A personal blog repository, with multiple themes, including one dedicated to my favorite character, one general fresh anime-style planner, and a minimalist style.",
-    "stars": 51,
+    "stars": 52,
     "forks": 12,
     "topics": [
       "anime",
@@ -19283,7 +19283,7 @@
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-05-19T13:00:25Z",
-    "updated_at": "2026-12-10T07:34:28Z",
+    "updated_at": "2026-12-12T12:11:16Z",
     "pushed_at": "2026-12-11T17:01:17Z",
     "discovered_at": "2026-08-21T00:23:10.606Z"
   },
@@ -25847,7 +25847,7 @@
     "name": "Raincarnator/astro-theme-BlogGPT",
     "url": "https://github.com/Raincarnator/astro-theme-BlogGPT",
     "description": "An Astro blog theme inspired by ChatGPT's layout, with Markdown/MDX, full-text search, i18n and rich reading features.",
-    "stars": 14,
+    "stars": 15,
     "forks": 2,
     "topics": [
       "astro",
@@ -25862,7 +25862,7 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "created_at": "2026-10-18T00:42:54Z",
-    "updated_at": "2026-12-05T16:36:33Z",
+    "updated_at": "2026-12-12T10:49:15Z",
     "pushed_at": "2026-10-24T07:16:41Z",
     "discovered_at": "2026-10-18T06:29:07.392Z"
   },
@@ -26074,7 +26074,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-12-12T04:00:41Z",
+    "pushed_at": "2026-12-12T09:37:53Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -27667,7 +27667,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-12T03:50:56Z",
+    "pushed_at": "2026-12-12T12:13:48Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -28250,7 +28250,7 @@
     "license": "MIT",
     "created_at": "2026-11-02T19:36:58Z",
     "updated_at": "2026-11-11T17:57:25Z",
-    "pushed_at": "2026-12-10T20:32:26Z",
+    "pushed_at": "2026-12-12T06:29:06Z",
     "discovered_at": "2026-11-03T00:31:30.487Z"
   },
   "j-klakus/astro-favicon-kit": {
@@ -28974,7 +28974,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T16:47:18Z",
     "updated_at": "2026-12-08T11:14:20Z",
-    "pushed_at": "2026-12-11T20:34:46Z",
+    "pushed_at": "2026-12-12T11:31:06Z",
     "discovered_at": "2026-11-07T18:13:11.847Z"
   },
   "saltedlolly/astro-atmosphere-publishing": {
@@ -30280,7 +30280,7 @@
     "license": "MIT",
     "created_at": "2026-06-30T08:47:25Z",
     "updated_at": "2026-11-15T07:42:38Z",
-    "pushed_at": "2026-11-28T08:11:02Z",
+    "pushed_at": "2026-12-12T06:58:36Z",
     "discovered_at": "2026-11-15T12:16:08.492Z"
   },
   "respectevery01/inkfolio": {
@@ -30417,7 +30417,7 @@
     "license": "MIT",
     "created_at": "2025-03-21T11:31:07Z",
     "updated_at": "2026-11-16T03:27:44Z",
-    "pushed_at": "2026-12-12T04:46:29Z",
+    "pushed_at": "2026-12-12T09:45:13Z",
     "discovered_at": "2026-11-16T06:33:23.764Z"
   },
   "g96mediaa-bot/nanak-fab": {
@@ -30948,7 +30948,7 @@
     "license": null,
     "created_at": "2026-07-10T01:28:39Z",
     "updated_at": "2026-11-19T21:46:51Z",
-    "pushed_at": "2026-12-12T02:29:07Z",
+    "pushed_at": "2026-12-12T06:40:43Z",
     "discovered_at": "2026-11-20T00:30:32.826Z"
   },
   "hadagalberto/brasa": {
@@ -31650,7 +31650,7 @@
     "name": "trivedi-vatsal/astro-terrazzo",
     "url": "https://github.com/trivedi-vatsal/astro-terrazzo",
     "description": "A bento-grid portfolio and blog theme for Astro. No UI framework.",
-    "stars": 1,
+    "stars": 2,
     "forks": 3,
     "topics": [
       "astro",
@@ -31668,7 +31668,7 @@
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-11-23T14:11:47Z",
-    "updated_at": "2026-12-09T22:43:44Z",
+    "updated_at": "2026-12-12T07:03:47Z",
     "pushed_at": "2026-12-07T10:28:07Z",
     "discovered_at": "2026-11-23T18:14:36.500Z"
   },
@@ -32072,7 +32072,7 @@
     "license": "GPL-3.0",
     "created_at": "2026-11-25T08:26:26Z",
     "updated_at": "2026-11-25T08:26:54Z",
-    "pushed_at": "2026-11-27T09:17:02Z",
+    "pushed_at": "2026-12-12T11:47:53Z",
     "discovered_at": "2026-11-25T12:19:36.931Z"
   },
   "moonoops/astro-phosphor": {
@@ -33191,7 +33191,7 @@
     "name": "AndyWang505/astro-theme-chapter",
     "url": "https://github.com/AndyWang505/astro-theme-chapter",
     "description": "Astro theme for long-form technical writing: numbered chapters with a synced TOC, post series, and CJK typography.",
-    "stars": 8,
+    "stars": 9,
     "forks": 1,
     "topics": [
       "astro",
@@ -33201,8 +33201,8 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-29T12:59:35Z",
-    "updated_at": "2026-12-11T03:55:21Z",
-    "pushed_at": "2026-12-11T13:00:53Z",
+    "updated_at": "2026-12-12T08:18:23Z",
+    "pushed_at": "2026-12-12T09:06:11Z",
     "discovered_at": "2026-11-29T18:13:57.068Z"
   },
   "sirmem/blog-frontend": {
@@ -33936,7 +33936,7 @@
     "license": "MIT",
     "created_at": "2026-11-24T13:09:49Z",
     "updated_at": "2026-12-05T15:00:14Z",
-    "pushed_at": "2026-12-08T06:59:52Z",
+    "pushed_at": "2026-12-12T10:50:43Z",
     "discovered_at": "2026-12-05T18:13:24.849Z"
   },
   "aymu-dev/free-astro-themes": {
@@ -34231,7 +34231,7 @@
     "name": "nohead-io/starter-portfolio-astro",
     "url": "https://github.com/nohead-io/starter-portfolio-astro",
     "description": "A portfolio with a journal, built with Astro on Nohead",
-    "stars": 2,
+    "stars": 3,
     "forks": 1,
     "topics": [
       "astro",
@@ -34246,7 +34246,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-06T16:41:51Z",
-    "updated_at": "2026-12-09T22:43:43Z",
+    "updated_at": "2026-12-12T07:11:43Z",
     "pushed_at": "2026-12-01T12:42:42Z",
     "discovered_at": "2026-12-08T00:30:58.134Z"
   },
@@ -34623,7 +34623,7 @@
     "license": "MIT",
     "created_at": "2026-12-11T02:19:25Z",
     "updated_at": "2026-12-12T02:34:46Z",
-    "pushed_at": "2026-12-12T03:42:42Z",
+    "pushed_at": "2026-12-12T11:50:11Z",
     "discovered_at": "2026-12-11T06:24:56.461Z"
   },
   "unc1ear/portfolio": {

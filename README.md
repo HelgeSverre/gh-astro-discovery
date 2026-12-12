@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1783
-**Last updated:** 2026-12-12T06:22:43.921Z
+**Last updated:** 2026-12-12T12:18:36.525Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-12 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [wolfblade2006/astro-theme-emberfly](https://github.com/wolfblade2006/astro-theme-emberfly) | 0 | 2026-12-12 | Emberfly — 基于 Firefly 精简的 Astro 7 博客主题模板 |
+| [Coder-Ivan/astro-theme-paper-notes](https://github.com/Coder-Ivan/astro-theme-paper-notes) | 0 | 2026-12-12 | 山页手记 · 可直接使用的 Astro 博客主题，支持 Markdown、Joplin、全文搜索、私有日记与评论。 |
+| [nova1751/astro-butterfly](https://github.com/nova1751/astro-butterfly) | 2 | 2026-12-12 | A Butterfly-style blog theme for Astro — static, fast, acces... |
+| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-12 | Astro integration for the Carve markup language |
+| [ethanmakes/astro-folio](https://github.com/ethanmakes/astro-folio) | 2 | 2026-12-12 | Folio — a clean, fast blog theme for Astro, rebuilt from ast... |
+| [xingwangzhe/stalux](https://github.com/xingwangzhe/stalux) | 42 | 2026-12-12 | Astro 博客主题，支持中文字体子集和 Pagefind 搜索。可从源码运行，也可作为 Astro 集成安装。 |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-12 | Astro integration for a landing page, docs and OpenAPI refer... |
+| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-12 | Modern static blog theme with distinctive anime-style featur... |
+| [hugo-vrijswijk/astro-headers-file](https://github.com/hugo-vrijswijk/astro-headers-file) | 2 | 2026-12-12 | Astro integration that uses existing configuration to write ... |
+| [AndyWang505/astro-theme-chapter](https://github.com/AndyWang505/astro-theme-chapter) | 9 | 2026-12-12 | Astro theme for long-form technical writing: numbered chapte... |
+| [shishkin/astro-asciidoc](https://github.com/shishkin/astro-asciidoc) | 44 | 2026-12-12 | Support AsciiDoc pages in Astro |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-12 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-12 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
+| [fblaze62/blog](https://github.com/fblaze62/blog) | 0 | 2026-12-12 | FeatherBlaze's Blog. Powered by Astro & Firefly theme templa... |
+| [talisraeli/talisrae.li](https://github.com/talisraeli/talisrae.li) | 0 | 2026-12-12 | WinForms-themed portfolio of Tal Israeli, a software enginee... |
+| [casoon/pages-theme](https://github.com/casoon/pages-theme) | 0 | 2026-12-12 | Shared Astro theme for the GitHub Pages sites of CASOON open... |
 | [adamhl8/astro-validate-env](https://github.com/adamhl8/astro-validate-env) | 4 | 2026-12-12 | An environment variable validation integration for Astro |
 | [n0ctanedev/starlight-n0ct](https://github.com/n0ctanedev/starlight-n0ct) | 1 | 2026-12-12 | An Opinionated, Integrations-included Starlight-Docs (Astro)... |
 | [xingcanlee/astro-wisp](https://github.com/xingcanlee/astro-wisp) | 1 | 2026-12-12 | Wisp —— 技术博客主题（Astro 7 + Tailwind 4 + MDX + KaTeX + Pele + E... |
-| [hugo-vrijswijk/astro-headers-file](https://github.com/hugo-vrijswijk/astro-headers-file) | 2 | 2026-12-12 | Astro integration that uses existing configuration to write ... |
-| [IgnacioBarraza/kobo](https://github.com/IgnacioBarraza/kobo) | 0 | 2026-12-12 | Kobo is my brand new portfolio, created to reflect my identi... |
-| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-12 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
-| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-12 | Modern static blog theme with distinctive anime-style featur... |
-| [southwellmedia/velocity](https://github.com/southwellmedia/velocity) | 122 | 2026-12-12 | Velocity — open-source Astro 7 starter kit with AI agent sup... |
-| [xingwangzhe/stalux](https://github.com/xingwangzhe/stalux) | 42 | 2026-12-12 | Astro 博客主题，支持中文字体子集和 Pagefind 搜索。可从源码运行，也可作为 Astro 集成安装。 |
-| [ClovertaTheTrilobita/astro-blog-template](https://github.com/ClovertaTheTrilobita/astro-blog-template) | 1 | 2026-12-12 | Blog template based on Astro |
-| [max-ostapenko/starlight-md-txt](https://github.com/max-ostapenko/starlight-md-txt) | 3 | 2026-12-12 | Starlight plugin to expose documentation pages as raw, agent... |
-| [skayblye/mi-blog](https://github.com/skayblye/mi-blog) | 0 | 2026-12-12 | Interactive space-themed blog & digital garden built with As... |
-| [monolytics/monolytics-astro-integration](https://github.com/monolytics/monolytics-astro-integration) | 0 | 2026-12-12 | Official Monolytics integration for Astro |
-| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-12 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-12 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
-| [wolfblade2006/astro-theme-emberfly](https://github.com/wolfblade2006/astro-theme-emberfly) | 0 | 2026-12-12 | Emberfly — 基于 Firefly 精简的 Astro 7 博客主题模板 |
-| [hansmartensdev/Astro-Orbit](https://github.com/hansmartensdev/Astro-Orbit) | 5 | 2026-12-12 | A free portfolio and blog theme for Astro. A 3D droplet leav... |
-| [talisraeli/talisrae.li](https://github.com/talisraeli/talisrae.li) | 0 | 2026-12-12 | WinForms-themed portfolio of Tal Israeli, a software enginee... |
-| [rhizomatics/hq-stats](https://github.com/rhizomatics/hq-stats) | 0 | 2026-12-12 | Collect stats on downloads, clones, installs and page views ... |
-| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-12-12 | A personal blog built with Astro, based on the Fuwari theme ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-12T12:18 | 0 | 1100 | 1783 |
 | 2026-12-12T06:22 | 2 | 1099 | 1783 |
 | 2026-12-12T00:35 | 1 | 1099 | 1781 |
 | 2026-12-11T18:17 | 3 | 1096 | 1780 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-10T18:16 | 2 | 1097 | 1774 |
 | 2026-12-10T12:21 | 4 | 1095 | 1773 |
 | 2026-12-10T06:25 | 1 | 1098 | 1769 |
-| 2026-12-10T00:35 | 2 | 1097 | 1768 |
 
 ---
 
