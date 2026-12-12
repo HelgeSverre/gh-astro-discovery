@@ -236,7 +236,7 @@
     "license": "MIT",
     "created_at": "2021-06-07T13:16:35Z",
     "updated_at": "2026-11-12T16:23:30Z",
-    "pushed_at": "2026-12-12T00:26:52Z",
+    "pushed_at": "2026-12-12T00:38:23Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "felix-berlin/astro-breadcrumbs": {
@@ -1004,7 +1004,7 @@
     "name": "velohost/astro-indexnow",
     "url": "https://github.com/velohost/astro-indexnow",
     "description": "Astro integration that submits all built pages to IndexNow at build time for faster search engine discovery.",
-    "stars": 16,
+    "stars": 15,
     "forks": 3,
     "topics": [
       "astro-integration",
@@ -1021,7 +1021,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2025-12-23T21:39:16Z",
-    "updated_at": "2026-12-02T21:49:46Z",
+    "updated_at": "2026-12-12T05:08:31Z",
     "pushed_at": "2026-07-08T13:51:50Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
@@ -3483,7 +3483,7 @@
     "license": "MIT",
     "created_at": "2025-06-11T22:28:10Z",
     "updated_at": "2026-10-26T20:28:27Z",
-    "pushed_at": "2026-12-04T21:22:04Z",
+    "pushed_at": "2026-12-12T06:21:06Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "bl4cky99/astro-create-portal": {
@@ -5217,7 +5217,7 @@
     "name": "devgelo-labs/astro-starter-pro",
     "url": "https://github.com/devgelo-labs/astro-starter-pro",
     "description": "Astro Starter Pro: A free, production-ready Astro starter focused on SEO, performance, and best practices.",
-    "stars": 62,
+    "stars": 61,
     "forks": 29,
     "topics": [
       "astro-starter",
@@ -5233,7 +5233,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-01-10T17:58:45Z",
-    "updated_at": "2026-11-22T03:51:44Z",
+    "updated_at": "2026-12-12T05:20:51Z",
     "pushed_at": "2026-12-06T04:33:29Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -7286,7 +7286,7 @@
     "url": "https://github.com/alexandredesane/astro-baseline",
     "description": "HTML as the source of truth. Astro, build-time tooling, minimal JS. Boring by design.",
     "stars": 31,
-    "forks": 14,
+    "forks": 11,
     "topics": [
       "a11y",
       "accessibility",
@@ -8816,7 +8816,7 @@
     "license": "MIT",
     "created_at": "2026-05-28T10:06:24Z",
     "updated_at": "2026-11-23T10:24:35Z",
-    "pushed_at": "2026-12-07T01:49:40Z",
+    "pushed_at": "2026-12-12T06:06:47Z",
     "discovered_at": "2026-05-28T13:32:42.597Z"
   },
   "felixicaza/capo": {
@@ -9597,7 +9597,7 @@
     "name": "muhammad-fiaz/awesome",
     "url": "https://github.com/muhammad-fiaz/awesome",
     "description": "A curated collection of developer resources, tutorials, tools, and open-source projects.",
-    "stars": 3,
+    "stars": 2,
     "forks": 2,
     "topics": [
       "astro",
@@ -9616,7 +9616,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-06-21T17:11:16Z",
-    "updated_at": "2026-12-06T02:25:43Z",
+    "updated_at": "2026-12-12T05:53:31Z",
     "pushed_at": "2026-10-18T15:03:17Z",
     "discovered_at": "2026-06-28T12:40:37.423Z"
   },
@@ -10491,7 +10491,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-11T23:57:10Z",
+    "pushed_at": "2026-12-12T05:47:40Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10956,7 +10956,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-04T23:42:41Z",
-    "pushed_at": "2026-12-11T16:19:10Z",
+    "pushed_at": "2026-12-12T00:51:14Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -11158,7 +11158,7 @@
     "license": null,
     "created_at": "2026-05-03T01:03:54Z",
     "updated_at": "2026-07-07T16:39:04Z",
-    "pushed_at": "2026-09-28T00:05:28Z",
+    "pushed_at": "2026-12-12T00:54:34Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mr-sunglasses/blog.kanishkk.xyz": {
@@ -11390,7 +11390,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-12-06T06:18:21Z",
     "updated_at": "2026-11-11T09:01:50Z",
-    "pushed_at": "2026-12-11T16:02:24Z",
+    "pushed_at": "2026-12-12T05:31:27Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "wangjacks/capsule-x": {
@@ -11556,7 +11556,7 @@
     "license": "MIT",
     "created_at": "2026-03-15T12:16:54Z",
     "updated_at": "2026-11-11T17:13:39Z",
-    "pushed_at": "2026-12-11T01:36:32Z",
+    "pushed_at": "2026-12-12T01:33:30Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "msradam/adamr.io": {
@@ -11679,13 +11679,13 @@
     "name": "getastrothemes/lumio-lite-astro",
     "url": "https://github.com/getastrothemes/lumio-lite-astro",
     "description": "Lumio is a modern, high-performance Astro 6 & Tailwind CSS theme crafted for IT companies, digital agencies, and consulting firms",
-    "stars": 12,
+    "stars": 11,
     "forks": 10,
     "topics": [],
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-04-12T04:06:04Z",
-    "updated_at": "2026-11-25T02:45:30Z",
+    "updated_at": "2026-12-12T05:30:11Z",
     "pushed_at": "2026-11-05T14:09:29Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
@@ -21019,7 +21019,7 @@
     "name": "SudoDevStudio/astro-ai",
     "url": "https://github.com/SudoDevStudio/astro-ai",
     "description": "Development-only visual editing for Astro. Select elements, edit text and props inline, or drive changes with the Codex or Claude CLI. Source files stay authoritative, everything renders through Vite HMR, and nothing ships to production builds.",
-    "stars": 1,
+    "stars": 2,
     "forks": 2,
     "topics": [
       "ai",
@@ -21035,7 +21035,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-08-31T01:42:21Z",
-    "updated_at": "2026-10-22T22:50:33Z",
+    "updated_at": "2026-12-12T04:47:56Z",
     "pushed_at": "2026-10-22T22:50:31Z",
     "discovered_at": "2026-09-08T00:52:23.212Z"
   },
@@ -22167,7 +22167,7 @@
     "license": null,
     "created_at": "2026-09-16T03:21:32Z",
     "updated_at": "2026-11-23T06:16:39Z",
-    "pushed_at": "2026-12-08T02:21:09Z",
+    "pushed_at": "2026-12-12T06:06:41Z",
     "discovered_at": "2026-09-16T04:33:54.073Z"
   },
   "tsche/astro-theme": {
@@ -26074,7 +26074,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-12-11T21:06:13Z",
+    "pushed_at": "2026-12-12T04:00:41Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -26242,7 +26242,7 @@
     "license": "MIT",
     "created_at": "2026-10-19T03:49:41Z",
     "updated_at": "2026-11-12T07:29:47Z",
-    "pushed_at": "2026-12-05T09:50:19Z",
+    "pushed_at": "2026-12-12T04:41:51Z",
     "discovered_at": "2026-10-21T00:48:08.085Z"
   },
   "ryangswe/schema-folio": {
@@ -26378,7 +26378,7 @@
     "name": "itsyujay/astro-sassify-template",
     "url": "https://github.com/itsyujay/astro-sassify-template",
     "description": "Focus on your business, simplify your start.",
-    "stars": 105,
+    "stars": 104,
     "forks": 41,
     "topics": [
       "alpinejs",
@@ -26397,7 +26397,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2025-03-01T04:21:13Z",
-    "updated_at": "2026-12-03T10:00:16Z",
+    "updated_at": "2026-12-12T04:54:20Z",
     "pushed_at": "2026-10-21T15:11:28Z",
     "discovered_at": "2026-10-21T18:23:25.686Z"
   },
@@ -26982,7 +26982,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T19:18:51Z",
     "updated_at": "2026-12-08T16:09:03Z",
-    "pushed_at": "2026-12-01T13:52:04Z",
+    "pushed_at": "2026-12-12T04:35:42Z",
     "discovered_at": "2026-10-26T00:51:13.576Z"
   },
   "tad/justatad": {
@@ -27667,7 +27667,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-11T15:08:04Z",
+    "pushed_at": "2026-12-12T03:50:56Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -28701,7 +28701,7 @@
     "license": "MIT",
     "created_at": "2026-11-06T00:08:06Z",
     "updated_at": "2026-11-24T08:26:30Z",
-    "pushed_at": "2026-12-08T12:10:48Z",
+    "pushed_at": "2026-12-12T06:16:59Z",
     "discovered_at": "2026-11-06T06:21:36.246Z"
   },
   "shuyuncong/blog": {
@@ -30417,7 +30417,7 @@
     "license": "MIT",
     "created_at": "2025-03-21T11:31:07Z",
     "updated_at": "2026-11-16T03:27:44Z",
-    "pushed_at": "2026-12-11T08:46:19Z",
+    "pushed_at": "2026-12-12T04:46:29Z",
     "discovered_at": "2026-11-16T06:33:23.764Z"
   },
   "g96mediaa-bot/nanak-fab": {
@@ -30656,7 +30656,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-17T07:39:53Z",
     "updated_at": "2026-11-19T19:10:48Z",
-    "pushed_at": "2026-12-12T00:22:14Z",
+    "pushed_at": "2026-12-12T06:20:23Z",
     "discovered_at": "2026-11-17T12:18:27.768Z"
   },
   "strockise/paynexus-astro-theme": {
@@ -30948,7 +30948,7 @@
     "license": null,
     "created_at": "2026-07-10T01:28:39Z",
     "updated_at": "2026-11-19T21:46:51Z",
-    "pushed_at": "2026-12-11T21:11:44Z",
+    "pushed_at": "2026-12-12T02:29:07Z",
     "discovered_at": "2026-11-20T00:30:32.826Z"
   },
   "hadagalberto/brasa": {
@@ -31427,7 +31427,7 @@
     "license": "MIT",
     "created_at": "2026-01-30T01:49:17Z",
     "updated_at": "2026-12-09T20:52:21Z",
-    "pushed_at": "2026-12-11T20:50:15Z",
+    "pushed_at": "2026-12-12T04:57:52Z",
     "discovered_at": "2026-11-22T00:34:33.318Z"
   },
   "hakuei0115/starlit-library-theme": {
@@ -32262,14 +32262,14 @@
     "name": "hansmartensdev/Astro-Orbit",
     "url": "https://github.com/hansmartensdev/Astro-Orbit",
     "description": "A free portfolio and blog theme for Astro. A 3D droplet leaves the hero as you scroll, opens into a card and lands as the first project card. In English, Spanish, French and Dutch. Make it yours in one settings file. https://hansmartens.dev",
-    "stars": 3,
+    "stars": 5,
     "forks": 5,
     "topics": [],
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-28T00:55:38Z",
-    "updated_at": "2026-12-06T16:24:01Z",
-    "pushed_at": "2026-12-11T18:05:04Z",
+    "updated_at": "2026-12-12T03:11:50Z",
+    "pushed_at": "2026-12-12T03:13:50Z",
     "discovered_at": "2026-11-27T00:32:08.826Z"
   },
   "h2sxxa/astro-theme-matcha": {
@@ -32699,7 +32699,7 @@
     "language": null,
     "license": "MIT",
     "created_at": "2026-11-27T02:26:22Z",
-    "updated_at": "2026-11-29T02:22:58Z",
+    "updated_at": "2026-12-12T03:11:04Z",
     "pushed_at": "2026-11-27T02:18:57Z",
     "discovered_at": "2026-11-28T06:19:46.917Z"
   },
@@ -32992,7 +32992,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-19T18:43:34Z",
     "updated_at": "2026-12-11T10:58:37Z",
-    "pushed_at": "2026-12-11T18:34:54Z",
+    "pushed_at": "2026-12-12T01:43:34Z",
     "discovered_at": "2026-11-28T18:13:38.441Z"
   },
   "alessio-create/site-starter": {
@@ -34622,8 +34622,8 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-12-11T02:19:25Z",
-    "updated_at": "2026-12-11T02:23:50Z",
-    "pushed_at": "2026-12-11T02:28:30Z",
+    "updated_at": "2026-12-12T02:34:46Z",
+    "pushed_at": "2026-12-12T03:42:42Z",
     "discovered_at": "2026-12-11T06:24:56.461Z"
   },
   "unc1ear/portfolio": {
@@ -34747,5 +34747,40 @@
     "updated_at": "2026-12-12T00:24:48Z",
     "pushed_at": "2026-12-12T00:24:44Z",
     "discovered_at": "2026-12-12T00:35:43.428Z"
+  },
+  "skayblye/mi-blog": {
+    "name": "skayblye/mi-blog",
+    "url": "https://github.com/skayblye/mi-blog",
+    "description": "Interactive space-themed blog & digital garden built with Astro 5. Features a 3D parallax star constellation, dynamic nebula sky, / quick search dock, and multi-paragraph text highlighting.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "blog",
+      "markdown",
+      "minimalistic-theme",
+      "static-site"
+    ],
+    "language": "CSS",
+    "license": null,
+    "created_at": "2026-12-12T03:37:02Z",
+    "updated_at": "2026-12-12T05:04:50Z",
+    "pushed_at": "2026-12-12T04:32:57Z",
+    "discovered_at": "2026-12-12T06:22:43.909Z"
+  },
+  "monolytics/monolytics-astro-integration": {
+    "name": "monolytics/monolytics-astro-integration",
+    "url": "https://github.com/monolytics/monolytics-astro-integration",
+    "description": "Official Monolytics integration for Astro",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-12T03:39:56Z",
+    "updated_at": "2026-12-12T03:41:10Z",
+    "pushed_at": "2026-12-12T04:16:01Z",
+    "discovered_at": "2026-12-12T06:22:43.910Z"
   }
 }
