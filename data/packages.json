@@ -162,7 +162,7 @@
     "license": "CC0-1.0",
     "created_at": "2022-04-20T05:59:04Z",
     "updated_at": "2026-11-18T16:22:38Z",
-    "pushed_at": "2026-12-12T13:34:54Z",
+    "pushed_at": "2026-12-13T11:32:36Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "playform/format": {
@@ -191,7 +191,7 @@
     "license": "CC0-1.0",
     "created_at": "2023-10-13T12:09:23Z",
     "updated_at": "2026-11-25T00:37:36Z",
-    "pushed_at": "2026-12-12T13:31:34Z",
+    "pushed_at": "2026-12-13T11:29:34Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "shishkin/astro-asciidoc": {
@@ -210,7 +210,7 @@
     "license": "MIT",
     "created_at": "2023-07-25T17:55:52Z",
     "updated_at": "2026-10-17T05:33:11Z",
-    "pushed_at": "2026-12-13T03:34:18Z",
+    "pushed_at": "2026-12-13T09:44:23Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "aziontech/docs": {
@@ -264,7 +264,7 @@
     "license": "GPL-3.0",
     "created_at": "2022-11-25T16:23:18Z",
     "updated_at": "2026-12-06T00:06:52Z",
-    "pushed_at": "2026-12-11T23:57:49Z",
+    "pushed_at": "2026-12-13T10:40:53Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "hideoo/starlight-package-managers": {
@@ -304,7 +304,7 @@
     "license": "MIT",
     "created_at": "2024-12-04T21:29:15Z",
     "updated_at": "2026-10-03T14:56:59Z",
-    "pushed_at": "2026-12-11T12:35:17Z",
+    "pushed_at": "2026-12-13T06:36:32Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "twocaretcat/tally": {
@@ -1364,7 +1364,7 @@
     "license": "AGPL-3.0",
     "created_at": "2025-12-14T15:01:12Z",
     "updated_at": "2026-08-11T08:28:01Z",
-    "pushed_at": "2026-12-06T10:22:07Z",
+    "pushed_at": "2026-12-13T10:21:50Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "frostybee/expressive-code-typewriter": {
@@ -2506,7 +2506,7 @@
     "name": "dodopayments/dualmark",
     "url": "https://github.com/dodopayments/dualmark",
     "description": "Open-source AEO (Answer Engine Optimization) infrastructure — every page, dual-marked. Markdown twins for AI agents alongside HTML for humans, picked by HTTP content negotiation.",
-    "stars": 127,
+    "stars": 128,
     "forks": 35,
     "topics": [
       "aeo",
@@ -2528,7 +2528,7 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "created_at": "2026-05-05T06:55:19Z",
-    "updated_at": "2026-11-23T11:43:40Z",
+    "updated_at": "2026-12-13T10:38:04Z",
     "pushed_at": "2026-12-01T08:23:14Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
@@ -4231,7 +4231,7 @@
     "license": "MIT",
     "created_at": "2023-08-20T21:23:16Z",
     "updated_at": "2026-10-20T05:25:35Z",
-    "pushed_at": "2026-12-12T20:16:48Z",
+    "pushed_at": "2026-12-13T09:27:06Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "devcer/astro-monetization": {
@@ -5236,7 +5236,7 @@
     "license": "MIT",
     "created_at": "2026-01-10T17:58:45Z",
     "updated_at": "2026-12-12T05:20:51Z",
-    "pushed_at": "2026-12-06T04:33:29Z",
+    "pushed_at": "2026-12-13T10:31:17Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "nbakh16/career-portfolio-template": {
@@ -6188,7 +6188,7 @@
     "license": "MIT",
     "created_at": "2026-02-16T20:16:49Z",
     "updated_at": "2026-11-12T11:30:35Z",
-    "pushed_at": "2026-12-12T17:57:10Z",
+    "pushed_at": "2026-12-13T10:35:57Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "0xdres/astro-devosfera": {
@@ -7610,7 +7610,7 @@
     "license": null,
     "created_at": "2019-12-10T00:02:28Z",
     "updated_at": "2026-10-16T13:15:17Z",
-    "pushed_at": "2026-12-06T06:55:49Z",
+    "pushed_at": "2026-12-13T06:58:57Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
   "hemachander002/airflow-etl-pipeline-with-postgres-and-api-integration-in-astro-cloud-and-aws": {
@@ -10951,13 +10951,13 @@
     "name": "hansmartensdev/Astro-Rocket",
     "url": "https://github.com/hansmartensdev/Astro-Rocket",
     "description": "A free, lightning-fast, production-ready Astro 7 starter theme with 70 components, 4 languages, projects portfolio and blog, ready for Vercel, Netlify and Cloudflare. Change the text and make the theme yours. https://hansmartens.dev",
-    "stars": 127,
+    "stars": 128,
     "forks": 59,
     "topics": [],
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
-    "updated_at": "2026-12-12T13:53:36Z",
+    "updated_at": "2026-12-13T07:18:37Z",
     "pushed_at": "2026-12-12T17:42:38Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
@@ -12808,7 +12808,7 @@
     "license": "MIT",
     "created_at": "2026-06-14T11:38:48Z",
     "updated_at": "2026-11-12T04:05:43Z",
-    "pushed_at": "2026-11-28T00:29:56Z",
+    "pushed_at": "2026-12-13T08:13:10Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "cogapplabs/cogapp-slides-template": {
@@ -13610,7 +13610,7 @@
     "license": "MIT",
     "created_at": "2025-06-24T05:11:17Z",
     "updated_at": "2026-11-08T08:14:23Z",
-    "pushed_at": "2026-12-11T09:51:11Z",
+    "pushed_at": "2026-12-13T07:28:12Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "maxgreive/caracals-web": {
@@ -15723,7 +15723,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-07-18T16:31:52Z",
     "updated_at": "2026-11-28T07:17:46Z",
-    "pushed_at": "2026-11-21T09:31:32Z",
+    "pushed_at": "2026-12-13T12:18:38Z",
     "discovered_at": "2026-07-18T18:25:20.739Z"
   },
   "ascalotoru/s3-photo-gallery": {
@@ -16688,7 +16688,7 @@
     "license": "MIT",
     "created_at": "2026-04-23T09:40:23Z",
     "updated_at": "2026-07-29T12:26:20Z",
-    "pushed_at": "2026-07-29T12:26:13Z",
+    "pushed_at": "2026-12-13T08:54:32Z",
     "discovered_at": "2026-07-29T12:50:31.704Z"
   },
   "buyi06/blog-firefly": {
@@ -27669,7 +27669,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-12T13:39:00Z",
+    "pushed_at": "2026-12-13T10:46:35Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -27891,7 +27891,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-11T12:35:54Z",
-    "pushed_at": "2026-12-13T02:54:51Z",
+    "pushed_at": "2026-12-13T11:34:45Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -28713,7 +28713,7 @@
     "license": "MIT",
     "created_at": "2026-11-06T00:08:06Z",
     "updated_at": "2026-11-24T08:26:30Z",
-    "pushed_at": "2026-12-13T06:15:28Z",
+    "pushed_at": "2026-12-13T09:27:56Z",
     "discovered_at": "2026-11-06T06:21:36.246Z"
   },
   "shuyuncong/blog": {
@@ -28986,7 +28986,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T16:47:18Z",
     "updated_at": "2026-12-08T11:14:20Z",
-    "pushed_at": "2026-12-12T19:59:13Z",
+    "pushed_at": "2026-12-13T10:49:54Z",
     "discovered_at": "2026-11-07T18:13:11.847Z"
   },
   "saltedlolly/astro-atmosphere-publishing": {
@@ -29420,7 +29420,7 @@
     "license": "MIT",
     "created_at": "2026-03-02T22:01:22Z",
     "updated_at": "2026-12-02T18:10:20Z",
-    "pushed_at": "2026-12-12T23:22:26Z",
+    "pushed_at": "2026-12-13T12:18:03Z",
     "discovered_at": "2026-11-10T18:13:34.506Z"
   },
   "flokani-digital/erecht24-astro": {
@@ -31716,7 +31716,7 @@
     "license": "MIT",
     "created_at": "2026-11-24T02:47:03Z",
     "updated_at": "2026-11-24T02:47:18Z",
-    "pushed_at": "2026-12-08T14:34:53Z",
+    "pushed_at": "2026-12-13T08:23:36Z",
     "discovered_at": "2026-11-24T06:21:14.333Z"
   },
   "xsynaptic/astro-comments": {
@@ -32146,7 +32146,7 @@
     "license": "MIT",
     "created_at": "2026-11-18T11:26:53Z",
     "updated_at": "2026-12-04T02:27:51Z",
-    "pushed_at": "2026-12-11T10:00:11Z",
+    "pushed_at": "2026-12-13T08:51:24Z",
     "discovered_at": "2026-11-26T12:18:44.671Z"
   },
   "hsukqilee/astro-theme-kylin": {
@@ -33176,7 +33176,7 @@
     "license": "MIT",
     "created_at": "2026-11-29T12:17:18Z",
     "updated_at": "2026-12-09T04:14:20Z",
-    "pushed_at": "2026-12-11T15:35:56Z",
+    "pushed_at": "2026-12-13T09:12:52Z",
     "discovered_at": "2026-11-29T18:13:57.067Z"
   },
   "nerd-sniped/astro-loupe": {
@@ -34935,5 +34935,23 @@
     "updated_at": "2026-12-13T02:06:15Z",
     "pushed_at": "2026-12-13T02:06:11Z",
     "discovered_at": "2026-12-13T06:22:25.685Z"
+  },
+  "riceball-tw/print": {
+    "name": "riceball-tw/print",
+    "url": "https://github.com/riceball-tw/print",
+    "description": "A TUI-inspired Astro blog theme for bilingual technical writers — built-in i18n, Mermaid, llms.txt, JSON-LD, RSS",
+    "stars": 9,
+    "forks": 3,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "blog-theme"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-10-12T13:53:54Z",
+    "updated_at": "2026-12-13T11:49:45Z",
+    "pushed_at": "2026-12-13T11:46:59Z",
+    "discovered_at": "2026-12-13T12:19:05.357Z"
   }
 }
