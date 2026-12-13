@@ -236,7 +236,7 @@
     "license": "MIT",
     "created_at": "2021-06-07T13:16:35Z",
     "updated_at": "2026-11-12T16:23:30Z",
-    "pushed_at": "2026-12-12T13:12:53Z",
+    "pushed_at": "2026-12-12T22:35:17Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "felix-berlin/astro-breadcrumbs": {
@@ -1747,7 +1747,7 @@
     "license": "MIT",
     "created_at": "2023-11-13T08:02:58Z",
     "updated_at": "2023-11-24T13:17:33Z",
-    "pushed_at": "2026-12-05T15:48:26Z",
+    "pushed_at": "2026-12-12T21:36:02Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "jlarmstrongiv/mr-world": {
@@ -2021,7 +2021,7 @@
     "license": "MIT",
     "created_at": "2024-10-22T22:07:22Z",
     "updated_at": "2026-12-12T18:14:21Z",
-    "pushed_at": "2026-08-16T19:01:23Z",
+    "pushed_at": "2026-12-12T19:24:03Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "mattbrailsford/webmentions-loader": {
@@ -2699,7 +2699,7 @@
     "license": "MIT",
     "created_at": "2025-05-09T04:03:00Z",
     "updated_at": "2026-11-12T02:16:57Z",
-    "pushed_at": "2026-12-03T00:44:17Z",
+    "pushed_at": "2026-12-12T22:38:53Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "kremalicious/astro-redirect-from": {
@@ -4231,7 +4231,7 @@
     "license": "MIT",
     "created_at": "2023-08-20T21:23:16Z",
     "updated_at": "2026-10-20T05:25:35Z",
-    "pushed_at": "2026-12-12T17:05:38Z",
+    "pushed_at": "2026-12-12T20:16:48Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "devcer/astro-monetization": {
@@ -6844,7 +6844,7 @@
     "name": "francosuarez-dev/artistree",
     "url": "https://github.com/francosuarez-dev/artistree",
     "description": "Link in Bio Page for Artists 🎶",
-    "stars": 27,
+    "stars": 28,
     "forks": 9,
     "topics": [
       "astro",
@@ -6867,7 +6867,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2025-08-28T02:25:38Z",
-    "updated_at": "2026-11-12T06:08:39Z",
+    "updated_at": "2026-12-12T19:59:06Z",
     "pushed_at": "2025-09-04T05:58:24Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -10493,7 +10493,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-12T08:25:06Z",
+    "pushed_at": "2026-12-13T00:30:29Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10888,7 +10888,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-07-31T05:13:19Z",
     "updated_at": "2026-11-10T15:51:37Z",
-    "pushed_at": "2026-12-12T15:54:30Z",
+    "pushed_at": "2026-12-12T19:46:21Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "dahailaila/firefly": {
@@ -11558,7 +11558,7 @@
     "license": "MIT",
     "created_at": "2026-03-15T12:16:54Z",
     "updated_at": "2026-11-11T17:13:39Z",
-    "pushed_at": "2026-12-12T01:33:30Z",
+    "pushed_at": "2026-12-13T00:11:10Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "msradam/adamr.io": {
@@ -14660,7 +14660,7 @@
     "license": "MIT",
     "created_at": "2026-07-06T17:37:43Z",
     "updated_at": "2026-11-05T14:09:31Z",
-    "pushed_at": "2026-11-05T14:09:27Z",
+    "pushed_at": "2026-12-12T23:50:49Z",
     "discovered_at": "2026-07-11T12:26:55.823Z"
   },
   "joshruggles/astro-palette": {
@@ -16030,7 +16030,7 @@
     "license": "MIT",
     "created_at": "2026-07-21T12:34:19Z",
     "updated_at": "2026-07-22T15:21:59Z",
-    "pushed_at": "2026-12-06T16:23:50Z",
+    "pushed_at": "2026-12-12T20:35:47Z",
     "discovered_at": "2026-07-21T18:36:44.186Z"
   },
   "tower1229/refined-x": {
@@ -19271,7 +19271,7 @@
     "url": "https://github.com/Yuimi-chaya/Yuimi-chaya.github.io",
     "description": "一个个人博客仓库,里面有着多个主题,包含 一个我最喜爱的角色专属,一个通用的手帐清新二次元系,一个极简风格.A personal blog repository, with multiple themes, including one dedicated to my favorite character, one general fresh anime-style planner, and a minimalist style.",
     "stars": 52,
-    "forks": 12,
+    "forks": 13,
     "topics": [
       "anime",
       "astro",
@@ -19916,6 +19916,7 @@
     "topics": [
       "astro",
       "astro-starter",
+      "dacros",
       "lifecycle-maintenance",
       "line-internal",
       "marketing-site",
@@ -19926,14 +19927,13 @@
       "ssg-template",
       "starter-template",
       "static-site",
-      "tailwind",
-      "uk-web-marketing"
+      "tailwind"
     ],
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-06-25T22:39:20Z",
-    "updated_at": "2026-12-10T23:40:34Z",
-    "pushed_at": "2026-12-11T02:53:34Z",
+    "updated_at": "2026-12-12T20:23:50Z",
+    "pushed_at": "2026-12-12T19:56:31Z",
     "discovered_at": "2026-08-25T06:15:58.099Z"
   },
   "netologist/breath": {
@@ -21021,7 +21021,7 @@
     "name": "SudoDevStudio/astro-ai",
     "url": "https://github.com/SudoDevStudio/astro-ai",
     "description": "Development-only visual editing for Astro. Select elements, edit text and props inline, or drive changes with the Codex or Claude CLI. Source files stay authoritative, everything renders through Vite HMR, and nothing ships to production builds.",
-    "stars": 2,
+    "stars": 3,
     "forks": 2,
     "topics": [
       "ai",
@@ -21037,7 +21037,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-08-31T01:42:21Z",
-    "updated_at": "2026-12-12T04:47:56Z",
+    "updated_at": "2026-12-12T22:08:33Z",
     "pushed_at": "2026-10-22T22:50:31Z",
     "discovered_at": "2026-09-08T00:52:23.212Z"
   },
@@ -21589,7 +21589,7 @@
     "name": "Gothsec/dark-minimal",
     "url": "https://github.com/Gothsec/dark-minimal",
     "description": "Official Astro theme portfolio template built with React, TypeScript & Tailwind CSS. Handcrafted with Figma.",
-    "stars": 277,
+    "stars": 278,
     "forks": 154,
     "topics": [
       "astro",
@@ -21611,7 +21611,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2024-06-17T17:08:10Z",
-    "updated_at": "2026-12-07T17:53:08Z",
+    "updated_at": "2026-12-12T20:59:16Z",
     "pushed_at": "2026-11-29T13:33:15Z",
     "discovered_at": "2026-09-10T20:45:55.536Z"
   },
@@ -23411,7 +23411,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-22T06:49:40Z",
     "updated_at": "2026-11-22T06:50:07Z",
-    "pushed_at": "2026-12-06T00:14:55Z",
+    "pushed_at": "2026-12-13T00:07:33Z",
     "discovered_at": "2026-09-30T18:24:53.520Z"
   },
   "nikolaiwu/lunar-blog": {
@@ -27891,7 +27891,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-11T12:35:54Z",
-    "pushed_at": "2026-12-12T17:17:09Z",
+    "pushed_at": "2026-12-12T23:32:29Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -28976,7 +28976,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-07T16:47:18Z",
     "updated_at": "2026-12-08T11:14:20Z",
-    "pushed_at": "2026-12-12T11:31:06Z",
+    "pushed_at": "2026-12-12T19:59:13Z",
     "discovered_at": "2026-11-07T18:13:11.847Z"
   },
   "saltedlolly/astro-atmosphere-publishing": {
@@ -29410,7 +29410,7 @@
     "license": "MIT",
     "created_at": "2026-03-02T22:01:22Z",
     "updated_at": "2026-12-02T18:10:20Z",
-    "pushed_at": "2026-12-10T22:05:56Z",
+    "pushed_at": "2026-12-12T23:22:26Z",
     "discovered_at": "2026-11-10T18:13:34.506Z"
   },
   "flokani-digital/erecht24-astro": {
@@ -29983,7 +29983,7 @@
     "license": "MIT",
     "created_at": "2026-10-14T22:20:24Z",
     "updated_at": "2026-11-17T00:17:08Z",
-    "pushed_at": "2026-12-11T16:18:05Z",
+    "pushed_at": "2026-12-13T00:19:45Z",
     "discovered_at": "2026-11-13T18:13:50.063Z"
   },
   "pirateandfox/pagestack": {
@@ -30613,7 +30613,7 @@
     "license": "MIT",
     "created_at": "2022-12-22T19:13:11Z",
     "updated_at": "2026-04-07T03:44:18Z",
-    "pushed_at": "2026-12-01T04:19:57Z",
+    "pushed_at": "2026-12-12T19:34:25Z",
     "discovered_at": "2026-11-17T06:21:01.505Z"
   },
   "ntindle/astro-redline": {
@@ -30658,7 +30658,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-17T07:39:53Z",
     "updated_at": "2026-11-19T19:10:48Z",
-    "pushed_at": "2026-12-12T18:13:52Z",
+    "pushed_at": "2026-12-12T23:46:17Z",
     "discovered_at": "2026-11-17T12:18:27.768Z"
   },
   "strockise/paynexus-astro-theme": {
@@ -30726,7 +30726,7 @@
     "license": null,
     "created_at": "2026-11-18T20:59:52Z",
     "updated_at": "2026-11-18T21:20:39Z",
-    "pushed_at": "2026-12-07T21:59:45Z",
+    "pushed_at": "2026-12-12T21:31:56Z",
     "discovered_at": "2026-11-19T00:33:02.151Z"
   },
   "wavespaceagency/vaxnori-astro-theme": {
@@ -31388,7 +31388,7 @@
     "license": "MIT",
     "created_at": "2026-11-17T19:17:47Z",
     "updated_at": "2026-12-08T11:30:01Z",
-    "pushed_at": "2026-12-11T21:45:07Z",
+    "pushed_at": "2026-12-12T22:41:26Z",
     "discovered_at": "2026-11-22T00:34:33.317Z"
   },
   "iclew/lone": {
@@ -31429,7 +31429,7 @@
     "license": "MIT",
     "created_at": "2026-01-30T01:49:17Z",
     "updated_at": "2026-12-09T20:52:21Z",
-    "pushed_at": "2026-12-12T16:29:23Z",
+    "pushed_at": "2026-12-12T20:59:58Z",
     "discovered_at": "2026-11-22T00:34:33.318Z"
   },
   "hakuei0115/starlit-library-theme": {
@@ -32009,7 +32009,7 @@
     "license": null,
     "created_at": "2026-04-28T21:55:48Z",
     "updated_at": "2026-10-26T19:43:00Z",
-    "pushed_at": "2026-12-05T07:36:24Z",
+    "pushed_at": "2026-12-12T20:17:21Z",
     "discovered_at": "2026-11-25T00:32:22.428Z"
   },
   "planetarium1001/astro-versicarium": {
@@ -32994,7 +32994,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-19T18:43:34Z",
     "updated_at": "2026-12-11T10:58:37Z",
-    "pushed_at": "2026-12-12T13:19:58Z",
+    "pushed_at": "2026-12-12T19:03:41Z",
     "discovered_at": "2026-11-28T18:13:38.441Z"
   },
   "alessio-create/site-starter": {
@@ -33597,13 +33597,13 @@
     "name": "agnilem/fidus-astro",
     "url": "https://github.com/agnilem/fidus-astro",
     "description": "Fidus: a calm, editorial theme for law and advisory firms, for Astro and Next.js",
-    "stars": 1,
+    "stars": 2,
     "forks": 0,
     "topics": [],
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-12-03T09:34:04Z",
-    "updated_at": "2026-12-05T14:06:05Z",
+    "updated_at": "2026-12-13T00:16:51Z",
     "pushed_at": "2026-12-03T09:34:25Z",
     "discovered_at": "2026-12-03T12:24:46.033Z"
   },
