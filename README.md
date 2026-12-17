@@ -2,33 +2,33 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1816
-**Last updated:** 2026-12-17T12:14:15.255Z
+**Total packages tracked:** 1835
+**Last updated:** 2026-12-17T18:11:48.769Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [vimverselab-cms/volt-supply](https://github.com/vimverselab-cms/volt-supply) | 0 | VOLT SUPPLY: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/tutor-finder](https://github.com/vimverselab-cms/tutor-finder) | 0 | Khaata: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/shopkhana](https://github.com/vimverselab-cms/shopkhana) | 0 | Shopkhana: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/school-institution](https://github.com/vimverselab-cms/school-institution) | 0 | Nandipara Heritage School & College: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/robotics-campaign](https://github.com/vimverselab-cms/robotics-campaign) | 0 | RoboCircuit 2026: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/rent-a-car](https://github.com/vimverselab-cms/rent-a-car) | 0 | Midnight Drive: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/real-estate-site](https://github.com/vimverselab-cms/real-estate-site) | 0 | Arcadia Estates: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/public-poll](https://github.com/vimverselab-cms/public-poll) | 0 | নাগরিক কণ্ঠ: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/pet-shop](https://github.com/vimverselab-cms/pet-shop) | 0 | Pawfect BD: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/noir-atelier](https://github.com/vimverselab-cms/noir-atelier) | 0 | NOIR ATELIER: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/law-firm](https://github.com/vimverselab-cms/law-firm) | 0 | Rahman & Associates: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/furniture-living](https://github.com/vimverselab-cms/furniture-living) | 0 | Aangan Living: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/event-tickets](https://github.com/vimverselab-cms/event-tickets) | 0 | ENCORE: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/donation-portal](https://github.com/vimverselab-cms/donation-portal) | 0 | Noor Foundation: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/clinic-appointment](https://github.com/vimverselab-cms/clinic-appointment) | 0 | Upasham Clinic & Diagnostics: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/cake-bakery](https://github.com/vimverselab-cms/cake-bakery) | 0 | Custom Cakes & Bakery in Dhaka: Astro theme for Vimverse Lab CMS |
+| [lxndr1977/astro-starter-theme](https://github.com/lxndr1977/astro-starter-theme) | 0 |  |
+| [Danger-Khan/Brand-Website](https://github.com/Danger-Khan/Brand-Website) | 0 | Danger Khan website: projects and field notes by Engr. Imaad Ullah Khan Yameen, ... |
+| [KartoffelChipss/astro-simple-icons](https://github.com/KartoffelChipss/astro-simple-icons) | 1 | All Simple Icons icons as typed Astro components |
 | [doyzfin/inkpress-astro-lite](https://github.com/doyzfin/inkpress-astro-lite) | 0 | Free MIT long-form blog starter for Astro 7 + Tailwind CSS v4: magazine front pa... |
-| [masterhulab/SilverMoon](https://github.com/masterhulab/SilverMoon) | 0 | 🌙 A fast, clean Astro 5 technical blog theme for embedded & systems engineering... |
-| [smart-sites/astro-grades-reviews](https://github.com/smart-sites/astro-grades-reviews) | 0 | Grades.com reviews for Astro: show Google reviews and other review sites with a ... |
-| [karanabe/astro-theme-ridgeline](https://github.com/karanabe/astro-theme-ridgeline) | 0 | A customized Astro Starlight starter for building clean OSS documentation sites. |
-| [elias-garcia/tomo](https://github.com/elias-garcia/tomo) | 0 | A minimal CV and blog theme for Astro. Your home page is your CV, the same conte... |
-| [MrBananKaka123/astro-lomen](https://github.com/MrBananKaka123/astro-lomen) | 0 | Adds Lomen Analytics, cookie-free web analytics, to an Astro or Starlight site |
-| [doyzfin/dirstack-astro-lite](https://github.com/doyzfin/dirstack-astro-lite) | 0 | Free MIT single-page directory template for Astro 7 and Tailwind CSS v4 |
-| [doyzfin/craftfolio-astro-lite](https://github.com/doyzfin/craftfolio-astro-lite) | 0 | Free single-page developer portfolio for Astro 7 + Tailwind CSS v4. MIT. Three p... |
-| [ayashjorden/astro-dev-ai-annotate](https://github.com/ayashjorden/astro-dev-ai-annotate) | 0 | In-place agentic content editing and annotation via the Astro Dev Toolbar with l... |
-| [macktropolis/astro-terminal-starter](https://github.com/macktropolis/astro-terminal-starter) | 0 | An Astro starter template for creating a website with a Fallout style terminal t... |
-| [liorp/agent-course](https://github.com/liorp/agent-course) | 0 | 12-session course on agent harness engineering — bilingual EN/HE, Astro, Deep Sp... |
-| [bartoszlenar/astro-milidev](https://github.com/bartoszlenar/astro-milidev) | 26 | Astro Milidev is a minimalistic portfolio+blog Astro theme. |
-| [Aaron-212/astro-integrations](https://github.com/Aaron-212/astro-integrations) | 0 |  |
-| [trannhukhoinguyen/astro-theme-matcha](https://github.com/trannhukhoinguyen/astro-theme-matcha) | 0 |  |
-| [merfolk-js/starlight-mermaid-starter](https://github.com/merfolk-js/starlight-mermaid-starter) | 1 | Starlight docs starter with Mermaid diagrams: themed, captioned and enlargeable,... |
-| [merfolk-js/astro-mermaid-kit](https://github.com/merfolk-js/astro-mermaid-kit) | 1 | Astro integration for Mermaid diagrams: themed, captioned, enlargeable, with fee... |
-| [adigu2025/site-theme](https://github.com/adigu2025/site-theme) | 0 | 木子澄安診所與醫師網站共用的 Astro 版型 |
-| [ArnavK-09/token-template](https://github.com/ArnavK-09/token-template) | 80 | 👀 Minimal Black & White Astro + Tailwind Portfolio Template.... |
-| [KHANHDANGBMT/astro-robusta](https://github.com/KHANHDANGBMT/astro-robusta) | 0 | Robusta: free bilingual (Vietnamese/English) Astro theme for coffee shops and ca... |
-| [HasibTanvir/astro-d1-comments](https://github.com/HasibTanvir/astro-d1-comments) | 2 | Free, self-hosted comments for Astro on Cloudflare Pages + D1. No accounts, no c... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-17 | Live preview for Payload CMS on server-rendered and static f... |
-| [casoon/pages-theme](https://github.com/casoon/pages-theme) | 0 | 2026-12-17 | Shared Astro theme for the GitHub Pages sites of CASOON open... |
-| [ZBound/astro-theme-yoz](https://github.com/ZBound/astro-theme-yoz) | 2 | 2026-12-17 | 纯ai，0人工 |
-| [betterlib/astro-flash](https://github.com/betterlib/astro-flash) | 1 | 2026-12-17 | Flash messages for Astro that survive one redirect, with Act... |
-| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 7 | 2026-12-17 | Showcase site for my Home Assistant custom integrations and ... |
-| [planetarium1001/astro-versicarium](https://github.com/planetarium1001/astro-versicarium) | 0 | 2026-12-17 |  |
-| [merfolk-js/starlight-mermaid-starter](https://github.com/merfolk-js/starlight-mermaid-starter) | 1 | 2026-12-17 | Starlight docs starter with Mermaid diagrams: themed, captio... |
-| [merfolk-js/astro-mermaid-kit](https://github.com/merfolk-js/astro-mermaid-kit) | 1 | 2026-12-17 | Astro integration for Mermaid diagrams: themed, captioned, e... |
-| [Sheyiyuan/astro-theme-kirari](https://github.com/Sheyiyuan/astro-theme-kirari) | 2 | 2026-12-17 | 一个基于 Astro/Fuwari 的博客主题 |
-| [rhizomatics/hq-stats](https://github.com/rhizomatics/hq-stats) | 0 | 2026-12-17 | Collect stats on downloads, clones, installs and page views ... |
 | [n0ctanedev/starlight-n0ct](https://github.com/n0ctanedev/starlight-n0ct) | 1 | 2026-12-17 | An Opinionated, Integrations-included Starlight-Docs (Astro)... |
-| [xingwangzhe/stalux](https://github.com/xingwangzhe/stalux) | 42 | 2026-12-17 | Astro 博客主题，支持中文字体子集和 Pagefind 搜索。可从源码运行，也可作为 Astro 集成安装。 |
-| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 1 | 2026-12-17 | Turn long Markdown, text into a quiet, paged reading shelf. ... |
-| [betterlib/astro-spec](https://github.com/betterlib/astro-spec) | 3 | 2026-12-17 | OpenAPI, docs, clients and mocks from the Zod schemas of you... |
-| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-17 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 210 | 2026-12-17 | Crisp, minimalistic personal blog theme built with Astro.js ... |
-| [kannansuresh/chirping-astro-starter](https://github.com/kannansuresh/chirping-astro-starter) | 6 | 2026-12-17 | Starter template for Chirping Astro theme. |
-| [kannansuresh/chirping-astro](https://github.com/kannansuresh/chirping-astro) | 57 | 2026-12-17 | Chirping Astro. An astro theme inspired from the famous Jeky... |
-| [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-12-17 | A cinematic, multi-atmosphere Astro theme for personal publi... |
-| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 203 | 2026-12-17 | The i18n integration for Astro 🧑‍🚀 |
+| [aziontech/docs](https://github.com/aziontech/docs) | 14 | 2026-12-17 | Documentation for Azion's services and features. |
+| [louisescher/.dev](https://github.com/louisescher/.dev) | 3 | 2026-12-17 | My personal website |
+| [KartoffelChipss/astro-simple-icons](https://github.com/KartoffelChipss/astro-simple-icons) | 1 | 2026-12-17 | All Simple Icons icons as typed Astro components |
+| [pixelvault-dev/astro](https://github.com/pixelvault-dev/astro) | 0 | 2026-12-17 | Official Astro integration for PixelVault — responsive Pixel... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-17 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [MrBananKaka123/astro-lomen](https://github.com/MrBananKaka123/astro-lomen) | 0 | 2026-12-17 | Adds Lomen Analytics, cookie-free web analytics, to an Astro... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 7 | 2026-12-17 | Live preview for Payload CMS on server-rendered and static f... |
+| [ivanusong/astro-theme-pixel-camp](https://github.com/ivanusong/astro-theme-pixel-camp) | 1 | 2026-12-17 | A tiny interactive voxel campsite for your Astro journal, ga... |
+| [ollijunes/markdown-copies](https://github.com/ollijunes/markdown-copies) | 0 | 2026-12-17 | Give every page of a static site a Markdown copy, a link to ... |
+| [yx-l147/yujok-s-blog](https://github.com/yx-l147/yujok-s-blog) | 0 | 2026-12-17 | A personal blog built with Astro, based on the Fuwari theme ... |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-17 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [jagreehal/starlight-shadcn](https://github.com/jagreehal/starlight-shadcn) | 0 | 2026-12-17 | shadcn + React Aria theme for Astro Starlight |
+| [vimverselab-cms/volt-supply](https://github.com/vimverselab-cms/volt-supply) | 0 | 2026-12-17 | VOLT SUPPLY: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/tutor-finder](https://github.com/vimverselab-cms/tutor-finder) | 0 | 2026-12-17 | Khaata: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/shopkhana](https://github.com/vimverselab-cms/shopkhana) | 0 | 2026-12-17 | Shopkhana: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/school-institution](https://github.com/vimverselab-cms/school-institution) | 0 | 2026-12-17 | Nandipara Heritage School & College: Astro theme for Vimvers... |
+| [vimverselab-cms/robotics-campaign](https://github.com/vimverselab-cms/robotics-campaign) | 0 | 2026-12-17 | RoboCircuit 2026: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/rent-a-car](https://github.com/vimverselab-cms/rent-a-car) | 0 | 2026-12-17 | Midnight Drive: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/real-estate-site](https://github.com/vimverselab-cms/real-estate-site) | 0 | 2026-12-17 | Arcadia Estates: Astro theme for Vimverse Lab CMS |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-17T18:11 | 19 | 1098 | 1835 |
 | 2026-12-17T12:14 | 0 | 1108 | 1816 |
 | 2026-12-17T06:18 | 3 | 1107 | 1816 |
 | 2026-12-17T00:27 | 0 | 1109 | 1813 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-16T00:31 | 0 | 1104 | 1807 |
 | 2026-12-15T18:17 | 3 | 1102 | 1807 |
 | 2026-12-15T12:21 | 4 | 1098 | 1804 |
-| 2026-12-15T06:25 | 4 | 1094 | 1800 |
 
 ---
 

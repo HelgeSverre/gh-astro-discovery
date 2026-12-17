@@ -78,7 +78,7 @@
     "url": "https://github.com/florian-lefebvre/astro-typed-links",
     "description": "Astro integration that automatically get typed links to your pages.",
     "stars": 57,
-    "forks": 1,
+    "forks": 0,
     "topics": [
       "astro",
       "astro-component",
@@ -236,7 +236,7 @@
     "license": "MIT",
     "created_at": "2021-06-07T13:16:35Z",
     "updated_at": "2026-12-15T13:26:12Z",
-    "pushed_at": "2026-12-16T21:35:01Z",
+    "pushed_at": "2026-12-17T17:49:45Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "felix-berlin/astro-breadcrumbs": {
@@ -603,7 +603,7 @@
     "license": "MIT",
     "created_at": "2025-01-05T22:36:31Z",
     "updated_at": "2026-11-10T06:34:08Z",
-    "pushed_at": "2026-12-13T15:01:56Z",
+    "pushed_at": "2026-12-17T17:44:18Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "robot-inventor/astro-custom-toc": {
@@ -9467,7 +9467,7 @@
     "name": "kpab/astro-keel",
     "url": "https://github.com/kpab/astro-keel",
     "description": "Astro Keel — a minimal, neutral, and modern portfolio and blog theme for Astro 7, with a one-line accent color, dark mode, tags, RSS, and Shiki dual themes.",
-    "stars": 27,
+    "stars": 28,
     "forks": 15,
     "topics": [
       "astro",
@@ -9485,7 +9485,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-06-26T19:37:00Z",
-    "updated_at": "2026-12-06T09:53:19Z",
+    "updated_at": "2026-12-17T12:52:33Z",
     "pushed_at": "2026-12-16T04:34:07Z",
     "discovered_at": "2026-06-27T01:11:07.091Z"
   },
@@ -10268,7 +10268,7 @@
     "license": "MIT",
     "created_at": "2026-06-29T16:48:51Z",
     "updated_at": "2026-11-29T05:18:53Z",
-    "pushed_at": "2026-12-16T18:07:14Z",
+    "pushed_at": "2026-12-17T12:50:35Z",
     "discovered_at": "2026-07-09T00:55:22.682Z"
   },
   "markup-carve/astro-carve": {
@@ -10434,7 +10434,7 @@
     "license": "MIT",
     "created_at": "2026-05-02T06:50:25Z",
     "updated_at": "2026-12-01T15:06:10Z",
-    "pushed_at": "2026-12-17T07:36:31Z",
+    "pushed_at": "2026-12-17T14:41:34Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "kannansuresh/chirping-astro": {
@@ -10454,7 +10454,7 @@
     "license": "MIT",
     "created_at": "2026-04-28T12:45:05Z",
     "updated_at": "2026-12-01T15:06:08Z",
-    "pushed_at": "2026-12-17T07:35:49Z",
+    "pushed_at": "2026-12-17T14:40:40Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "n-yokomachi/vivibio": {
@@ -10493,7 +10493,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-17T01:01:25Z",
+    "pushed_at": "2026-12-17T16:57:34Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -11558,7 +11558,7 @@
     "license": "MIT",
     "created_at": "2026-03-15T12:16:54Z",
     "updated_at": "2026-11-11T17:13:39Z",
-    "pushed_at": "2026-12-16T18:59:48Z",
+    "pushed_at": "2026-12-17T15:07:26Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "msradam/adamr.io": {
@@ -14687,7 +14687,7 @@
     "name": "kpab/astro-kepler",
     "url": "https://github.com/kpab/astro-kepler",
     "description": "Kepler — a versatile Astro 7 theme for blogs, portfolios, and landing pages. Navy × orange, one design system.",
-    "stars": 14,
+    "stars": 15,
     "forks": 4,
     "topics": [
       "astro",
@@ -14706,7 +14706,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-07-10T06:32:58Z",
-    "updated_at": "2026-12-17T10:58:03Z",
+    "updated_at": "2026-12-17T13:18:00Z",
     "pushed_at": "2026-12-06T18:13:05Z",
     "discovered_at": "2026-07-11T18:24:26.084Z"
   },
@@ -14740,7 +14740,7 @@
     "license": "MIT",
     "created_at": "2026-07-11T12:37:55Z",
     "updated_at": "2026-12-09T04:39:26Z",
-    "pushed_at": "2026-12-17T12:08:05Z",
+    "pushed_at": "2026-12-17T16:28:20Z",
     "discovered_at": "2026-07-11T18:24:26.084Z"
   },
   "marcelofpfelix/papyrus": {
@@ -18412,7 +18412,7 @@
     "license": "MIT",
     "created_at": "2026-08-13T18:51:01Z",
     "updated_at": "2026-11-12T15:15:34Z",
-    "pushed_at": "2026-12-10T14:58:15Z",
+    "pushed_at": "2026-12-17T15:02:30Z",
     "discovered_at": "2026-08-14T00:36:43.837Z"
   },
   "sprinkle-js/astro-resume": {
@@ -19286,7 +19286,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-05-19T13:00:25Z",
     "updated_at": "2026-12-12T12:11:16Z",
-    "pushed_at": "2026-12-16T19:16:16Z",
+    "pushed_at": "2026-12-17T14:51:21Z",
     "discovered_at": "2026-08-21T00:23:10.606Z"
   },
   "pageel/pageel-theme-starter": {
@@ -27669,7 +27669,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-17T03:42:13Z",
+    "pushed_at": "2026-12-17T15:04:58Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -27891,7 +27891,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-11T12:35:54Z",
-    "pushed_at": "2026-12-17T10:42:41Z",
+    "pushed_at": "2026-12-17T13:38:30Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -28829,7 +28829,7 @@
     "url": "https://github.com/Wiktorkulas51/forma-astro-template",
     "description": "Free bilingual Astro template for construction and renovation businesses. MIT licensed.",
     "stars": 3,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "astro",
       "astro-template",
@@ -30668,7 +30668,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-17T07:39:53Z",
     "updated_at": "2026-11-19T19:10:48Z",
-    "pushed_at": "2026-12-17T08:59:10Z",
+    "pushed_at": "2026-12-17T18:10:36Z",
     "discovered_at": "2026-11-17T12:18:27.768Z"
   },
   "strockise/paynexus-astro-theme": {
@@ -30844,7 +30844,7 @@
     "license": "MIT",
     "created_at": "2026-11-19T16:43:43Z",
     "updated_at": "2026-11-19T16:48:10Z",
-    "pushed_at": "2026-12-10T15:24:22Z",
+    "pushed_at": "2026-12-17T15:24:24Z",
     "discovered_at": "2026-11-19T18:14:45.991Z"
   },
   "chocofly233/chocofly233.github.io": {
@@ -31398,7 +31398,7 @@
     "license": "MIT",
     "created_at": "2026-11-17T19:17:47Z",
     "updated_at": "2026-12-08T11:30:01Z",
-    "pushed_at": "2026-12-16T15:09:59Z",
+    "pushed_at": "2026-12-17T14:55:43Z",
     "discovered_at": "2026-11-22T00:34:33.317Z"
   },
   "iclew/lone": {
@@ -31911,7 +31911,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-24T08:28:33Z",
-    "updated_at": "2026-11-26T22:55:10Z",
+    "updated_at": "2026-12-17T13:57:48Z",
     "pushed_at": "2026-11-27T18:47:57Z",
     "discovered_at": "2026-11-24T12:19:19.208Z"
   },
@@ -32274,13 +32274,13 @@
     "name": "hansmartensdev/Astro-Orbit",
     "url": "https://github.com/hansmartensdev/Astro-Orbit",
     "description": "A free portfolio and blog theme for Astro. A 3D droplet leaves the hero as you scroll, opens into a card and lands as the first project card. In English, Spanish, French and Dutch. Make it yours in one settings file. https://hansmartens.dev",
-    "stars": 7,
+    "stars": 8,
     "forks": 6,
     "topics": [],
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-11-28T00:55:38Z",
-    "updated_at": "2026-12-16T05:02:49Z",
+    "updated_at": "2026-12-17T15:49:53Z",
     "pushed_at": "2026-12-16T14:20:28Z",
     "discovered_at": "2026-11-27T00:32:08.826Z"
   },
@@ -32388,7 +32388,7 @@
     "license": "MIT",
     "created_at": "2026-11-27T18:09:47Z",
     "updated_at": "2026-11-27T18:10:01Z",
-    "pushed_at": "2026-12-14T08:51:34Z",
+    "pushed_at": "2026-12-17T16:58:02Z",
     "discovered_at": "2026-11-27T18:14:28.464Z"
   },
   "shihabiiuc/beehives-honeybee-apiary": {
@@ -33176,7 +33176,7 @@
     "license": "MIT",
     "created_at": "2026-11-29T12:17:18Z",
     "updated_at": "2026-12-09T04:14:20Z",
-    "pushed_at": "2026-12-17T08:00:24Z",
+    "pushed_at": "2026-12-17T14:00:31Z",
     "discovered_at": "2026-11-29T18:13:57.067Z"
   },
   "nerd-sniped/astro-loupe": {
@@ -34920,7 +34920,7 @@
     "license": "MIT",
     "created_at": "2026-12-13T01:02:01Z",
     "updated_at": "2026-12-16T01:47:12Z",
-    "pushed_at": "2026-12-14T08:54:50Z",
+    "pushed_at": "2026-12-17T15:27:13Z",
     "discovered_at": "2026-12-13T06:22:25.684Z"
   },
   "dreamr-design/coffee-roaster-astro": {
@@ -35255,13 +35255,13 @@
     "name": "macktropolis/astro-terminal-starter",
     "url": "https://github.com/macktropolis/astro-terminal-starter",
     "description": "An Astro starter template for creating a website with a Fallout style terminal theme",
-    "stars": 0,
+    "stars": 1,
     "forks": 0,
     "topics": [],
     "language": "Astro",
     "license": null,
     "created_at": "2026-12-15T17:07:13Z",
-    "updated_at": "2026-12-15T17:11:16Z",
+    "updated_at": "2026-12-17T14:45:11Z",
     "pushed_at": "2026-12-15T17:07:38Z",
     "discovered_at": "2026-12-15T18:17:32.700Z"
   },
@@ -35376,7 +35376,7 @@
     "license": "MIT",
     "created_at": "2026-12-16T17:17:52Z",
     "updated_at": "2026-12-16T17:18:01Z",
-    "pushed_at": "2026-12-16T17:17:57Z",
+    "pushed_at": "2026-12-17T16:50:51Z",
     "discovered_at": "2026-12-16T18:12:49.604Z"
   },
   "elias-garcia/tomo": {
@@ -35411,7 +35411,7 @@
     "license": "MIT",
     "created_at": "2026-12-10T21:14:10Z",
     "updated_at": "2026-12-17T01:28:01Z",
-    "pushed_at": "2026-12-17T03:41:09Z",
+    "pushed_at": "2026-12-17T14:17:02Z",
     "discovered_at": "2026-12-16T18:12:49.607Z"
   },
   "karanabe/astro-theme-ridgeline": {
@@ -35497,5 +35497,288 @@
     "updated_at": "2026-12-17T02:23:57Z",
     "pushed_at": "2026-12-17T02:12:41Z",
     "discovered_at": "2026-12-17T06:18:37.601Z"
+  },
+  "kartoffelchipss/astro-simple-icons": {
+    "name": "KartoffelChipss/astro-simple-icons",
+    "url": "https://github.com/KartoffelChipss/astro-simple-icons",
+    "description": "All Simple Icons icons as typed Astro components",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-component",
+      "brand-icons",
+      "icons",
+      "simple-icons",
+      "svg",
+      "withastro"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-17T16:09:08Z",
+    "updated_at": "2026-12-17T17:00:08Z",
+    "pushed_at": "2026-12-17T17:17:47Z",
+    "discovered_at": "2026-12-17T18:11:48.756Z"
+  },
+  "vimverselab-cms/volt-supply": {
+    "name": "vimverselab-cms/volt-supply",
+    "url": "https://github.com/vimverselab-cms/volt-supply",
+    "description": "VOLT SUPPLY: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T15:00:36Z",
+    "updated_at": "2026-12-17T15:00:54Z",
+    "pushed_at": "2026-12-17T15:00:48Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/tutor-finder": {
+    "name": "vimverselab-cms/tutor-finder",
+    "url": "https://github.com/vimverselab-cms/tutor-finder",
+    "description": "Khaata: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T15:00:21Z",
+    "updated_at": "2026-12-17T15:00:37Z",
+    "pushed_at": "2026-12-17T15:00:33Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/shopkhana": {
+    "name": "vimverselab-cms/shopkhana",
+    "url": "https://github.com/vimverselab-cms/shopkhana",
+    "description": "Shopkhana: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:59:17Z",
+    "updated_at": "2026-12-17T14:59:36Z",
+    "pushed_at": "2026-12-17T14:59:30Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/school-institution": {
+    "name": "vimverselab-cms/school-institution",
+    "url": "https://github.com/vimverselab-cms/school-institution",
+    "description": "Nandipara Heritage School & College: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:59:02Z",
+    "updated_at": "2026-12-17T14:59:18Z",
+    "pushed_at": "2026-12-17T14:59:14Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/robotics-campaign": {
+    "name": "vimverselab-cms/robotics-campaign",
+    "url": "https://github.com/vimverselab-cms/robotics-campaign",
+    "description": "RoboCircuit 2026: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:58:30Z",
+    "updated_at": "2026-12-17T14:58:47Z",
+    "pushed_at": "2026-12-17T14:58:42Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/rent-a-car": {
+    "name": "vimverselab-cms/rent-a-car",
+    "url": "https://github.com/vimverselab-cms/rent-a-car",
+    "description": "Midnight Drive: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:58:00Z",
+    "updated_at": "2026-12-17T14:58:16Z",
+    "pushed_at": "2026-12-17T14:58:11Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/real-estate-site": {
+    "name": "vimverselab-cms/real-estate-site",
+    "url": "https://github.com/vimverselab-cms/real-estate-site",
+    "description": "Arcadia Estates: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:57:43Z",
+    "updated_at": "2026-12-17T14:58:00Z",
+    "pushed_at": "2026-12-17T14:57:56Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/public-poll": {
+    "name": "vimverselab-cms/public-poll",
+    "url": "https://github.com/vimverselab-cms/public-poll",
+    "description": "নাগরিক কণ্ঠ: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:57:28Z",
+    "updated_at": "2026-12-17T14:57:46Z",
+    "pushed_at": "2026-12-17T14:57:40Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/pet-shop": {
+    "name": "vimverselab-cms/pet-shop",
+    "url": "https://github.com/vimverselab-cms/pet-shop",
+    "description": "Pawfect BD: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:56:57Z",
+    "updated_at": "2026-12-17T14:57:13Z",
+    "pushed_at": "2026-12-17T14:57:09Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/noir-atelier": {
+    "name": "vimverselab-cms/noir-atelier",
+    "url": "https://github.com/vimverselab-cms/noir-atelier",
+    "description": "NOIR ATELIER: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:56:09Z",
+    "updated_at": "2026-12-17T14:56:27Z",
+    "pushed_at": "2026-12-17T14:56:22Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/law-firm": {
+    "name": "vimverselab-cms/law-firm",
+    "url": "https://github.com/vimverselab-cms/law-firm",
+    "description": "Rahman & Associates: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:54:49Z",
+    "updated_at": "2026-12-17T14:55:07Z",
+    "pushed_at": "2026-12-17T14:55:01Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/furniture-living": {
+    "name": "vimverselab-cms/furniture-living",
+    "url": "https://github.com/vimverselab-cms/furniture-living",
+    "description": "Aangan Living: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:53:17Z",
+    "updated_at": "2026-12-17T14:53:33Z",
+    "pushed_at": "2026-12-17T14:53:29Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/event-tickets": {
+    "name": "vimverselab-cms/event-tickets",
+    "url": "https://github.com/vimverselab-cms/event-tickets",
+    "description": "ENCORE: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:52:31Z",
+    "updated_at": "2026-12-17T14:52:49Z",
+    "pushed_at": "2026-12-17T14:52:43Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/donation-portal": {
+    "name": "vimverselab-cms/donation-portal",
+    "url": "https://github.com/vimverselab-cms/donation-portal",
+    "description": "Noor Foundation: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:52:15Z",
+    "updated_at": "2026-12-17T14:52:34Z",
+    "pushed_at": "2026-12-17T14:52:28Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/clinic-appointment": {
+    "name": "vimverselab-cms/clinic-appointment",
+    "url": "https://github.com/vimverselab-cms/clinic-appointment",
+    "description": "Upasham Clinic & Diagnostics: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:50:43Z",
+    "updated_at": "2026-12-17T14:51:00Z",
+    "pushed_at": "2026-12-17T14:50:56Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "vimverselab-cms/cake-bakery": {
+    "name": "vimverselab-cms/cake-bakery",
+    "url": "https://github.com/vimverselab-cms/cake-bakery",
+    "description": "Custom Cakes & Bakery in Dhaka: Astro theme for Vimverse Lab CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-17T14:50:29Z",
+    "updated_at": "2026-12-17T14:50:46Z",
+    "pushed_at": "2026-12-17T14:50:40Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "lxndr1977/astro-starter-theme": {
+    "name": "lxndr1977/astro-starter-theme",
+    "url": "https://github.com/lxndr1977/astro-starter-theme",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-12-17T12:49:15Z",
+    "updated_at": "2026-12-17T14:09:20Z",
+    "pushed_at": "2026-12-17T13:09:16Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "danger-khan/brand-website": {
+    "name": "Danger-Khan/Brand-Website",
+    "url": "https://github.com/Danger-Khan/Brand-Website",
+    "description": "Danger Khan website: projects and field notes by Engr. Imaad Ullah Khan Yameen, with the pixel dragon mascot and two themes (Nocturne and Summit Gold). Astro static site on GitHub Pages.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "blog",
+      "esp32",
+      "github-pages",
+      "pixel-art",
+      "portfolio",
+      "static-site",
+      "website"
+    ],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-12-03T15:36:48Z",
+    "updated_at": "2026-12-17T12:35:48Z",
+    "pushed_at": "2026-12-17T12:50:28Z",
+    "discovered_at": "2026-12-17T18:11:48.759Z"
   }
 }
