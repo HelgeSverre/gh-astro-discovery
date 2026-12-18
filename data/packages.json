@@ -236,7 +236,7 @@
     "license": "MIT",
     "created_at": "2021-06-07T13:16:35Z",
     "updated_at": "2026-12-15T13:26:12Z",
-    "pushed_at": "2026-12-17T17:49:45Z",
+    "pushed_at": "2026-12-17T19:46:12Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "felix-berlin/astro-breadcrumbs": {
@@ -603,7 +603,7 @@
     "license": "MIT",
     "created_at": "2025-01-05T22:36:31Z",
     "updated_at": "2026-11-10T06:34:08Z",
-    "pushed_at": "2026-12-17T17:44:18Z",
+    "pushed_at": "2026-12-17T20:23:23Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "robot-inventor/astro-custom-toc": {
@@ -2635,7 +2635,7 @@
     "license": "MIT",
     "created_at": "2023-06-08T03:40:53Z",
     "updated_at": "2026-12-09T11:51:38Z",
-    "pushed_at": "2026-12-17T06:27:42Z",
+    "pushed_at": "2026-12-17T18:38:33Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "roedwin-afk/astro-blog-kit": {
@@ -5219,7 +5219,7 @@
     "name": "devgelo-labs/astro-starter-pro",
     "url": "https://github.com/devgelo-labs/astro-starter-pro",
     "description": "Astro Starter Pro: A free, production-ready Astro starter focused on SEO, performance, and best practices.",
-    "stars": 62,
+    "stars": 63,
     "forks": 29,
     "topics": [
       "astro-starter",
@@ -5235,7 +5235,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-01-10T17:58:45Z",
-    "updated_at": "2026-12-16T09:39:52Z",
+    "updated_at": "2026-12-17T20:17:41Z",
     "pushed_at": "2026-12-13T10:31:17Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -5602,7 +5602,7 @@
     "license": "MIT",
     "created_at": "2023-08-30T09:47:25Z",
     "updated_at": "2026-11-12T00:16:20Z",
-    "pushed_at": "2026-12-15T21:35:25Z",
+    "pushed_at": "2026-12-17T22:09:13Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "protomorph/astromorph": {
@@ -5850,7 +5850,7 @@
     "name": "getastrothemes/folex-lite-astro",
     "url": "https://github.com/getastrothemes/folex-lite-astro",
     "description": "A fully customizable creative agency business theme built with Tailwind and Astro. ⭐️ Star to support our work!",
-    "stars": 42,
+    "stars": 43,
     "forks": 27,
     "topics": [
       "agency-template",
@@ -5871,7 +5871,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2025-07-25T20:50:27Z",
-    "updated_at": "2026-11-14T08:39:58Z",
+    "updated_at": "2026-12-17T18:32:45Z",
     "pushed_at": "2026-11-04T12:08:03Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -10323,7 +10323,7 @@
     "license": "MIT",
     "created_at": "2023-05-06T15:10:58Z",
     "updated_at": "2026-11-12T01:11:13Z",
-    "pushed_at": "2026-12-17T00:25:06Z",
+    "pushed_at": "2026-12-18T00:16:46Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "vikas5914/kapadiya.net": {
@@ -10493,7 +10493,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-05T02:10:02Z",
-    "pushed_at": "2026-12-17T16:57:34Z",
+    "pushed_at": "2026-12-17T22:49:47Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10927,7 +10927,7 @@
     "license": "MIT",
     "created_at": "2024-03-02T08:54:31Z",
     "updated_at": "2026-12-13T21:52:39Z",
-    "pushed_at": "2026-12-17T07:39:34Z",
+    "pushed_at": "2026-12-17T21:12:53Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "ezzty/krya-en": {
@@ -10958,7 +10958,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-17T11:28:24Z",
-    "pushed_at": "2026-12-16T14:20:42Z",
+    "pushed_at": "2026-12-17T20:18:13Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -14740,7 +14740,7 @@
     "license": "MIT",
     "created_at": "2026-07-11T12:37:55Z",
     "updated_at": "2026-12-09T04:39:26Z",
-    "pushed_at": "2026-12-17T16:28:20Z",
+    "pushed_at": "2026-12-17T23:43:16Z",
     "discovered_at": "2026-07-11T18:24:26.084Z"
   },
   "marcelofpfelix/papyrus": {
@@ -15269,7 +15269,7 @@
     "license": null,
     "created_at": "2026-07-15T04:34:08Z",
     "updated_at": "2026-11-27T23:08:09Z",
-    "pushed_at": "2026-12-16T19:35:00Z",
+    "pushed_at": "2026-12-18T00:06:46Z",
     "discovered_at": "2026-07-15T06:56:07.224Z"
   },
   "xocothemes/maria": {
@@ -18256,7 +18256,7 @@
     "license": "MIT",
     "created_at": "2026-05-30T16:26:28Z",
     "updated_at": "2026-11-11T23:28:00Z",
-    "pushed_at": "2026-12-16T22:53:09Z",
+    "pushed_at": "2026-12-17T20:16:37Z",
     "discovered_at": "2026-08-12T12:24:34.892Z"
   },
   "markopalski/markoastro": {
@@ -18461,7 +18461,7 @@
     "license": "MIT",
     "created_at": "2026-07-21T05:02:53Z",
     "updated_at": "2026-12-14T07:08:36Z",
-    "pushed_at": "2026-12-17T01:14:19Z",
+    "pushed_at": "2026-12-17T23:16:47Z",
     "discovered_at": "2026-08-14T06:37:52.275Z"
   },
   "erickangeloramirez/astro-theme-cactus": {
@@ -20315,7 +20315,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-08-30T02:59:35Z",
     "updated_at": "2026-11-12T04:57:53Z",
-    "pushed_at": "2026-12-15T10:35:09Z",
+    "pushed_at": "2026-12-17T22:37:54Z",
     "discovered_at": "2026-08-30T06:29:22.287Z"
   },
   "ahehexx1982/silentxx-components": {
@@ -23376,7 +23376,7 @@
     "license": "MIT",
     "created_at": "2023-08-05T17:08:42Z",
     "updated_at": "2026-09-29T19:17:47Z",
-    "pushed_at": "2026-09-29T19:17:43Z",
+    "pushed_at": "2026-12-17T23:30:46Z",
     "discovered_at": "2026-09-30T00:57:24.755Z"
   },
   "mingcheng/astro-theme-grace": {
@@ -26076,7 +26076,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-12-17T07:53:11Z",
+    "pushed_at": "2026-12-17T20:55:55Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -27891,7 +27891,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-11T12:35:54Z",
-    "pushed_at": "2026-12-17T13:38:30Z",
+    "pushed_at": "2026-12-17T22:54:41Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -30668,7 +30668,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-11-17T07:39:53Z",
     "updated_at": "2026-11-19T19:10:48Z",
-    "pushed_at": "2026-12-17T18:10:36Z",
+    "pushed_at": "2026-12-17T19:05:07Z",
     "discovered_at": "2026-11-17T12:18:27.768Z"
   },
   "strockise/paynexus-astro-theme": {
@@ -31458,7 +31458,7 @@
     "license": "MIT",
     "created_at": "2026-11-26T07:10:57Z",
     "updated_at": "2026-11-26T07:18:10Z",
-    "pushed_at": "2026-12-16T05:37:56Z",
+    "pushed_at": "2026-12-17T20:44:42Z",
     "discovered_at": "2026-11-22T12:15:52.262Z"
   },
   "srcery-colors/srcery.sh": {
@@ -32281,7 +32281,7 @@
     "license": "MIT",
     "created_at": "2026-11-28T00:55:38Z",
     "updated_at": "2026-12-17T15:49:53Z",
-    "pushed_at": "2026-12-16T14:20:28Z",
+    "pushed_at": "2026-12-17T20:18:32Z",
     "discovered_at": "2026-11-27T00:32:08.826Z"
   },
   "h2sxxa/astro-theme-matcha": {
@@ -35780,5 +35780,72 @@
     "updated_at": "2026-12-17T12:35:48Z",
     "pushed_at": "2026-12-17T12:50:28Z",
     "discovered_at": "2026-12-17T18:11:48.759Z"
+  },
+  "paulistar/vertice-b2b-flagship-astro": {
+    "name": "paulistar/vertice-b2b-flagship-astro",
+    "url": "https://github.com/paulistar/vertice-b2b-flagship-astro",
+    "description": "High-speed B2B editorial showcase built with Astro 5, TypeScript, GSAP, live multi-theme switcher, Consent Mode v2, JSON-LD, llms.txt and Nginx hardening.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "consent-mode-v2",
+      "core-web-vitals",
+      "gsap",
+      "nginx",
+      "security-headers",
+      "typescript"
+    ],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-12-17T23:30:13Z",
+    "updated_at": "2026-12-17T23:31:04Z",
+    "pushed_at": "2026-12-17T23:30:21Z",
+    "discovered_at": "2026-12-18T00:28:27.649Z"
+  },
+  "falvarador/picture-books": {
+    "name": "falvarador/picture-books",
+    "url": "https://github.com/falvarador/picture-books",
+    "description": "nteractive 2.5D diorama children's storybook collection built with Astro SSG, Vertical Slice Architecture, Light DOM Web Components, modern native CSS/JS, dynamic day/night theming, and subtle Lyria 4 audio cues. Zero external CSS/JS frameworks.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "webcomponents"
+    ],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-12-17T21:07:41Z",
+    "updated_at": "2026-12-17T21:16:02Z",
+    "pushed_at": "2026-12-17T21:44:39Z",
+    "discovered_at": "2026-12-18T00:28:27.649Z"
+  },
+  "strockise/zestate-astro-theme": {
+    "name": "Strockise/Zestate-Astro-Theme",
+    "url": "https://github.com/Strockise/Zestate-Astro-Theme",
+    "description": "Zestate - real estate Astro theme with Strapi CMS",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-12-17T18:16:10Z",
+    "updated_at": "2026-12-17T18:16:31Z",
+    "pushed_at": "2026-12-17T18:37:42Z",
+    "discovered_at": "2026-12-18T00:28:27.649Z"
+  },
+  "strockise/glirix-astro-theme": {
+    "name": "Strockise/Glirix-Astro-Theme",
+    "url": "https://github.com/Strockise/Glirix-Astro-Theme",
+    "description": "Glirix - a creative agency theme for Astro, with content managed in Strapi.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-12-17T18:26:03Z",
+    "updated_at": "2026-12-17T18:26:21Z",
+    "pushed_at": "2026-12-17T18:28:43Z",
+    "discovered_at": "2026-12-18T00:28:27.649Z"
   }
 }
