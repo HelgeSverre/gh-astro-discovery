@@ -2,13 +2,14 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1860
-**Last updated:** 2026-12-18T18:14:14.461Z
+**Total packages tracked:** 1861
+**Last updated:** 2026-12-19T00:26:33.872Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [hansmartensdev/Astro-Eclipse](https://github.com/hansmartensdev/Astro-Eclipse) | 3 | Astro Elipse is a free Astro 7 theme with an eclipse rising behind every hero, d... |
 | [Strockise/Avenira-Astro-Theme](https://github.com/Strockise/Avenira-Astro-Theme) | 0 | Avenira: a consulting and coaching theme for Astro, with Strapi CMS for case stu... |
 | [Flowmance/bureaus-light-astro-theme](https://github.com/Flowmance/bureaus-light-astro-theme) | 0 |  |
 | [Flowmance/vanguard-astro-theme](https://github.com/Flowmance/vanguard-astro-theme) | 0 |  |
@@ -28,7 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [peiy-meguru/Sakura-Astro](https://github.com/peiy-meguru/Sakura-Astro) | 0 | Rewrite Sakura theme from PHP to Astro 7 |
 | [Strockise/Guidex-Astro-Theme](https://github.com/Strockise/Guidex-Astro-Theme) | 0 | Guidex – business coaching & consulting Astro theme with Strapi CMS |
 | [cdpas/astro-schema-kit](https://github.com/cdpas/astro-schema-kit) | 1 | Structured data (JSON-LD) for Astro: written once, drafted from your pages, chec... |
-| [Strockise/Bilda-Astro-Theme](https://github.com/Strockise/Bilda-Astro-Theme) | 0 | Bilda - construction Astro theme with Strapi CMS |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 10 | 2026-12-18 | An Astro Prometheus nodejs middleware integration for Astro |
-| [adamhl8/astro-validate-env](https://github.com/adamhl8/astro-validate-env) | 4 | 2026-12-18 | An environment variable validation integration for Astro |
-| [jdlennoxs/astro-lane](https://github.com/jdlennoxs/astro-lane) | 0 | 2026-12-18 | Astro Lane is a customizable blog theme for Astro, designed ... |
-| [Velocity-Astro/velocity-cms](https://github.com/Velocity-Astro/velocity-cms) | 13 | 2026-12-18 | Open-source CMS for Astro, from the Velocity Astro starter k... |
-| [arraypress/effects-astro](https://github.com/arraypress/effects-astro) | 1 | 2026-12-18 | WebGL, Canvas and CSS effects for Astro sites: shader backgr... |
-| [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-12-18 | A cinematic, multi-atmosphere Astro theme for personal publi... |
+| [valentineus/popov.link](https://github.com/valentineus/popov.link) | 1 | 2026-12-19 | A fast and minimalist personal website and blog powered by A... |
+| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 203 | 2026-12-19 | The i18n integration for Astro 🧑‍🚀 |
+| [netlify-templates/astro-platform-starter](https://github.com/netlify-templates/astro-platform-starter) | 158 | 2026-12-19 | A modern starter based on Astro.js, Tailwind CSS, and Netlif... |
+| [drlncode/drlncode](https://github.com/drlncode/drlncode) | 3 | 2026-12-18 | Personal portfolio with Astro + TypeScript. ES/EN, light & d... |
+| [mcxiaochenn/Dusklight](https://github.com/mcxiaochenn/Dusklight) | 6 | 2026-12-18 | 基于 Astro 7 与 Svelte 5 的高饱和分层液态玻璃个人博客主题，配备即刻短文、1280px 版心、仿 An... |
+| [sidhanth-povil/astrosuite-seo](https://github.com/sidhanth-povil/astrosuite-seo) | 0 | 2026-12-18 | Build-time SEO checker for Astro: audits every built page, c... |
 | [aziontech/docs](https://github.com/aziontech/docs) | 14 | 2026-12-18 | Documentation for Azion's services and features. |
-| [danny-englander/agentic-design-kits](https://github.com/danny-englander/agentic-design-kits) | 1 | 2026-12-18 | Design kits your AI agent can implement, for Astro and Tailw... |
-| [ezhuk/astro-hash](https://github.com/ezhuk/astro-hash) | 0 | 2026-12-18 | Astro Integration to automatically generate Subresource Inte... |
-| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 210 | 2026-12-18 | Crisp, minimalistic personal blog theme built with Astro.js ... |
+| [markd3ng/KIRARI](https://github.com/markd3ng/KIRARI) | 0 | 2026-12-18 | ✨A static blog template built with Astro. |
+| [advanced-astro/split](https://github.com/advanced-astro/split) | 6 | 2026-12-18 | Port of Split template by One Page Love to Astro 👨‍🚀 |
+| [jessespencer/hipsterholiday](https://github.com/jessespencer/hipsterholiday) | 0 | 2026-12-18 | A Spencer Family Original Series. A countdown to the next Hi... |
+| [advanced-astro/rocketbase](https://github.com/advanced-astro/rocketbase) | 4 | 2026-12-18 | 🚀 This Astro template offers more than 'Just the Basics', p... |
+| [hansmartensdev/Astro-Eclipse](https://github.com/hansmartensdev/Astro-Eclipse) | 3 | 2026-12-18 | Astro Elipse is a free Astro 7 theme with an eclipse rising ... |
+| [Robot-Inventor/astro-custom-toc](https://github.com/Robot-Inventor/astro-custom-toc) | 7 | 2026-12-18 | Astro Integration to generate a customizable table of conten... |
+| [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 10 | 2026-12-18 | An Astro Prometheus nodejs middleware integration for Astro |
 | [eskopp/AstroStudium](https://github.com/eskopp/AstroStudium) | 0 | 2026-12-18 | Astro theme for study notes: modules with script, exercise, ... |
-| [honeok/hlog](https://github.com/honeok/hlog) | 0 | 2026-12-18 | about me! |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 8 | 2026-12-18 | Live preview for Payload CMS on server-rendered and static f... |
-| [Strockise/Avenira-Astro-Theme](https://github.com/Strockise/Avenira-Astro-Theme) | 0 | 2026-12-18 | Avenira: a consulting and coaching theme for Astro, with Str... |
-| [Flowmance/bureaus-light-astro-theme](https://github.com/Flowmance/bureaus-light-astro-theme) | 0 | 2026-12-18 |  |
-| [Flowmance/vanguard-astro-theme](https://github.com/Flowmance/vanguard-astro-theme) | 0 | 2026-12-18 |  |
-| [Strockise/Nestrova-Astro-Theme](https://github.com/Strockise/Nestrova-Astro-Theme) | 0 | 2026-12-18 | Nestrova: household care Astro theme with Strapi CMS |
-| [louisescher/.dev](https://github.com/louisescher/.dev) | 3 | 2026-12-18 | My personal website |
-| [khamudom/kham-token-website](https://github.com/khamudom/kham-token-website) | 0 | 2026-12-18 | Portfolio site for Kham Udom, design engineer / UX engineer:... |
-| [Yuer6327/lineve-theme](https://github.com/Yuer6327/lineve-theme) | 1 | 2026-12-18 | Lineve - a quiet, typography-first Astro blog theme based on... |
+| [jonasgeiler/astro-html-minifier-next](https://github.com/jonasgeiler/astro-html-minifier-next) | 3 | 2026-12-18 | 🔌 Minify Astro HTML assets using html-minifier-next! |
+| [Velocity-Astro/velocity-cms](https://github.com/Velocity-Astro/velocity-cms) | 13 | 2026-12-18 | Open-source CMS for Astro, from the Velocity Astro starter k... |
+| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-18 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-18 | Astro integration for a landing page, docs and OpenAPI refer... |
+| [felix-berlin/astro-matomo](https://github.com/felix-berlin/astro-matomo) | 21 | 2026-12-18 | Matomo integration for Astro |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-19T00:26 | 1 | 1122 | 1861 |
 | 2026-12-18T18:14 | 8 | 1116 | 1860 |
 | 2026-12-18T12:16 | 11 | 1112 | 1852 |
 | 2026-12-18T06:18 | 2 | 1117 | 1841 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-17T06:18 | 3 | 1107 | 1816 |
 | 2026-12-17T00:27 | 0 | 1109 | 1813 |
 | 2026-12-16T18:12 | 3 | 1105 | 1813 |
-| 2026-12-16T12:16 | 1 | 1104 | 1810 |
 
 ---
 
