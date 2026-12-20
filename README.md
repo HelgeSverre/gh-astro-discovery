@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 1869
-**Last updated:** 2026-12-20T00:28:51.007Z
+**Last updated:** 2026-12-20T06:16:51.997Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
+| [rennerdo30/docs-template](https://github.com/rennerdo30/docs-template) | 0 | 2026-12-20 | Luminous Void: a dark-first theme plugin for Astro Starlight... |
+| [lifeodyssey/retypeset-odyssey](https://github.com/lifeodyssey/retypeset-odyssey) | 3 | 2026-12-20 | Itoji (糸綴じ) — A typography-first Astro 7 blog theme with tri... |
+| [mateopinto56-go/astro-seo-starter](https://github.com/mateopinto56-go/astro-seo-starter) | 0 | 2026-12-20 | Astro SEO starter template: meta tags, Open Graph, canonical... |
+| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-20 | Modern static blog theme with distinctive anime-style featur... |
+| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 8 | 2026-12-20 | Live preview for Payload CMS on server-rendered and static f... |
+| [leonism/astro-batavia](https://github.com/leonism/astro-batavia) | 4 | 2026-12-20 | Astro Batavia — A modern, elegant Astro starter theme inspir... |
+| [chrisvander/at-astro-loader](https://github.com/chrisvander/at-astro-loader) | 11 | 2026-12-20 | An Astro loader for ATProto data. |
+| [chrisvander/at-astro](https://github.com/chrisvander/at-astro) | 4 | 2026-12-20 | An Astro integration for the AT Protocol, implementing OAuth... |
+| [merfolk-js/starlight-mermaid-starter](https://github.com/merfolk-js/starlight-mermaid-starter) | 1 | 2026-12-20 | Starlight docs starter with Mermaid diagrams: themed, captio... |
+| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 9 | 2026-12-20 | Showcase site for my Home Assistant custom integrations and ... |
+| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-20 | Inline 🦔 |
+| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-12-20 | Format 🗻 |
+| [devgelo-labs/astro-starter-pro](https://github.com/devgelo-labs/astro-starter-pro) | 63 | 2026-12-20 | Astro Starter Pro: A free, production-ready Astro starter fo... |
+| [jonasgeiler/astro-html-minifier-next](https://github.com/jonasgeiler/astro-html-minifier-next) | 3 | 2026-12-20 | 🔌 Minify Astro HTML assets using html-minifier-next! |
+| [adigu2025/site-theme](https://github.com/adigu2025/site-theme) | 0 | 2026-12-20 | 木子澄安診所與醫師網站共用的 Astro 版型 |
+| [LekoArts/astro-loaders](https://github.com/LekoArts/astro-loaders) | 24 | 2026-12-20 | Loaders for Astro's Content Layer |
+| [srcery-colors/srcery.sh](https://github.com/srcery-colors/srcery.sh) | 10 | 2026-12-20 | Contains the source for the project website. |
+| [Yuer6327/lineve-theme](https://github.com/Yuer6327/lineve-theme) | 2 | 2026-12-20 | Lineve - a quiet, typography-first Astro blog theme based on... |
+| [bbxtudios/astromeleon](https://github.com/bbxtudios/astromeleon) | 0 | 2026-12-20 | WordPress-style visual admin for any Astro site. No database... |
 | [chivehao/myfirefly](https://github.com/chivehao/myfirefly) | 2 | 2026-12-20 | My astro static blog use theme Firefly. |
-| [bgalvandev/brunogalvan.dev](https://github.com/bgalvandev/brunogalvan.dev) | 0 | 2026-12-20 | My personal site: static Astro in Spanish and English, a has... |
-| [valentineus/popov.link](https://github.com/valentineus/popov.link) | 1 | 2026-12-20 | A fast and minimalist personal website and blog powered by A... |
-| [Evgenii-Zinner/astro-strict-csp](https://github.com/Evgenii-Zinner/astro-strict-csp) | 1 | 2026-12-19 | Zero-dependency Astro integration for strict Content Securit... |
-| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-19 | Astro integration for the Carve markup language |
-| [Ryuta1005/starlight-diff](https://github.com/Ryuta1005/starlight-diff) | 0 | 2026-12-19 | Starlight plugin for reviewing Git changes in Markdown and M... |
-| [karanabe/astro-theme-ridgeline](https://github.com/karanabe/astro-theme-ridgeline) | 0 | 2026-12-19 | A customized Astro Starlight starter for building clean OSS ... |
-| [mcxiaochenn/Dusklight](https://github.com/mcxiaochenn/Dusklight) | 6 | 2026-12-19 | 基于 Astro 7 与 Svelte 5 的高饱和分层液态玻璃个人博客主题，配备即刻短文、1280px 版心、仿 An... |
-| [bbxtudios/astromeleon](https://github.com/bbxtudios/astromeleon) | 0 | 2026-12-19 | WordPress-style visual admin for any Astro site. No database... |
-| [Amoswuuuu/Inkwell](https://github.com/Amoswuuuu/Inkwell) | 0 | 2026-12-19 | Inkwell: An AI-native, human-centric blog theme built with A... |
-| [mateopinto56-go/astro-seo-starter](https://github.com/mateopinto56-go/astro-seo-starter) | 0 | 2026-12-19 | Astro SEO starter template: meta tags, Open Graph, canonical... |
-| [srcery-colors/srcery.sh](https://github.com/srcery-colors/srcery.sh) | 10 | 2026-12-19 | Contains the source for the project website. |
-| [0xSm0ky/0xSm0ky.github.io](https://github.com/0xSm0ky/0xSm0ky.github.io) | 0 | 2026-12-19 | Dark-themed, bilingual (EN/AR) blog built with Astro, writte... |
-| [merfolk-js/starlight-mermaid-starter](https://github.com/merfolk-js/starlight-mermaid-starter) | 1 | 2026-12-19 | Starlight docs starter with Mermaid diagrams: themed, captio... |
-| [merfolk-js/astro-mermaid-kit](https://github.com/merfolk-js/astro-mermaid-kit) | 1 | 2026-12-19 | Astro integration for Mermaid diagrams: themed, captioned, e... |
-| [kydecker/astro-lilypond](https://github.com/kydecker/astro-lilypond) | 64 | 2026-12-19 | An Astro integration for rendering LilyPond music notation. |
-| [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-12-19 | A cinematic, multi-atmosphere Astro theme for personal publi... |
-| [MinCiallo/Firefly](https://github.com/MinCiallo/Firefly) | 0 | 2026-12-19 | 流萤，清新美观的 Astro 静态博客主题模板 | Firefly, fresh and aesthetic Astro... |
-| [nova1751/astro-butterfly](https://github.com/nova1751/astro-butterfly) | 3 | 2026-12-19 | A Butterfly-style blog theme for Astro — static, fast, acces... |
-| [leonism/astro-batavia](https://github.com/leonism/astro-batavia) | 4 | 2026-12-19 | Astro Batavia — A modern, elegant Astro starter theme inspir... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-20T06:16 | 0 | 1126 | 1869 |
 | 2026-12-20T00:28 | 1 | 1125 | 1869 |
 | 2026-12-19T18:11 | 2 | 1123 | 1868 |
 | 2026-12-19T12:14 | 4 | 1121 | 1866 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-18T12:16 | 11 | 1112 | 1852 |
 | 2026-12-18T06:18 | 2 | 1117 | 1841 |
 | 2026-12-18T00:28 | 4 | 1115 | 1839 |
-| 2026-12-17T18:11 | 19 | 1098 | 1835 |
 
 ---
 
