@@ -2,33 +2,33 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1912
-**Last updated:** 2026-12-23T06:19:25.428Z
+**Total packages tracked:** 1926
+**Last updated:** 2026-12-23T12:16:03.166Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [Locker-Room-Tools/web-kit](https://github.com/Locker-Room-Tools/web-kit) | 0 | Shared Astro components and theme styles for Locker Room Tools product sites. |
+| [vimverselab-cms/gaming-lounge](https://github.com/vimverselab-cms/gaming-lounge) | 0 | Neon Adda: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/florist-gift-delivery](https://github.com/vimverselab-cms/florist-gift-delivery) | 0 | Papri & Co.: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/eco-friendly-marketplace](https://github.com/vimverselab-cms/eco-friendly-marketplace) | 0 | Shobuj Khata: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/interior-design](https://github.com/vimverselab-cms/interior-design) | 0 | Shimul & Shal: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/laundry-service](https://github.com/vimverselab-cms/laundry-service) | 0 | Bhaaj Laundry: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/recycling-service](https://github.com/vimverselab-cms/recycling-service) | 0 | Ferot: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/solar-rooftop](https://github.com/vimverselab-cms/solar-rooftop) | 0 | Rodmukhi Solar: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/online-therapy-platform](https://github.com/vimverselab-cms/online-therapy-platform) | 0 | Nirob Ghor: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/pharmacy-delivery](https://github.com/vimverselab-cms/pharmacy-delivery) | 0 | Nibir Pharmacy: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/language-learning-app](https://github.com/vimverselab-cms/language-learning-app) | 0 | Kothapath: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/printing-press](https://github.com/vimverselab-cms/printing-press) | 0 | Kalikagoj Press: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/driving-school](https://github.com/vimverselab-cms/driving-school) | 0 | Steerwell Driving School: Astro theme for Vimverse Lab CMS |
+| [xocothemes/unframed](https://github.com/xocothemes/unframed) | 0 | Free, minimal Astro theme for photographers: one masonry wall of photographs tha... |
 | [Ljw030710/astro-blog-theme-hygge](https://github.com/Ljw030710/astro-blog-theme-hygge) | 0 | Minimalist Astro 5 personal blog theme & static blog template — KaTeX math, MDX,... |
 | [plandalf/starlight-plandalf](https://github.com/plandalf/starlight-plandalf) | 0 | Plandalf for Starlight: buy buttons, checkouts on the page and deadline timers a... |
 | [kaleidoscope416/kaleidoscope416.github.io](https://github.com/kaleidoscope416/kaleidoscope416.github.io) | 0 | Personal notes and essays built with Astro (Duoism theme) |
 | [shunwork/astro-theme-polarbear](https://github.com/shunwork/astro-theme-polarbear) | 0 | astro version of hexo-theme-polarbear |
 | [arathergoodidea/keystone-business-astro](https://github.com/arathergoodidea/keystone-business-astro) | 0 | A multipurpose business theme for Astro, for small businesses, startups, agencie... |
 | [Hitsteps/astro-hitsteps](https://github.com/Hitsteps/astro-hitsteps) | 0 | Hitsteps web analytics integration for Astro: live visitors, click heatmaps and ... |
-| [inhmedia/astro-theme-longplay](https://github.com/inhmedia/astro-theme-longplay) | 0 | Free Astro podcast theme that makes its own feed, with a player, chapters and tr... |
-| [inhmedia/astro-theme-fieldguide](https://github.com/inhmedia/astro-theme-fieldguide) | 0 | Free Astro directory theme built from one spreadsheet, with category and place p... |
-| [inhmedia/astro-theme-contactsheet](https://github.com/inhmedia/astro-theme-contactsheet) | 0 | Free Astro photography portfolio theme that lays out each series as a contact sh... |
-| [inhmedia/astro-theme-blueplate](https://github.com/inhmedia/astro-theme-blueplate) | 0 | Free Astro restaurant theme with the menu as a page, daily specials and an open-... |
-| [dreamr-design/awesome-astro-themes](https://github.com/dreamr-design/awesome-astro-themes) | 0 | Free Astro themes for blogs, businesses, portfolios, shops and more, each one ch... |
-| [guireboko/telefone-sem-fio](https://github.com/guireboko/telefone-sem-fio) | 0 | Outdated-translation notices for Starlight docs: tells readers when a translated... |
-| [guireboko/pirilampo](https://github.com/guireboko/pirilampo) | 0 | Starlight accessibility checks at build time: unnamed links and buttons, untitle... |
-| [kokitree/kkt](https://github.com/kokitree/kkt) | 0 | Free, open-source themes and plain-language guides, made for your first Astro si... |
-| [trannhukhoinguyen/astro-theme-pure](https://github.com/trannhukhoinguyen/astro-theme-pure) | 0 |  |
-| [nabsiddiqui/dotfiles-astro-theme](https://github.com/nabsiddiqui/dotfiles-astro-theme) | 2 | A terminal-inspired Astro blog theme with 14 color palettes including Catppuccin... |
-| [blackwoodenterprises/astro-formsubmit-starter](https://github.com/blackwoodenterprises/astro-formsubmit-starter) | 0 | Static Astro landing page with a working contact form (no server, no PHP, no API... |
-| [switchfrog/astro-poppy](https://github.com/switchfrog/astro-poppy) | 0 | Astro integration for Personal Agent Protocol (Poppy 1.0) discovery (/.well-know... |
-| [kokitree/phnom-penh-astro-theme](https://github.com/kokitree/phnom-penh-astro-theme) | 0 | A quiet photoblog theme for street, travel and story photographers, built with A... |
-| [carloslurquim/veyo](https://github.com/carloslurquim/veyo) | 0 | A small Astro starter with TypeScript, SCSS, glass themes and optional database-... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -50,7 +50,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | Inline 🦔 |
 | [Gothsec/dark-minimal](https://github.com/Gothsec/dark-minimal) | 280 | Official Astro theme portfolio template built with React, TypeScript & Tailwind ... |
 | [lin-stephanie/astro-antfustyle-theme](https://github.com/lin-stephanie/astro-antfustyle-theme) | 279 | A flexible and feature-rich Astro theme for developers and creators. |
-| [davidvkimball/astro-modular](https://github.com/davidvkimball/astro-modular) | 245 | A flexible Astro blog theme designed for Obsidian users. |
+| [davidvkimball/astro-modular](https://github.com/davidvkimball/astro-modular) | 246 | A flexible Astro blog theme designed for Obsidian users. |
 | [felix-berlin/astro-breadcrumbs](https://github.com/felix-berlin/astro-breadcrumbs) | 231 | Well configurable breadcrumb component for Astro.js. Create breadcrumbs complete... |
 | [themefisher/pinwheel-astro](https://github.com/themefisher/pinwheel-astro) | 230 | Pinwheel is a multipurpose SaaS theme built with Astro and TailwindCSS. |
 | [michael-andreuzza/microstore](https://github.com/michael-andreuzza/microstore) | 225 | A free and simple theme for Astro where you can embed your Gumroad or lemonsquee... |
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 10 | 2026-12-23 | An Astro Prometheus nodejs middleware integration for Astro |
-| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 11 | 2026-12-23 | Showcase site for my Home Assistant custom integrations and ... |
-| [muhammad-fiaz/links](https://github.com/muhammad-fiaz/links) | 5 | 2026-12-23 | Production-ready link-in-bio page built with Astro 7, React ... |
-| [Hitsteps/astro-hitsteps](https://github.com/Hitsteps/astro-hitsteps) | 0 | 2026-12-23 | Hitsteps web analytics integration for Astro: live visitors,... |
-| [l3onkers/l3onkers.github.io](https://github.com/l3onkers/l3onkers.github.io) | 1 | 2026-12-23 | 🧬 My personal website with a list of my projects that help ... |
-| [IslamAlam/atlas-folio](https://github.com/IslamAlam/atlas-folio) | 0 | 2026-12-23 | Astro theme for academic websites: BibTeX publications, in-b... |
-| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-23 | Inline 🦔 |
-| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-12-23 | Format 🗻 |
-| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-23 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
-| [kpab/astro-keel](https://github.com/kpab/astro-keel) | 28 | 2026-12-23 | Astro Keel — a minimal, neutral, and modern portfolio and bl... |
+| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 129 | 2026-12-23 | A free, lightning-fast, production-ready Astro 7 starter the... |
+| [nagameTW/astro-flipside](https://github.com/nagameTW/astro-flipside) | 3 | 2026-12-23 | Two sides, one site. A minimal, Chinese-optimized Astro blog... |
+| [zacesshq/website](https://github.com/zacesshq/website) | 0 | 2026-12-23 | The source of zacess.com: the reader, the code themes, termi... |
+| [preprio/astro-quick-start](https://github.com/preprio/astro-quick-start) | 2 | 2026-12-23 | The Astro Quick Start package covers the basics of connectin... |
+| [Locker-Room-Tools/web-kit](https://github.com/Locker-Room-Tools/web-kit) | 0 | 2026-12-23 | Shared Astro components and theme styles for Locker Room Too... |
+| [xocothemes/unframed](https://github.com/xocothemes/unframed) | 0 | 2026-12-23 | Free, minimal Astro theme for photographers: one masonry wal... |
 | [kaleidoscope416/kaleidoscope416.github.io](https://github.com/kaleidoscope416/kaleidoscope416.github.io) | 0 | 2026-12-23 | Personal notes and essays built with Astro (Duoism theme) |
-| [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 8 | 2026-12-23 | Live preview for Payload CMS on server-rendered and static f... |
-| [kokitree/kkt](https://github.com/kokitree/kkt) | 0 | 2026-12-23 | Free, open-source themes and plain-language guides, made for... |
-| [BlackWild/astro-myst](https://github.com/BlackWild/astro-myst) | 0 | 2026-12-23 | MyST Markdown loader for Astro. |
-| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-23 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [astronomic-dev/vesper](https://github.com/astronomic-dev/vesper) | 0 | 2026-12-23 | Vesper: a free Astro theme for a personal blog and portfolio |
-| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 203 | 2026-12-23 | The i18n integration for Astro 🧑‍🚀 |
-| [eeegoloauq/astro-chat-widget](https://github.com/eeegoloauq/astro-chat-widget) | 9 | 2026-12-23 | Chat widget for Astro sites. |
-| [jay1803/astro-reading-theme](https://github.com/jay1803/astro-reading-theme) | 0 | 2026-12-23 |  |
-| [Aaron-212/astro-integrations](https://github.com/Aaron-212/astro-integrations) | 0 | 2026-12-23 |  |
+| [mesubash/devfolio-astro](https://github.com/mesubash/devfolio-astro) | 0 | 2026-12-23 | Clean, type-led developer portfolio template built with Astr... |
+| [arraypress/seo-astro](https://github.com/arraypress/seo-astro) | 2 | 2026-12-23 | Idiomatic <SEO> component for Astro — title, canonical, Open... |
+| [spcaeo/markstage](https://github.com/spcaeo/markstage) | 16 | 2026-12-23 | Edit your Markdown on the real stage. A visual editor for As... |
+| [vimverselab-cms/gaming-lounge](https://github.com/vimverselab-cms/gaming-lounge) | 0 | 2026-12-23 | Neon Adda: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/florist-gift-delivery](https://github.com/vimverselab-cms/florist-gift-delivery) | 0 | 2026-12-23 | Papri & Co.: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/eco-friendly-marketplace](https://github.com/vimverselab-cms/eco-friendly-marketplace) | 0 | 2026-12-23 | Shobuj Khata: Astro theme for Vimverse Lab CMS |
+| [Amia33/Mizuki-blog](https://github.com/Amia33/Mizuki-blog) | 0 | 2026-12-23 | Refreshed astro framework blog theme derived from saicaca/fu... |
+| [vimverselab-cms/interior-design](https://github.com/vimverselab-cms/interior-design) | 0 | 2026-12-23 | Shimul & Shal: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/laundry-service](https://github.com/vimverselab-cms/laundry-service) | 0 | 2026-12-23 | Bhaaj Laundry: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/recycling-service](https://github.com/vimverselab-cms/recycling-service) | 0 | 2026-12-23 | Ferot: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/solar-rooftop](https://github.com/vimverselab-cms/solar-rooftop) | 0 | 2026-12-23 | Rodmukhi Solar: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/online-therapy-platform](https://github.com/vimverselab-cms/online-therapy-platform) | 0 | 2026-12-23 | Nirob Ghor: Astro theme for Vimverse Lab CMS |
+| [vimverselab-cms/pharmacy-delivery](https://github.com/vimverselab-cms/pharmacy-delivery) | 0 | 2026-12-23 | Nibir Pharmacy: Astro theme for Vimverse Lab CMS |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-23T12:16 | 14 | 1119 | 1926 |
 | 2026-12-23T06:19 | 3 | 1126 | 1912 |
 | 2026-12-23T00:27 | 7 | 1121 | 1909 |
 | 2026-12-22T18:13 | 4 | 1123 | 1902 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-21T18:13 | 9 | 1114 | 1890 |
 | 2026-12-21T12:16 | 2 | 1121 | 1881 |
 | 2026-12-21T06:26 | 10 | 1113 | 1879 |
-| 2026-12-21T00:34 | 3 | 1085 | 1869 |
 
 ---
 
