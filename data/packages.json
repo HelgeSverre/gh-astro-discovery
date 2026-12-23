@@ -304,7 +304,7 @@
     "license": "MIT",
     "created_at": "2024-12-04T21:29:15Z",
     "updated_at": "2026-10-03T14:56:59Z",
-    "pushed_at": "2026-12-22T05:47:52Z",
+    "pushed_at": "2026-12-23T00:00:57Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "twocaretcat/tally": {
@@ -562,7 +562,7 @@
     "name": "QwikDev/astro",
     "url": "https://github.com/QwikDev/astro",
     "description": "Qwik + Astro",
-    "stars": 288,
+    "stars": 289,
     "forks": 25,
     "topics": [
       "astro",
@@ -582,7 +582,7 @@
     "language": "TypeScript",
     "license": null,
     "created_at": "2023-11-02T16:34:40Z",
-    "updated_at": "2026-10-15T09:54:12Z",
+    "updated_at": "2026-12-22T20:58:24Z",
     "pushed_at": "2026-09-02T05:22:38Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
@@ -623,7 +623,7 @@
     "license": "MIT",
     "created_at": "2024-03-03T06:28:58Z",
     "updated_at": "2026-10-28T16:37:32Z",
-    "pushed_at": "2026-12-21T21:42:32Z",
+    "pushed_at": "2026-12-22T20:04:14Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "obaronai/astro-ai-readiness": {
@@ -2609,7 +2609,7 @@
     "license": "MIT",
     "created_at": "2024-10-02T03:36:36Z",
     "updated_at": "2026-12-05T12:03:16Z",
-    "pushed_at": "2026-12-22T15:08:20Z",
+    "pushed_at": "2026-12-22T19:45:16Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "jlarmstrongiv/astro-i18n-aut": {
@@ -5382,7 +5382,7 @@
     "license": "MIT",
     "created_at": "2025-02-12T17:16:15Z",
     "updated_at": "2026-12-21T07:09:16Z",
-    "pushed_at": "2026-12-22T15:54:08Z",
+    "pushed_at": "2026-12-22T20:08:14Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "zsancc/astro-argon": {
@@ -7368,7 +7368,7 @@
     "license": null,
     "created_at": "2025-04-24T17:35:36Z",
     "updated_at": "2026-12-18T15:39:58Z",
-    "pushed_at": "2026-12-22T06:30:59Z",
+    "pushed_at": "2026-12-23T00:05:08Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
   "astropy/astropy-integration-testing": {
@@ -10265,7 +10265,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-20T22:53:25Z",
-    "pushed_at": "2026-12-22T15:36:42Z",
+    "pushed_at": "2026-12-22T20:52:32Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10729,8 +10729,8 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
-    "updated_at": "2026-12-22T07:44:42Z",
-    "pushed_at": "2026-12-17T20:18:13Z",
+    "updated_at": "2026-12-23T00:12:19Z",
+    "pushed_at": "2026-12-23T00:24:27Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -14512,7 +14512,7 @@
     "license": "MIT",
     "created_at": "2026-07-11T12:37:55Z",
     "updated_at": "2026-12-18T09:44:08Z",
-    "pushed_at": "2026-12-20T15:59:44Z",
+    "pushed_at": "2026-12-22T20:37:19Z",
     "discovered_at": "2026-07-11T18:24:26.084Z"
   },
   "marcelofpfelix/papyrus": {
@@ -17306,7 +17306,7 @@
     "license": "BSD-3-Clause",
     "created_at": "2026-08-04T22:56:16Z",
     "updated_at": "2026-08-04T22:56:33Z",
-    "pushed_at": "2026-08-04T22:56:24Z",
+    "pushed_at": "2026-12-22T21:55:04Z",
     "discovered_at": "2026-08-05T00:45:57.988Z"
   },
   "nrtedesco/nrtedesco.github.io": {
@@ -18028,7 +18028,7 @@
     "license": "MIT",
     "created_at": "2026-05-30T16:26:28Z",
     "updated_at": "2026-11-11T23:28:00Z",
-    "pushed_at": "2026-12-21T22:50:22Z",
+    "pushed_at": "2026-12-22T21:14:45Z",
     "discovered_at": "2026-08-12T12:24:34.892Z"
   },
   "markopalski/markoastro": {
@@ -18233,7 +18233,7 @@
     "license": "MIT",
     "created_at": "2026-07-21T05:02:53Z",
     "updated_at": "2026-12-14T07:08:36Z",
-    "pushed_at": "2026-12-22T01:56:36Z",
+    "pushed_at": "2026-12-23T00:04:26Z",
     "discovered_at": "2026-08-14T06:37:52.275Z"
   },
   "erickangeloramirez/astro-theme-cactus": {
@@ -19035,7 +19035,7 @@
     "license": "MIT",
     "created_at": "2026-08-20T22:06:24Z",
     "updated_at": "2026-12-19T08:58:21Z",
-    "pushed_at": "2026-12-14T13:26:38Z",
+    "pushed_at": "2026-12-22T20:16:47Z",
     "discovered_at": "2026-08-21T00:23:10.605Z"
   },
   "yuimi-chaya/yuimi-chaya.github.io": {
@@ -21889,7 +21889,7 @@
     "license": "MIT",
     "created_at": "2026-09-15T14:09:05Z",
     "updated_at": "2026-11-30T19:25:20Z",
-    "pushed_at": "2026-12-22T08:28:43Z",
+    "pushed_at": "2026-12-22T20:03:40Z",
     "discovered_at": "2026-09-15T21:10:38.607Z"
   },
   "pierquinto/astrology-standard": {
@@ -23010,8 +23010,8 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-09-28T22:53:43Z",
-    "updated_at": "2026-11-11T23:53:05Z",
-    "pushed_at": "2026-12-21T07:53:35Z",
+    "updated_at": "2026-12-22T19:52:52Z",
+    "pushed_at": "2026-12-22T20:49:08Z",
     "discovered_at": "2026-09-29T00:56:10.763Z"
   },
   "lunarcanvas/personal-website": {
@@ -23891,7 +23891,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-10-06T04:21:00Z",
     "updated_at": "2026-11-06T00:14:33Z",
-    "pushed_at": "2026-12-16T21:34:42Z",
+    "pushed_at": "2026-12-22T20:17:05Z",
     "discovered_at": "2026-10-06T18:24:38.593Z"
   },
   "displaycoffee/memoria": {
@@ -24562,7 +24562,7 @@
     "license": "MIT",
     "created_at": "2026-10-06T19:52:40Z",
     "updated_at": "2026-11-23T09:20:03Z",
-    "pushed_at": "2026-12-22T05:13:35Z",
+    "pushed_at": "2026-12-22T19:08:57Z",
     "discovered_at": "2026-10-10T18:23:30.846Z"
   },
   "baiduxc/matrix": {
@@ -25848,7 +25848,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-12-22T18:12:26Z",
+    "pushed_at": "2026-12-22T18:14:04Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -27663,7 +27663,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-21T22:41:53Z",
-    "pushed_at": "2026-12-22T17:36:21Z",
+    "pushed_at": "2026-12-23T00:11:06Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -28301,7 +28301,7 @@
     "license": "MIT",
     "created_at": "2026-11-04T00:32:32Z",
     "updated_at": "2026-12-01T09:08:04Z",
-    "pushed_at": "2026-12-09T00:10:27Z",
+    "pushed_at": "2026-12-23T00:10:20Z",
     "discovered_at": "2026-11-05T00:32:59.970Z"
   },
   "saikomantisu/sednacms": {
@@ -28593,7 +28593,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-09-13T06:07:57Z",
     "updated_at": "2026-11-12T01:15:17Z",
-    "pushed_at": "2026-11-21T11:06:26Z",
+    "pushed_at": "2026-12-22T18:55:35Z",
     "discovered_at": "2026-11-07T00:30:29.197Z"
   },
   "wiktorkulas51/forma-astro-template": {
@@ -29213,7 +29213,7 @@
     "license": "MIT",
     "created_at": "2026-09-24T08:58:39Z",
     "updated_at": "2026-12-21T08:01:56Z",
-    "pushed_at": "2026-12-22T11:53:00Z",
+    "pushed_at": "2026-12-22T19:36:49Z",
     "discovered_at": "2026-11-10T18:13:34.506Z"
   },
   "fengyiqicoder/starlight-onetag": {
@@ -29525,7 +29525,7 @@
     "license": null,
     "created_at": "2025-11-19T04:40:34Z",
     "updated_at": "2026-11-11T16:59:03Z",
-    "pushed_at": "2026-12-20T16:13:01Z",
+    "pushed_at": "2026-12-22T23:09:16Z",
     "discovered_at": "2026-11-11T18:13:13.009Z"
   },
   "zz-plant/astro-git-revisions": {
@@ -31147,7 +31147,7 @@
     "name": "Velocity-Astro/velocity-cms",
     "url": "https://github.com/Velocity-Astro/velocity-cms",
     "description": "Open-source CMS for Astro, from the Velocity Astro starter kit. Visual page builder, content types, forms, CRM and plugins at /admin. Content lives in SQLite, and edits go live in about a second with no rebuild.",
-    "stars": 14,
+    "stars": 15,
     "forks": 3,
     "topics": [
       "astro",
@@ -31169,7 +31169,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-11-17T19:17:47Z",
-    "updated_at": "2026-12-22T17:00:12Z",
+    "updated_at": "2026-12-22T21:07:31Z",
     "pushed_at": "2026-12-21T23:52:56Z",
     "discovered_at": "2026-11-22T00:34:33.317Z"
   },
@@ -31741,7 +31741,7 @@
     "license": "MIT",
     "created_at": "2026-11-24T16:20:13Z",
     "updated_at": "2026-12-18T17:01:46Z",
-    "pushed_at": "2026-12-22T04:36:17Z",
+    "pushed_at": "2026-12-22T22:59:59Z",
     "discovered_at": "2026-11-24T18:14:34.128Z"
   },
   "rbmrs/astro-balcao": {
@@ -31895,7 +31895,7 @@
     "license": "MIT",
     "created_at": "2026-11-25T09:54:01Z",
     "updated_at": "2026-11-25T17:35:16Z",
-    "pushed_at": "2026-12-18T02:37:13Z",
+    "pushed_at": "2026-12-22T20:41:39Z",
     "discovered_at": "2026-11-25T18:14:14.304Z"
   },
   "shipthemes/smoketest": {
@@ -34250,7 +34250,7 @@
     "license": "MIT",
     "created_at": "2026-10-16T09:48:59Z",
     "updated_at": "2026-11-12T16:53:51Z",
-    "pushed_at": "2026-12-22T15:49:53Z",
+    "pushed_at": "2026-12-22T20:00:57Z",
     "discovered_at": "2026-12-10T00:35:59.311Z"
   },
   "eaglw/spectre-blog": {
@@ -34384,7 +34384,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-10T16:56:43Z",
     "updated_at": "2026-12-16T00:29:41Z",
-    "pushed_at": "2026-12-10T17:14:09Z",
+    "pushed_at": "2026-12-23T00:05:33Z",
     "discovered_at": "2026-12-10T18:16:39.722Z"
   },
   "flowmance/maxira-astro-theme": {
@@ -34645,7 +34645,7 @@
     "license": "MIT",
     "created_at": "2026-12-05T00:19:17Z",
     "updated_at": "2026-12-22T05:06:35Z",
-    "pushed_at": "2026-12-22T04:58:47Z",
+    "pushed_at": "2026-12-22T20:40:18Z",
     "discovered_at": "2026-12-12T18:15:39.016Z"
   },
   "criativiarte/build-astro-skill": {
@@ -36638,7 +36638,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T14:53:45Z",
     "updated_at": "2026-12-21T14:54:10Z",
-    "pushed_at": "2026-12-21T19:04:35Z",
+    "pushed_at": "2026-12-22T21:37:43Z",
     "discovered_at": "2026-12-21T18:13:23.443Z"
   },
   "inhmedia/astro-theme-shareware": {
@@ -36657,7 +36657,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T14:53:45Z",
     "updated_at": "2026-12-21T14:54:05Z",
-    "pushed_at": "2026-12-21T19:04:31Z",
+    "pushed_at": "2026-12-22T21:37:53Z",
     "discovered_at": "2026-12-21T18:13:23.443Z"
   },
   "inhmedia/astro-theme-newsstand": {
@@ -36677,7 +36677,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T14:53:45Z",
     "updated_at": "2026-12-21T14:54:01Z",
-    "pushed_at": "2026-12-21T19:04:26Z",
+    "pushed_at": "2026-12-22T21:37:49Z",
     "discovered_at": "2026-12-21T18:13:23.443Z"
   },
   "inhmedia/astro-theme-plaintext": {
@@ -36696,7 +36696,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T14:53:45Z",
     "updated_at": "2026-12-21T14:53:56Z",
-    "pushed_at": "2026-12-21T19:04:22Z",
+    "pushed_at": "2026-12-22T21:37:51Z",
     "discovered_at": "2026-12-21T18:13:23.443Z"
   },
   "proxima812/kinu-astro-theme": {
@@ -36735,7 +36735,7 @@
     "license": null,
     "created_at": "2026-12-21T14:53:45Z",
     "updated_at": "2026-12-21T14:53:49Z",
-    "pushed_at": "2026-12-21T14:54:09Z",
+    "pushed_at": "2026-12-22T21:38:09Z",
     "discovered_at": "2026-12-21T18:13:23.443Z"
   },
   "johanguse/astro-boilerplate-marketing-website": {
@@ -36757,7 +36757,7 @@
     "license": "MIT",
     "created_at": "2026-02-01T19:35:20Z",
     "updated_at": "2026-12-21T13:46:08Z",
-    "pushed_at": "2026-12-21T14:32:40Z",
+    "pushed_at": "2026-12-22T21:40:21Z",
     "discovered_at": "2026-12-21T18:13:23.443Z"
   },
   "juleshrd/juleshrd.github.io": {
@@ -36785,7 +36785,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T16:41:11Z",
     "updated_at": "2026-12-21T12:41:20Z",
-    "pushed_at": "2026-12-22T18:08:04Z",
+    "pushed_at": "2026-12-22T18:45:40Z",
     "discovered_at": "2026-12-21T18:13:23.444Z"
   },
   "islamalam/atlas-folio": {
@@ -36813,7 +36813,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T18:46:17Z",
     "updated_at": "2026-12-21T22:01:41Z",
-    "pushed_at": "2026-12-22T16:22:30Z",
+    "pushed_at": "2026-12-22T20:55:34Z",
     "discovered_at": "2026-12-22T00:28:15.769Z"
   },
   "carloslurquim/veyo": {
@@ -36839,8 +36839,8 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-12-21T11:29:02Z",
-    "updated_at": "2026-12-21T23:42:58Z",
-    "pushed_at": "2026-12-22T14:37:16Z",
+    "updated_at": "2026-12-22T22:22:37Z",
+    "pushed_at": "2026-12-22T22:26:22Z",
     "discovered_at": "2026-12-22T00:28:15.772Z"
   },
   "steelwagstaff/steel-wagstaff": {
@@ -36889,7 +36889,7 @@
     "license": "MIT",
     "created_at": "2026-12-22T07:07:49Z",
     "updated_at": "2026-12-22T07:41:30Z",
-    "pushed_at": "2026-12-22T07:41:26Z",
+    "pushed_at": "2026-12-22T19:43:16Z",
     "discovered_at": "2026-12-22T12:15:48.501Z"
   },
   "blackwoodenterprises/astro-formsubmit-starter": {
@@ -37020,5 +37020,130 @@
     "updated_at": "2026-12-22T14:46:00Z",
     "pushed_at": "2026-12-22T15:15:57Z",
     "discovered_at": "2026-12-22T18:13:15.729Z"
+  },
+  "hitsteps/astro-hitsteps": {
+    "name": "Hitsteps/astro-hitsteps",
+    "url": "https://github.com/Hitsteps/astro-hitsteps",
+    "description": "Hitsteps web analytics integration for Astro: live visitors, click heatmaps and conversion tracking.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "analytics",
+      "astro",
+      "astro-integration",
+      "heatmaps",
+      "web-analytics"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-12-15T14:20:36Z",
+    "updated_at": "2026-12-22T23:53:02Z",
+    "pushed_at": "2026-12-20T18:39:09Z",
+    "discovered_at": "2026-12-23T00:27:56.500Z"
+  },
+  "inhmedia/astro-theme-longplay": {
+    "name": "inhmedia/astro-theme-longplay",
+    "url": "https://github.com/inhmedia/astro-theme-longplay",
+    "description": "Free Astro podcast theme that makes its own feed, with a player, chapters and transcripts.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-template",
+      "astro-theme",
+      "podcast"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-22T21:36:26Z",
+    "updated_at": "2026-12-22T21:37:52Z",
+    "pushed_at": "2026-12-22T21:37:47Z",
+    "discovered_at": "2026-12-23T00:27:56.500Z"
+  },
+  "inhmedia/astro-theme-fieldguide": {
+    "name": "inhmedia/astro-theme-fieldguide",
+    "url": "https://github.com/inhmedia/astro-theme-fieldguide",
+    "description": "Free Astro directory theme built from one spreadsheet, with category and place pages, a map and search.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-template",
+      "astro-theme",
+      "directory"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-22T21:36:37Z",
+    "updated_at": "2026-12-22T21:37:49Z",
+    "pushed_at": "2026-12-22T21:37:45Z",
+    "discovered_at": "2026-12-23T00:27:56.500Z"
+  },
+  "inhmedia/astro-theme-contactsheet": {
+    "name": "inhmedia/astro-theme-contactsheet",
+    "url": "https://github.com/inhmedia/astro-theme-contactsheet",
+    "description": "Free Astro photography portfolio theme that lays out each series as a contact sheet, with no photo cropped.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-template",
+      "astro-theme",
+      "photography",
+      "portfolio"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-22T21:37:00Z",
+    "updated_at": "2026-12-22T21:37:45Z",
+    "pushed_at": "2026-12-22T21:37:42Z",
+    "discovered_at": "2026-12-23T00:27:56.500Z"
+  },
+  "inhmedia/astro-theme-blueplate": {
+    "name": "inhmedia/astro-theme-blueplate",
+    "url": "https://github.com/inhmedia/astro-theme-blueplate",
+    "description": "Free Astro restaurant theme with the menu as a page, daily specials and an open-now line.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-template",
+      "astro-theme",
+      "restaurant"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-22T21:36:49Z",
+    "updated_at": "2026-12-22T21:37:43Z",
+    "pushed_at": "2026-12-22T21:37:39Z",
+    "discovered_at": "2026-12-23T00:27:56.500Z"
+  },
+  "shunwork/astro-theme-polarbear": {
+    "name": "shunwork/astro-theme-polarbear",
+    "url": "https://github.com/shunwork/astro-theme-polarbear",
+    "description": "astro version of hexo-theme-polarbear",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-12-23T00:24:49Z",
+    "updated_at": "2026-12-23T00:24:58Z",
+    "pushed_at": "2026-12-23T00:24:54Z",
+    "discovered_at": "2026-12-23T00:27:56.501Z"
+  },
+  "arathergoodidea/keystone-business-astro": {
+    "name": "arathergoodidea/keystone-business-astro",
+    "url": "https://github.com/arathergoodidea/keystone-business-astro",
+    "description": "A multipurpose business theme for Astro, for small businesses, startups, agencies and consultants.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-12-22T19:38:17Z",
+    "updated_at": "2026-12-22T20:13:32Z",
+    "pushed_at": "2026-12-22T20:06:19Z",
+    "discovered_at": "2026-12-23T00:27:56.501Z"
   }
 }
