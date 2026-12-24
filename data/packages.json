@@ -162,7 +162,7 @@
     "license": "CC0-1.0",
     "created_at": "2022-04-20T05:59:04Z",
     "updated_at": "2026-11-18T16:22:38Z",
-    "pushed_at": "2026-12-23T19:02:26Z",
+    "pushed_at": "2026-12-24T04:47:42Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "playform/format": {
@@ -191,7 +191,7 @@
     "license": "CC0-1.0",
     "created_at": "2023-10-13T12:09:23Z",
     "updated_at": "2026-11-25T00:37:36Z",
-    "pushed_at": "2026-12-23T18:22:17Z",
+    "pushed_at": "2026-12-24T04:44:49Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "shishkin/astro-asciidoc": {
@@ -2635,7 +2635,7 @@
     "license": "MIT",
     "created_at": "2023-06-08T03:40:53Z",
     "updated_at": "2026-12-09T11:51:38Z",
-    "pushed_at": "2026-12-23T21:29:04Z",
+    "pushed_at": "2026-12-24T03:59:50Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "roedwin-afk/astro-blog-kit": {
@@ -7368,7 +7368,7 @@
     "license": null,
     "created_at": "2025-04-24T17:35:36Z",
     "updated_at": "2026-12-18T15:39:58Z",
-    "pushed_at": "2026-12-23T17:09:30Z",
+    "pushed_at": "2026-12-24T01:45:30Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
   "astropy/astropy-integration-testing": {
@@ -7410,7 +7410,7 @@
     "license": null,
     "created_at": "2026-05-11T13:16:51Z",
     "updated_at": "2026-09-15T10:42:08Z",
-    "pushed_at": "2026-12-21T15:31:58Z",
+    "pushed_at": "2026-12-24T03:59:05Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
   "telexintegrations/nasa-astronomy-picture-of-the-day-integration": {
@@ -9391,7 +9391,7 @@
     "license": "MIT",
     "created_at": "2026-06-21T17:11:16Z",
     "updated_at": "2026-12-12T05:53:31Z",
-    "pushed_at": "2026-12-23T16:43:54Z",
+    "pushed_at": "2026-12-24T04:46:34Z",
     "discovered_at": "2026-06-28T12:40:37.423Z"
   },
   "peltmonger/create-stardrive": {
@@ -9855,7 +9855,7 @@
     "license": "MIT",
     "created_at": "2026-06-28T04:53:58Z",
     "updated_at": "2026-12-09T02:04:08Z",
-    "pushed_at": "2026-12-23T13:02:05Z",
+    "pushed_at": "2026-12-24T04:53:44Z",
     "discovered_at": "2026-07-04T00:55:35.184Z"
   },
   "techdocsstudio/astro-biel": {
@@ -10730,7 +10730,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-23T20:01:58Z",
-    "pushed_at": "2026-12-24T00:07:19Z",
+    "pushed_at": "2026-12-24T06:13:49Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -12572,14 +12572,30 @@
   "vanam-san/vanam-erudite": {
     "name": "vanam-san/vanam-erudite",
     "url": "https://github.com/vanam-san/vanam-erudite",
-    "description": "A customized blogging theme based on astro-erudite v2.0.",
+    "description": "Free, open-source Astro portfolio template and theme for developers, with a blog, projects, photo gallery, and full-text search. Based on astro-erudite.",
     "stars": 0,
     "forks": 0,
-    "topics": [],
+    "topics": [
+      "astro",
+      "astro-template",
+      "astro-theme",
+      "blog",
+      "blog-template",
+      "blog-theme",
+      "developer-portfolio",
+      "markdown",
+      "pagefind",
+      "personal-website",
+      "photo-gallery",
+      "portfolio",
+      "portfolio-template",
+      "static-site",
+      "typescript"
+    ],
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-06-14T11:38:48Z",
-    "updated_at": "2026-11-12T04:05:43Z",
+    "updated_at": "2026-12-24T03:39:16Z",
     "pushed_at": "2026-12-23T13:00:57Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
@@ -13047,7 +13063,7 @@
     "license": "MIT",
     "created_at": "2026-01-25T14:19:29Z",
     "updated_at": "2026-10-02T16:47:20Z",
-    "pushed_at": "2026-12-23T01:57:28Z",
+    "pushed_at": "2026-12-24T02:12:35Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "displaycoffee/memoria-astro": {
@@ -14575,7 +14591,7 @@
     "license": "MIT",
     "created_at": "2026-07-10T21:05:21Z",
     "updated_at": "2026-11-18T01:27:43Z",
-    "pushed_at": "2026-12-23T03:18:54Z",
+    "pushed_at": "2026-12-24T03:22:40Z",
     "discovered_at": "2026-07-12T07:02:40.569Z"
   },
   "anatolykoptev/astro-landing-kit": {
@@ -15005,7 +15021,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-06-16T18:05:17Z",
     "updated_at": "2026-12-20T14:49:27Z",
-    "pushed_at": "2026-12-22T12:52:17Z",
+    "pushed_at": "2026-12-24T06:15:41Z",
     "discovered_at": "2026-07-15T06:56:07.224Z"
   },
   "xocothemes/ombra": {
@@ -15344,7 +15360,7 @@
     "name": "prosefly/astro-theme-lotus",
     "url": "https://github.com/prosefly/astro-theme-lotus",
     "description": "An installable documentation theme for Astro.",
-    "stars": 32,
+    "stars": 33,
     "forks": 4,
     "topics": [
       "astro",
@@ -15355,7 +15371,7 @@
     "language": "MDX",
     "license": "BSD-3-Clause",
     "created_at": "2026-07-16T13:54:39Z",
-    "updated_at": "2026-11-18T08:08:09Z",
+    "updated_at": "2026-12-24T01:03:00Z",
     "pushed_at": "2026-10-14T13:23:58Z",
     "discovered_at": "2026-07-17T18:29:34.571Z"
   },
@@ -16453,13 +16469,13 @@
     "name": "Sheyiyuan/astro-theme-kirari",
     "url": "https://github.com/Sheyiyuan/astro-theme-kirari",
     "description": "一个基于 Astro/Fuwari 的博客主题",
-    "stars": 2,
+    "stars": 3,
     "forks": 0,
     "topics": [],
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-04-23T09:40:23Z",
-    "updated_at": "2026-07-29T12:26:20Z",
+    "updated_at": "2026-12-24T02:07:51Z",
     "pushed_at": "2026-12-17T09:50:14Z",
     "discovered_at": "2026-07-29T12:50:31.704Z"
   },
@@ -23011,7 +23027,7 @@
     "license": "MIT",
     "created_at": "2026-09-28T22:53:43Z",
     "updated_at": "2026-12-22T19:52:52Z",
-    "pushed_at": "2026-12-22T20:49:08Z",
+    "pushed_at": "2026-12-24T02:49:56Z",
     "discovered_at": "2026-09-29T00:56:10.763Z"
   },
   "lunarcanvas/personal-website": {
@@ -27663,7 +27679,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-23T14:42:44Z",
-    "pushed_at": "2026-12-24T00:09:51Z",
+    "pushed_at": "2026-12-24T05:24:59Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -29525,7 +29541,7 @@
     "license": null,
     "created_at": "2025-11-19T04:40:34Z",
     "updated_at": "2026-11-11T16:59:03Z",
-    "pushed_at": "2026-12-22T23:09:16Z",
+    "pushed_at": "2026-12-24T01:11:55Z",
     "discovered_at": "2026-11-11T18:13:13.009Z"
   },
   "zz-plant/astro-git-revisions": {
@@ -31076,7 +31092,7 @@
     "license": "MIT",
     "created_at": "2026-11-07T23:11:10Z",
     "updated_at": "2026-11-21T15:37:05Z",
-    "pushed_at": "2026-12-15T19:57:11Z",
+    "pushed_at": "2026-12-24T01:41:53Z",
     "discovered_at": "2026-11-21T18:13:31.278Z"
   },
   "astronomic-dev/vesper": {
@@ -31147,8 +31163,8 @@
     "name": "Velocity-Astro/velocity-cms",
     "url": "https://github.com/Velocity-Astro/velocity-cms",
     "description": "Open-source CMS for Astro, from the Velocity Astro starter kit. Visual page builder, content types, forms, CRM and plugins at /admin. Content lives in SQLite, and edits go live in about a second with no rebuild.",
-    "stars": 15,
-    "forks": 3,
+    "stars": 16,
+    "forks": 4,
     "topics": [
       "astro",
       "astro-integration",
@@ -31169,7 +31185,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-11-17T19:17:47Z",
-    "updated_at": "2026-12-22T21:07:31Z",
+    "updated_at": "2026-12-24T04:18:57Z",
     "pushed_at": "2026-12-21T23:52:56Z",
     "discovered_at": "2026-11-22T00:34:33.317Z"
   },
@@ -31230,7 +31246,7 @@
     "license": "MIT",
     "created_at": "2026-11-26T07:10:57Z",
     "updated_at": "2026-11-26T07:18:10Z",
-    "pushed_at": "2026-12-17T20:44:42Z",
+    "pushed_at": "2026-12-24T01:52:11Z",
     "discovered_at": "2026-11-22T12:15:52.262Z"
   },
   "srcery-colors/srcery.sh": {
@@ -31434,7 +31450,7 @@
     "name": "trivedi-vatsal/astro-terrazzo",
     "url": "https://github.com/trivedi-vatsal/astro-terrazzo",
     "description": "A bento-grid portfolio and blog theme for Astro. No UI framework.",
-    "stars": 4,
+    "stars": 5,
     "forks": 5,
     "topics": [
       "astro",
@@ -31452,7 +31468,7 @@
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-11-23T14:11:47Z",
-    "updated_at": "2026-12-23T07:04:02Z",
+    "updated_at": "2026-12-24T01:09:40Z",
     "pushed_at": "2026-12-21T10:26:02Z",
     "discovered_at": "2026-11-23T18:14:36.500Z"
   },
@@ -31539,7 +31555,7 @@
     "license": "MIT",
     "created_at": "2026-06-06T14:18:55Z",
     "updated_at": "2026-11-24T05:18:25Z",
-    "pushed_at": "2026-12-22T08:25:12Z",
+    "pushed_at": "2026-12-24T06:09:46Z",
     "discovered_at": "2026-11-24T06:21:14.333Z"
   },
   "xsynaptic/astro-payload": {
@@ -32053,7 +32069,7 @@
     "license": "MIT",
     "created_at": "2026-11-28T00:55:38Z",
     "updated_at": "2026-12-22T02:22:06Z",
-    "pushed_at": "2026-12-23T13:44:07Z",
+    "pushed_at": "2026-12-24T05:04:50Z",
     "discovered_at": "2026-11-27T00:32:08.826Z"
   },
   "h2sxxa/astro-theme-matcha": {
@@ -34622,7 +34638,7 @@
   "mateopinto56-go/astro-seo-starter": {
     "name": "mateopinto56-go/astro-seo-starter",
     "url": "https://github.com/mateopinto56-go/astro-seo-starter",
-    "description": "Astro SEO starter template: meta tags, Open Graph, canonical URL, JSON-LD, sitemap, robots.txt, llms.txt and a Lighthouse CI budget.",
+    "description": "Astro starter with meta tags, Open Graph, JSON-LD, sitemap, robots.txt, llms.txt and a Lighthouse CI budget.",
     "stars": 0,
     "forks": 1,
     "topics": [
@@ -34644,7 +34660,7 @@
     "language": "JavaScript",
     "license": "MIT",
     "created_at": "2026-12-05T00:19:17Z",
-    "updated_at": "2026-12-23T13:55:23Z",
+    "updated_at": "2026-12-24T02:11:20Z",
     "pushed_at": "2026-12-23T13:53:23Z",
     "discovered_at": "2026-12-12T18:15:39.016Z"
   },
@@ -37018,7 +37034,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T14:34:15Z",
     "updated_at": "2026-12-22T14:46:00Z",
-    "pushed_at": "2026-12-23T14:56:49Z",
+    "pushed_at": "2026-12-24T03:20:57Z",
     "discovered_at": "2026-12-22T18:13:15.729Z"
   },
   "hitsteps/astro-hitsteps": {
@@ -37451,5 +37467,28 @@
     "updated_at": "2026-12-23T20:57:40Z",
     "pushed_at": "2026-11-27T12:10:17Z",
     "discovered_at": "2026-12-24T00:28:10.055Z"
+  },
+  "xgaming6285/counterlight-lite-astro": {
+    "name": "xgaming6285/counterlight-lite-astro",
+    "url": "https://github.com/xgaming6285/counterlight-lite-astro",
+    "description": "Free one-page café and bakery theme for Astro 7. Typed content, no client JavaScript. MIT.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "cafe",
+      "coffee-shop",
+      "landing-page",
+      "one-page",
+      "restaurant-website",
+      "website-template"
+    ],
+    "language": "CSS",
+    "license": "MIT",
+    "created_at": "2026-12-24T00:53:44Z",
+    "updated_at": "2026-12-24T00:53:53Z",
+    "pushed_at": "2026-12-24T00:55:59Z",
+    "discovered_at": "2026-12-24T06:19:19.194Z"
   }
 }
