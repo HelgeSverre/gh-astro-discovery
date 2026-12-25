@@ -2,13 +2,16 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1940
-**Last updated:** 2026-12-25T12:15:34.463Z
+**Total packages tracked:** 1943
+**Last updated:** 2026-12-25T18:13:00.312Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [xiang-fur/akira-Astro](https://github.com/xiang-fur/akira-Astro) | 0 | Akira Ghost theme ported to Astro — static output, Chinese typography, interacti... |
+| [ocavue/transition-theme-toggle](https://github.com/ocavue/transition-theme-toggle) | 62 | Add a ripple-style theme toggle animation to your Astro project with ease |
+| [merfolk-js/mermaid-kit](https://github.com/merfolk-js/mermaid-kit) | 2 | Astro integration for Mermaid diagrams: themed, captioned, enlargeable, with fee... |
 | [007HSingh/portfolio](https://github.com/007HSingh/portfolio) | 0 | A chess-themed portfolio with a live knight's tour and project case studies, bui... |
 | [MsMaryamRezaee/lab](https://github.com/MsMaryamRezaee/lab) | 0 | The source code for MR's academic technical blog and field notes, built with Ast... |
 | [yuhiri/yuhiri-blog-theme](https://github.com/yuhiri/yuhiri-blog-theme) | 0 | yuhiri's blog theme by astro |
@@ -26,9 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [Locker-Room-Tools/web-kit](https://github.com/Locker-Room-Tools/web-kit) | 0 | Shared Astro components and theme styles for Locker Room Tools product sites. |
 | [vimverselab-cms/gaming-lounge](https://github.com/vimverselab-cms/gaming-lounge) | 0 | Neon Adda: Astro theme for Vimverse Lab CMS |
 | [vimverselab-cms/florist-gift-delivery](https://github.com/vimverselab-cms/florist-gift-delivery) | 0 | Papri & Co.: Astro theme for Vimverse Lab CMS |
-| [vimverselab-cms/eco-friendly-marketplace](https://github.com/vimverselab-cms/eco-friendly-marketplace) | 0 | Shobuj Khata: Astro theme for Vimverse Lab CMS |
-| [vimverselab-cms/interior-design](https://github.com/vimverselab-cms/interior-design) | 0 | Shimul & Shal: Astro theme for Vimverse Lab CMS |
-| [vimverselab-cms/laundry-service](https://github.com/vimverselab-cms/laundry-service) | 0 | Bhaaj Laundry: Astro theme for Vimverse Lab CMS |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-25 | Astro integration for a landing page, docs and OpenAPI refer... |
-| [cevdetch/favseed](https://github.com/cevdetch/favseed) | 0 | 2026-12-25 | One SVG in, an optimised favicon set out. CLI, Astro integra... |
-| [Amia33/Mizuki-blog](https://github.com/Amia33/Mizuki-blog) | 0 | 2026-12-25 | Refreshed astro framework blog theme derived from saicaca/fu... |
-| [Galan9999/CV-Astro](https://github.com/Galan9999/CV-Astro) | 0 | 2026-12-25 | High-performance Portfolio & CV built with Astro 4.x. A livi... |
-| [yaeouk-rajab/portfolio](https://github.com/yaeouk-rajab/portfolio) | 0 | 2026-12-25 | Personal developer portfolio: Astro + Tailwind, dark termina... |
-| [007HSingh/portfolio](https://github.com/007HSingh/portfolio) | 0 | 2026-12-25 | A chess-themed portfolio with a live knight's tour and proje... |
+| [betterlib/astro-flash](https://github.com/betterlib/astro-flash) | 2 | 2026-12-25 | Flash messages for Astro that survive one redirect, with Act... |
+| [betterlib/astro-spec](https://github.com/betterlib/astro-spec) | 4 | 2026-12-25 | OpenAPI, docs, clients and mocks from the Zod schemas of you... |
+| [ocavue/transition-theme-toggle](https://github.com/ocavue/transition-theme-toggle) | 62 | 2026-12-25 | Add a ripple-style theme toggle animation to your Astro proj... |
+| [merfolk-js/mermaid-kit](https://github.com/merfolk-js/mermaid-kit) | 2 | 2026-12-25 | Astro integration for Mermaid diagrams: themed, captioned, e... |
+| [jeff-mos-def/railhead](https://github.com/jeff-mos-def/railhead) | 0 | 2026-12-25 | New site, derived from old micro astro theme. |
+| [xiang-fur/akira-Astro](https://github.com/xiang-fur/akira-Astro) | 0 | 2026-12-25 | Akira Ghost theme ported to Astro — static output, Chinese t... |
+| [thetekbrain/astro-justified-gallery-layout](https://github.com/thetekbrain/astro-justified-gallery-layout) | 0 | 2026-12-25 | Justified (Flickr-style) photo gallery for Astro with EXIF/I... |
+| [izmttk/astro-mecure](https://github.com/izmttk/astro-mecure) | 79 | 2026-12-25 | My personal blog built with Astro, React and Tailwindcss. |
 | [igan-project/atmospherics](https://github.com/igan-project/atmospherics) | 0 | 2026-12-25 | 🌫️ igan's brand, shared theme and sites, in one repository |
+| [AVGVSTVS96/astro-fouc-killer](https://github.com/AVGVSTVS96/astro-fouc-killer) | 1 | 2026-12-25 | Eliminate Dark Mode FOUC (Flash Of Unstyled Content) in Astr... |
+| [cevdetch/favseed](https://github.com/cevdetch/favseed) | 0 | 2026-12-25 | One SVG in, an optimised favicon set out. CLI, Astro integra... |
+| [chrisvander/at-astro-loader](https://github.com/chrisvander/at-astro-loader) | 11 | 2026-12-25 | An Astro loader for ATProto data. |
+| [chrisvander/at-astro](https://github.com/chrisvander/at-astro) | 4 | 2026-12-25 | An Astro integration for the AT Protocol, implementing OAuth... |
+| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 210 | 2026-12-25 | Crisp, minimalistic personal blog theme built with Astro.js ... |
+| [Amia33/Mizuki-blog](https://github.com/Amia33/Mizuki-blog) | 0 | 2026-12-25 | Refreshed astro framework blog theme derived from saicaca/fu... |
+| [honeok/hlog](https://github.com/honeok/hlog) | 0 | 2026-12-25 | My personal changelog. |
 | [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 12 | 2026-12-25 | Showcase site for my Home Assistant custom integrations and ... |
-| [riceball-tw/print](https://github.com/riceball-tw/print) | 11 | 2026-12-25 | A TUI-inspired Astro blog theme for bilingual technical writ... |
-| [MsMaryamRezaee/lab](https://github.com/MsMaryamRezaee/lab) | 0 | 2026-12-25 | The source code for MR's academic technical blog and field n... |
-| [yuhiri/yuhiri-blog-theme](https://github.com/yuhiri/yuhiri-blog-theme) | 0 | 2026-12-25 | yuhiri's blog theme by astro |
-| [merfolk-js/astro-mermaid-kit](https://github.com/merfolk-js/astro-mermaid-kit) | 2 | 2026-12-25 | Astro integration for Mermaid diagrams: themed, captioned, e... |
-| [leonism/astro-batavia](https://github.com/leonism/astro-batavia) | 4 | 2026-12-25 | Astro Batavia — A modern, elegant Astro starter theme inspir... |
-| [IslamAlam/atlas-folio](https://github.com/IslamAlam/atlas-folio) | 0 | 2026-12-25 | Astro theme for academic websites: BibTeX publications, in-b... |
-| [jay1803/astro-reading-theme](https://github.com/jay1803/astro-reading-theme) | 0 | 2026-12-25 |  |
-| [0xSm0ky/0xSm0ky.github.io](https://github.com/0xSm0ky/0xSm0ky.github.io) | 0 | 2026-12-25 | Dark-themed, bilingual (EN/AR) blog built with Astro, writte... |
-| [nuskey8/astroscrap](https://github.com/nuskey8/astroscrap) | 10 | 2026-12-25 | An Astro integration for creating sites built with bidirecti... |
-| [phcdevworks/spectre-ui-astro](https://github.com/phcdevworks/spectre-ui-astro) | 3 | 2026-12-25 | Astro UI component library for the Spectre design system. SS... |
-| [passwordgloo/astro-theme-starread](https://github.com/passwordgloo/astro-theme-starread) | 3 | 2026-12-25 | Astro Star Read Theme （星阅主题） |
-| [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) | 0 | 2026-12-25 | Free, open-source Astro portfolio template and theme for dev... |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-25 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 134 | 2026-12-25 | A free, lightning-fast, production-ready Astro 7 starter the... |
+| [Mohammedaljer/astro-portfolio-template](https://github.com/Mohammedaljer/astro-portfolio-template) | 0 | 2026-12-25 | A modern, production-ready portfolio theme built with Astro ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-25T18:13 | 3 | 1128 | 1943 |
 | 2026-12-25T12:15 | 3 | 1128 | 1940 |
 | 2026-12-25T06:19 | 1 | 1131 | 1937 |
 | 2026-12-25T00:28 | 1 | 1132 | 1936 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-24T00:28 | 2 | 1133 | 1928 |
 | 2026-12-23T18:13 | 0 | 1133 | 1926 |
 | 2026-12-23T12:16 | 14 | 1119 | 1926 |
-| 2026-12-23T06:19 | 3 | 1126 | 1912 |
 
 ---
 

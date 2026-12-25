@@ -492,7 +492,7 @@
     "license": "MIT",
     "created_at": "2026-03-15T21:01:30Z",
     "updated_at": "2026-12-22T04:44:29Z",
-    "pushed_at": "2026-12-20T04:01:54Z",
+    "pushed_at": "2026-12-25T16:18:08Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "yaroslav/astro-nice-asset-filenames": {
@@ -2547,7 +2547,7 @@
     "license": "MIT",
     "created_at": "2024-07-19T21:48:19Z",
     "updated_at": "2025-07-27T17:58:09Z",
-    "pushed_at": "2026-12-20T11:44:27Z",
+    "pushed_at": "2026-12-25T16:55:13Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "yjl9903/unplugin-analytics": {
@@ -6435,11 +6435,11 @@
       "threejs",
       "typescript"
     ],
-    "language": "JavaScript",
+    "language": "Astro",
     "license": "MIT",
     "created_at": "2026-03-09T01:03:03Z",
-    "updated_at": "2026-03-09T02:28:44Z",
-    "pushed_at": "2026-03-09T02:23:16Z",
+    "updated_at": "2026-12-25T16:05:42Z",
+    "pushed_at": "2026-12-25T15:05:38Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "hilava999/vellum": {
@@ -6864,7 +6864,7 @@
     "license": "MIT",
     "created_at": "2023-02-12T11:22:12Z",
     "updated_at": "2026-12-17T00:04:58Z",
-    "pushed_at": "2026-08-21T16:50:32Z",
+    "pushed_at": "2026-12-25T17:26:42Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "lxchapu/astro-gyoza": {
@@ -10699,7 +10699,7 @@
     "license": "MIT",
     "created_at": "2024-03-02T08:54:31Z",
     "updated_at": "2026-12-13T21:52:39Z",
-    "pushed_at": "2026-12-25T02:54:24Z",
+    "pushed_at": "2026-12-25T16:09:55Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "ezzty/krya-en": {
@@ -10730,7 +10730,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-25T10:48:19Z",
-    "pushed_at": "2026-12-24T10:55:10Z",
+    "pushed_at": "2026-12-25T15:14:08Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -18856,7 +18856,7 @@
     "name": "hansdash/Ryze",
     "url": "https://github.com/hansdash/Ryze",
     "description": "Astro 6 starter for portfolio and blogs with static search, dynamic og images, mermaid support, rss, seo and much more",
-    "stars": 48,
+    "stars": 49,
     "forks": 7,
     "topics": [
       "astro",
@@ -18883,7 +18883,7 @@
     "language": "Astro",
     "license": "GPL-3.0",
     "created_at": "2025-10-18T16:41:12Z",
-    "updated_at": "2026-12-23T07:24:48Z",
+    "updated_at": "2026-12-25T12:42:35Z",
     "pushed_at": "2026-06-02T12:05:48Z",
     "discovered_at": "2026-08-19T12:13:24.223Z"
   },
@@ -19555,7 +19555,7 @@
     "license": "MIT",
     "created_at": "2026-08-21T15:05:14Z",
     "updated_at": "2026-10-08T10:11:08Z",
-    "pushed_at": "2026-12-20T03:58:43Z",
+    "pushed_at": "2026-12-25T16:18:05Z",
     "discovered_at": "2026-08-24T06:22:02.532Z"
   },
   "nivinvysakh/dracula-dev-portfolio": {
@@ -25864,7 +25864,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-12-25T12:14:22Z",
+    "pushed_at": "2026-12-25T14:37:30Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -27296,7 +27296,7 @@
     "license": "MIT",
     "created_at": "2026-10-04T16:48:12Z",
     "updated_at": "2026-11-08T22:49:17Z",
-    "pushed_at": "2026-12-25T12:07:40Z",
+    "pushed_at": "2026-12-25T16:21:13Z",
     "discovered_at": "2026-10-28T12:21:10.021Z"
   },
   "contentrain/contentrain-starter-astro-landing": {
@@ -27457,7 +27457,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-23T15:06:59Z",
+    "pushed_at": "2026-12-25T15:21:25Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -27679,7 +27679,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-25T04:58:38Z",
-    "pushed_at": "2026-12-25T11:28:32Z",
+    "pushed_at": "2026-12-25T16:02:57Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -28813,7 +28813,7 @@
     "license": "MIT",
     "created_at": "2026-09-09T09:19:59Z",
     "updated_at": "2026-12-23T14:58:04Z",
-    "pushed_at": "2026-12-20T16:04:28Z",
+    "pushed_at": "2026-12-25T16:04:28Z",
     "discovered_at": "2026-11-07T18:13:11.848Z"
   },
   "anatolykoptev/astro-rabbit-kit": {
@@ -30840,7 +30840,7 @@
     "license": "MIT",
     "created_at": "2026-10-24T18:51:07Z",
     "updated_at": "2026-11-21T00:02:32Z",
-    "pushed_at": "2026-12-24T13:28:48Z",
+    "pushed_at": "2026-12-25T13:22:12Z",
     "discovered_at": "2026-11-21T00:32:20.491Z"
   },
   "cevdetch/astro-reels-template": {
@@ -30863,7 +30863,7 @@
     "license": "MIT",
     "created_at": "2026-11-08T21:41:30Z",
     "updated_at": "2026-11-21T00:05:39Z",
-    "pushed_at": "2026-12-24T13:29:06Z",
+    "pushed_at": "2026-12-25T13:21:29Z",
     "discovered_at": "2026-11-21T00:32:20.491Z"
   },
   "damtchorzewski/portfolio-website-template": {
@@ -31453,7 +31453,7 @@
     "name": "trivedi-vatsal/astro-terrazzo",
     "url": "https://github.com/trivedi-vatsal/astro-terrazzo",
     "description": "A bento-grid portfolio and blog theme for Astro. No UI framework.",
-    "stars": 6,
+    "stars": 7,
     "forks": 5,
     "topics": [
       "astro",
@@ -31471,7 +31471,7 @@
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-11-23T14:11:47Z",
-    "updated_at": "2026-12-25T03:18:49Z",
+    "updated_at": "2026-12-25T13:17:51Z",
     "pushed_at": "2026-12-21T10:26:02Z",
     "discovered_at": "2026-11-23T18:14:36.500Z"
   },
@@ -31810,7 +31810,7 @@
     "license": null,
     "created_at": "2026-04-28T21:55:48Z",
     "updated_at": "2026-10-26T19:43:00Z",
-    "pushed_at": "2026-12-20T17:18:56Z",
+    "pushed_at": "2026-12-25T17:59:24Z",
     "discovered_at": "2026-11-25T00:32:22.428Z"
   },
   "planetarium1001/astro-versicarium": {
@@ -32489,7 +32489,7 @@
     "license": "MIT",
     "created_at": "2026-11-25T22:03:26Z",
     "updated_at": "2026-11-28T02:40:15Z",
-    "pushed_at": "2026-12-24T23:14:00Z",
+    "pushed_at": "2026-12-25T18:05:25Z",
     "discovered_at": "2026-11-28T06:19:46.916Z"
   },
   "astrorocket-dev/astro-orbit": {
@@ -33483,7 +33483,7 @@
     "license": "MIT",
     "created_at": "2026-12-03T10:24:12Z",
     "updated_at": "2026-12-22T05:40:06Z",
-    "pushed_at": "2026-12-24T07:55:44Z",
+    "pushed_at": "2026-12-25T18:10:01Z",
     "discovered_at": "2026-12-04T12:18:17.316Z"
   },
   "betterlib/astro-flash": {
@@ -33507,7 +33507,7 @@
     "license": "MIT",
     "created_at": "2026-12-03T10:24:55Z",
     "updated_at": "2026-12-22T05:40:07Z",
-    "pushed_at": "2026-12-25T05:39:04Z",
+    "pushed_at": "2026-12-25T18:11:11Z",
     "discovered_at": "2026-12-04T12:18:17.316Z"
   },
   "codesxlab/astro-launchpad": {
@@ -34410,13 +34410,13 @@
     "name": "Flowmance/maxira-astro-theme",
     "url": "https://github.com/Flowmance/maxira-astro-theme",
     "description": "Maxira: a free bold creative-agency theme for Astro 7 by Flowmance. Demo: https://maxira-astro.flowmance.com",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "topics": [],
     "language": "Astro",
     "license": "NOASSERTION",
     "created_at": "2026-12-10T16:55:58Z",
-    "updated_at": "2026-12-18T08:31:01Z",
+    "updated_at": "2026-12-25T15:41:14Z",
     "pushed_at": "2026-12-10T17:13:54Z",
     "discovered_at": "2026-12-10T18:16:39.722Z"
   },
@@ -36684,7 +36684,7 @@
     "url": "https://github.com/inhmedia/astro-theme-newsstand",
     "description": "Free Astro theme for independent publications, built like a magazine.",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "astro",
       "astro-template",
@@ -36804,7 +36804,7 @@
     "license": "MIT",
     "created_at": "2026-12-20T16:41:11Z",
     "updated_at": "2026-12-21T12:41:20Z",
-    "pushed_at": "2026-12-25T11:57:03Z",
+    "pushed_at": "2026-12-25T16:05:48Z",
     "discovered_at": "2026-12-21T18:13:23.444Z"
   },
   "islamalam/atlas-folio": {
@@ -37657,7 +37657,7 @@
     "license": "MIT",
     "created_at": "2026-04-29T19:46:54Z",
     "updated_at": "2026-12-24T21:42:05Z",
-    "pushed_at": "2026-12-25T11:39:45Z",
+    "pushed_at": "2026-12-25T17:12:03Z",
     "discovered_at": "2026-12-25T00:28:17.652Z"
   },
   "tkgstrator/erudite-blog": {
@@ -37724,5 +37724,56 @@
     "updated_at": "2026-12-25T11:24:10Z",
     "pushed_at": "2026-12-25T10:24:07Z",
     "discovered_at": "2026-12-25T12:15:34.454Z"
+  },
+  "merfolk-js/mermaid-kit": {
+    "name": "merfolk-js/mermaid-kit",
+    "url": "https://github.com/merfolk-js/mermaid-kit",
+    "description": "Astro integration for Mermaid diagrams: themed, captioned, enlargeable, with feed images",
+    "stars": 2,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-integration",
+      "diagrams",
+      "lightbox",
+      "mermaid",
+      "static-site",
+      "typescript",
+      "withastro"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-14T01:19:14Z",
+    "updated_at": "2026-12-25T17:49:03Z",
+    "pushed_at": "2026-12-25T18:07:57Z",
+    "discovered_at": "2026-12-25T18:13:00.300Z"
+  },
+  "xiang-fur/akira-astro": {
+    "name": "xiang-fur/akira-Astro",
+    "url": "https://github.com/xiang-fur/akira-Astro",
+    "description": "Akira Ghost theme ported to Astro — static output, Chinese typography, interactive theme toggle, search modal, reading progress bar.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-25T18:02:01Z",
+    "updated_at": "2026-12-25T18:02:31Z",
+    "pushed_at": "2026-12-25T18:02:27Z",
+    "discovered_at": "2026-12-25T18:13:00.303Z"
+  },
+  "ocavue/transition-theme-toggle": {
+    "name": "ocavue/transition-theme-toggle",
+    "url": "https://github.com/ocavue/transition-theme-toggle",
+    "description": "Add a ripple-style theme toggle animation to your Astro project with ease",
+    "stars": 62,
+    "forks": 4,
+    "topics": [],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2024-09-12T14:29:34Z",
+    "updated_at": "2026-12-25T15:51:06Z",
+    "pushed_at": "2026-12-25T18:08:07Z",
+    "discovered_at": "2026-12-25T18:13:00.303Z"
   }
 }
