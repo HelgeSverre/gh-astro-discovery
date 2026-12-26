@@ -162,7 +162,7 @@
     "license": "CC0-1.0",
     "created_at": "2022-04-20T05:59:04Z",
     "updated_at": "2026-11-18T16:22:38Z",
-    "pushed_at": "2026-12-25T04:31:59Z",
+    "pushed_at": "2026-12-26T04:29:50Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "playform/format": {
@@ -191,7 +191,7 @@
     "license": "CC0-1.0",
     "created_at": "2023-10-13T12:09:23Z",
     "updated_at": "2026-11-25T00:37:36Z",
-    "pushed_at": "2026-12-25T04:29:09Z",
+    "pushed_at": "2026-12-26T04:27:13Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "shishkin/astro-asciidoc": {
@@ -406,7 +406,7 @@
     "license": "MIT",
     "created_at": "2025-10-15T15:10:55Z",
     "updated_at": "2026-10-21T23:43:59Z",
-    "pushed_at": "2026-12-25T06:36:57Z",
+    "pushed_at": "2026-12-26T03:59:53Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "sushichan044/astro-simple-feature-flags": {
@@ -753,7 +753,7 @@
     "license": "GPL-3.0",
     "created_at": "2023-02-25T15:13:42Z",
     "updated_at": "2026-11-25T09:10:52Z",
-    "pushed_at": "2026-12-22T00:17:40Z",
+    "pushed_at": "2026-12-26T06:03:29Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "tfmurad/astro-gtm-lite": {
@@ -822,7 +822,7 @@
     "license": "MIT",
     "created_at": "2025-04-08T03:51:00Z",
     "updated_at": "2026-12-16T17:56:56Z",
-    "pushed_at": "2026-12-21T22:04:06Z",
+    "pushed_at": "2026-12-26T02:04:43Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "richardnbanks/astro-loader-youtube": {
@@ -3114,7 +3114,7 @@
     "license": "MIT",
     "created_at": "2024-07-03T07:23:01Z",
     "updated_at": "2026-10-16T17:10:39Z",
-    "pushed_at": "2026-10-23T06:20:36Z",
+    "pushed_at": "2026-12-26T06:07:07Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "patrick91/astro-meta-tags": {
@@ -4132,7 +4132,7 @@
     "license": "MIT",
     "created_at": "2026-02-03T17:19:54Z",
     "updated_at": "2026-11-11T14:39:17Z",
-    "pushed_at": "2026-12-25T02:03:08Z",
+    "pushed_at": "2026-12-26T03:34:12Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "tomxv/astro-mermaid-renderer": {
@@ -5211,8 +5211,8 @@
     "language": "Astro",
     "license": null,
     "created_at": "2025-06-29T06:20:56Z",
-    "updated_at": "2026-11-24T18:40:37Z",
-    "pushed_at": "2026-12-25T09:55:47Z",
+    "updated_at": "2026-12-26T01:27:34Z",
+    "pushed_at": "2026-12-26T03:24:01Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "devgelo-labs/astro-starter-pro": {
@@ -5430,7 +5430,7 @@
     "name": "the3ash/astro-chiri",
     "url": "https://github.com/the3ash/astro-chiri",
     "description": "Minimal blog theme built with Astro.",
-    "stars": 325,
+    "stars": 326,
     "forks": 102,
     "topics": [
       "astro",
@@ -5445,7 +5445,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2025-06-05T01:17:33Z",
-    "updated_at": "2026-12-23T15:50:26Z",
+    "updated_at": "2026-12-26T05:30:35Z",
     "pushed_at": "2026-12-22T16:58:48Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -5771,7 +5771,7 @@
     "name": "lin-stephanie/astro-antfustyle-theme",
     "url": "https://github.com/lin-stephanie/astro-antfustyle-theme",
     "description": "A flexible and feature-rich Astro theme for developers and creators.",
-    "stars": 280,
+    "stars": 281,
     "forks": 39,
     "topics": [
       "astro",
@@ -5792,7 +5792,7 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2024-04-24T10:46:27Z",
-    "updated_at": "2026-12-25T10:52:42Z",
+    "updated_at": "2026-12-26T03:54:22Z",
     "pushed_at": "2026-12-07T09:51:39Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
@@ -7368,7 +7368,7 @@
     "license": null,
     "created_at": "2025-04-24T17:35:36Z",
     "updated_at": "2026-12-18T15:39:58Z",
-    "pushed_at": "2026-12-24T10:57:23Z",
+    "pushed_at": "2026-12-26T01:38:28Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
   "astropy/astropy-integration-testing": {
@@ -8590,7 +8590,7 @@
     "license": "MIT",
     "created_at": "2026-05-28T10:06:24Z",
     "updated_at": "2026-11-23T10:24:35Z",
-    "pushed_at": "2026-12-19T04:56:40Z",
+    "pushed_at": "2026-12-26T05:29:59Z",
     "discovered_at": "2026-05-28T13:32:42.597Z"
   },
   "felixicaza/capo": {
@@ -8942,7 +8942,7 @@
     "license": "MIT",
     "created_at": "2026-06-07T02:00:06Z",
     "updated_at": "2026-11-24T00:28:28Z",
-    "pushed_at": "2026-09-19T14:51:25Z",
+    "pushed_at": "2026-12-26T03:17:12Z",
     "discovered_at": "2026-06-07T07:37:49.685Z"
   },
   "eigdoyr/ryodgie-v2": {
@@ -10265,7 +10265,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-20T22:53:25Z",
-    "pushed_at": "2026-12-25T23:41:40Z",
+    "pushed_at": "2026-12-26T05:05:24Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10730,7 +10730,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-25T10:48:19Z",
-    "pushed_at": "2026-12-26T00:14:31Z",
+    "pushed_at": "2026-12-26T05:55:37Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -11164,7 +11164,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-12-06T06:18:21Z",
     "updated_at": "2026-11-11T09:01:50Z",
-    "pushed_at": "2026-12-25T07:14:37Z",
+    "pushed_at": "2026-12-26T05:46:19Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "wangjacks/capsule-x": {
@@ -13063,7 +13063,7 @@
     "license": "MIT",
     "created_at": "2026-01-25T14:19:29Z",
     "updated_at": "2026-10-02T16:47:20Z",
-    "pushed_at": "2026-12-25T02:08:17Z",
+    "pushed_at": "2026-12-26T03:43:49Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "displaycoffee/memoria-astro": {
@@ -17238,7 +17238,7 @@
     "license": "MIT",
     "created_at": "2026-07-29T11:30:37Z",
     "updated_at": "2026-12-04T06:24:16Z",
-    "pushed_at": "2026-12-08T16:48:21Z",
+    "pushed_at": "2026-12-26T05:02:49Z",
     "discovered_at": "2026-08-04T12:48:06.957Z"
   },
   "opacedigitalagency/astro-visual-editor": {
@@ -18518,7 +18518,7 @@
     "license": "MIT",
     "created_at": "2026-08-15T22:52:38Z",
     "updated_at": "2026-11-28T06:35:09Z",
-    "pushed_at": "2026-12-17T01:45:35Z",
+    "pushed_at": "2026-12-26T01:40:50Z",
     "discovered_at": "2026-08-17T12:12:38.320Z"
   },
   "fairy7/f-blog": {
@@ -18856,7 +18856,7 @@
     "name": "hansdash/Ryze",
     "url": "https://github.com/hansdash/Ryze",
     "description": "Astro 6 starter for portfolio and blogs with static search, dynamic og images, mermaid support, rss, seo and much more",
-    "stars": 49,
+    "stars": 50,
     "forks": 7,
     "topics": [
       "astro",
@@ -18883,7 +18883,7 @@
     "language": "Astro",
     "license": "GPL-3.0",
     "created_at": "2025-10-18T16:41:12Z",
-    "updated_at": "2026-12-25T12:42:35Z",
+    "updated_at": "2026-12-26T05:04:33Z",
     "pushed_at": "2026-06-02T12:05:48Z",
     "discovered_at": "2026-08-19T12:13:24.223Z"
   },
@@ -25864,7 +25864,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2026-12-25T14:37:30Z",
+    "pushed_at": "2026-12-26T03:35:02Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -27457,7 +27457,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T08:08:15Z",
     "updated_at": "2026-11-23T16:13:12Z",
-    "pushed_at": "2026-12-25T15:21:25Z",
+    "pushed_at": "2026-12-26T05:15:10Z",
     "discovered_at": "2026-10-30T12:21:36.789Z"
   },
   "minimaldesign/minimal-gallery": {
@@ -29766,7 +29766,7 @@
   "danny-englander/agentic-design-kits": {
     "name": "danny-englander/agentic-design-kits",
     "url": "https://github.com/danny-englander/agentic-design-kits",
-    "description": "Design kits your AI agent can implement, for Astro and Tailwind v4: Swiss Minimal and Verdigris.",
+    "description": "Design kits your AI agent can implement, for any web stack: Swiss Minimal, Verdigris and Kernel Mono.",
     "stars": 1,
     "forks": 0,
     "topics": [
@@ -29783,8 +29783,8 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-10-14T22:20:24Z",
-    "updated_at": "2026-11-17T00:17:08Z",
-    "pushed_at": "2026-12-25T23:19:31Z",
+    "updated_at": "2026-12-26T01:40:23Z",
+    "pushed_at": "2026-12-26T01:39:34Z",
     "discovered_at": "2026-11-13T18:13:50.063Z"
   },
   "pirateandfox/pagestack": {
@@ -31272,7 +31272,7 @@
     "license": "MIT",
     "created_at": "2018-06-28T14:40:54Z",
     "updated_at": "2026-12-19T23:23:42Z",
-    "pushed_at": "2026-12-25T00:05:22Z",
+    "pushed_at": "2026-12-26T02:02:26Z",
     "discovered_at": "2026-11-22T12:15:52.262Z"
   },
   "mcxiaochenn/astro-theme-anzhiyu": {
@@ -31656,8 +31656,8 @@
     "language": "Astro",
     "license": null,
     "created_at": "2026-11-24T01:50:15Z",
-    "updated_at": "2026-11-24T03:21:29Z",
-    "pushed_at": "2026-11-24T04:38:18Z",
+    "updated_at": "2026-12-26T06:11:21Z",
+    "pushed_at": "2026-12-26T05:56:28Z",
     "discovered_at": "2026-11-24T06:21:14.337Z"
   },
   "inkstudioagency/fertiva-astro-theme": {
@@ -31685,7 +31685,7 @@
     "license": null,
     "created_at": "2026-11-24T01:57:54Z",
     "updated_at": "2026-11-24T03:01:23Z",
-    "pushed_at": "2026-12-25T09:29:55Z",
+    "pushed_at": "2026-12-26T06:10:25Z",
     "discovered_at": "2026-11-24T06:21:14.337Z"
   },
   "eskopp/astrostudium": {
@@ -31810,7 +31810,7 @@
     "license": null,
     "created_at": "2026-04-28T21:55:48Z",
     "updated_at": "2026-10-26T19:43:00Z",
-    "pushed_at": "2026-12-25T17:59:24Z",
+    "pushed_at": "2026-12-26T02:40:12Z",
     "discovered_at": "2026-11-25T00:32:22.428Z"
   },
   "planetarium1001/astro-versicarium": {
@@ -33958,7 +33958,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-07T03:40:58Z",
     "updated_at": "2026-12-23T02:27:41Z",
-    "pushed_at": "2026-12-25T01:53:34Z",
+    "pushed_at": "2026-12-26T04:08:05Z",
     "discovered_at": "2026-12-07T06:29:41.774Z"
   },
   "circlealgorythm/theravada-redesign": {
@@ -36832,7 +36832,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T18:46:17Z",
     "updated_at": "2026-12-21T22:01:41Z",
-    "pushed_at": "2026-12-25T22:06:34Z",
+    "pushed_at": "2026-12-26T05:02:53Z",
     "discovered_at": "2026-12-22T00:28:15.769Z"
   },
   "carloslurquim/veyo": {
@@ -36931,7 +36931,7 @@
     "license": "MIT",
     "created_at": "2026-12-22T08:09:09Z",
     "updated_at": "2026-12-22T08:09:18Z",
-    "pushed_at": "2026-12-22T08:09:14Z",
+    "pushed_at": "2026-12-26T04:55:17Z",
     "discovered_at": "2026-12-22T12:15:48.502Z"
   },
   "trannhukhoinguyen/astro-theme-pure": {
@@ -37759,7 +37759,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-25T18:02:01Z",
     "updated_at": "2026-12-25T18:02:31Z",
-    "pushed_at": "2026-12-25T18:29:05Z",
+    "pushed_at": "2026-12-26T00:32:48Z",
     "discovered_at": "2026-12-25T18:13:00.303Z"
   },
   "ocavue/transition-theme-toggle": {
@@ -37806,7 +37806,7 @@
     "license": "MIT",
     "created_at": "2026-11-15T19:58:12Z",
     "updated_at": "2026-12-25T19:47:02Z",
-    "pushed_at": "2026-12-25T19:56:16Z",
+    "pushed_at": "2026-12-26T06:06:08Z",
     "discovered_at": "2026-12-26T00:28:39.947Z"
   },
   "lab37-media/phase": {
@@ -37858,5 +37858,50 @@
     "updated_at": "2026-12-25T18:52:24Z",
     "pushed_at": "2026-12-25T18:57:04Z",
     "discovered_at": "2026-12-26T00:28:39.947Z"
+  },
+  "c-c-epr/astro-font-subset": {
+    "name": "c-c-epr/astro-font-subset",
+    "url": "https://github.com/c-c-epr/astro-font-subset",
+    "description": "中日韓字體友善的 Astro 字型子集整合，字型任選，設定後 CSS 變數 隨處可用 ～～",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-font",
+      "astro-integration",
+      "font",
+      "font-subset"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-12-20T03:32:52Z",
+    "updated_at": "2026-12-26T02:27:41Z",
+    "pushed_at": "2026-12-26T06:09:02Z",
+    "discovered_at": "2026-12-26T06:17:28.201Z"
+  },
+  "dreamr-design/surgehall-astro": {
+    "name": "dreamr-design/surgehall-astro",
+    "url": "https://github.com/dreamr-design/surgehall-astro",
+    "description": "A free Astro fitness studio theme and template. Surgehall Athletic Club, a fictional heart-rate coded training studio in Denver's RiNo district, selling five class formats (Ignite, Iron, Ride, Row, Flow), 1:1 coaching, and memberships from a ten-class pack to the Athlete plan.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro-template",
+      "astro-theme",
+      "bold",
+      "classes",
+      "coaching",
+      "dark",
+      "fitness",
+      "gym",
+      "hiit",
+      "membership"
+    ],
+    "language": "Astro",
+    "license": "NOASSERTION",
+    "created_at": "2026-12-26T04:31:20Z",
+    "updated_at": "2026-12-26T04:31:34Z",
+    "pushed_at": "2026-12-26T05:37:04Z",
+    "discovered_at": "2026-12-26T06:17:28.202Z"
   }
 }
