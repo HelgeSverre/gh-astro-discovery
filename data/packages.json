@@ -492,7 +492,7 @@
     "license": "MIT",
     "created_at": "2026-03-15T21:01:30Z",
     "updated_at": "2026-12-22T04:44:29Z",
-    "pushed_at": "2026-12-25T16:18:08Z",
+    "pushed_at": "2026-12-26T00:04:47Z",
     "discovered_at": "2026-05-18T09:58:51.161Z"
   },
   "yaroslav/astro-nice-asset-filenames": {
@@ -1747,7 +1747,7 @@
     "license": "MIT",
     "created_at": "2023-11-13T08:02:58Z",
     "updated_at": "2023-11-24T13:17:33Z",
-    "pushed_at": "2026-12-20T19:44:10Z",
+    "pushed_at": "2026-12-25T22:32:09Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "jlarmstrongiv/mr-world": {
@@ -3485,7 +3485,7 @@
     "license": "MIT",
     "created_at": "2025-06-11T22:28:10Z",
     "updated_at": "2026-10-26T20:28:27Z",
-    "pushed_at": "2026-12-18T17:58:34Z",
+    "pushed_at": "2026-12-25T19:11:43Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "bl4cky99/astro-create-portal": {
@@ -6188,7 +6188,7 @@
     "license": "MIT",
     "created_at": "2026-02-16T20:16:49Z",
     "updated_at": "2026-11-12T11:30:35Z",
-    "pushed_at": "2026-12-24T14:37:29Z",
+    "pushed_at": "2026-12-25T21:45:29Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "0xdres/astro-devosfera": {
@@ -10265,7 +10265,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-20T22:53:25Z",
-    "pushed_at": "2026-12-23T04:37:19Z",
+    "pushed_at": "2026-12-25T23:41:40Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10730,7 +10730,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-25T10:48:19Z",
-    "pushed_at": "2026-12-25T15:14:08Z",
+    "pushed_at": "2026-12-26T00:14:31Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -14591,7 +14591,7 @@
     "license": "MIT",
     "created_at": "2026-07-10T21:05:21Z",
     "updated_at": "2026-11-18T01:27:43Z",
-    "pushed_at": "2026-12-25T03:14:37Z",
+    "pushed_at": "2026-12-25T18:56:49Z",
     "discovered_at": "2026-07-12T07:02:40.569Z"
   },
   "anatolykoptev/astro-landing-kit": {
@@ -15818,7 +15818,7 @@
     "license": "MIT",
     "created_at": "2026-07-21T12:34:19Z",
     "updated_at": "2026-07-22T15:21:59Z",
-    "pushed_at": "2026-12-20T18:12:00Z",
+    "pushed_at": "2026-12-25T21:11:09Z",
     "discovered_at": "2026-07-21T18:36:44.186Z"
   },
   "tower1229/refined-x": {
@@ -18044,7 +18044,7 @@
     "license": "MIT",
     "created_at": "2026-05-30T16:26:28Z",
     "updated_at": "2026-11-11T23:28:00Z",
-    "pushed_at": "2026-12-24T21:00:33Z",
+    "pushed_at": "2026-12-25T21:05:57Z",
     "discovered_at": "2026-08-12T12:24:34.892Z"
   },
   "markopalski/markoastro": {
@@ -18249,7 +18249,7 @@
     "license": "MIT",
     "created_at": "2026-07-21T05:02:53Z",
     "updated_at": "2026-12-24T18:23:31Z",
-    "pushed_at": "2026-12-24T23:51:22Z",
+    "pushed_at": "2026-12-25T23:38:57Z",
     "discovered_at": "2026-08-14T06:37:52.275Z"
   },
   "erickangeloramirez/astro-theme-cactus": {
@@ -19051,7 +19051,7 @@
     "license": "MIT",
     "created_at": "2026-08-20T22:06:24Z",
     "updated_at": "2026-12-23T07:14:34Z",
-    "pushed_at": "2026-12-22T20:16:47Z",
+    "pushed_at": "2026-12-25T19:43:51Z",
     "discovered_at": "2026-08-21T00:23:10.605Z"
   },
   "yuimi-chaya/yuimi-chaya.github.io": {
@@ -19555,7 +19555,7 @@
     "license": "MIT",
     "created_at": "2026-08-21T15:05:14Z",
     "updated_at": "2026-10-08T10:11:08Z",
-    "pushed_at": "2026-12-25T16:18:05Z",
+    "pushed_at": "2026-12-26T00:04:43Z",
     "discovered_at": "2026-08-24T06:22:02.532Z"
   },
   "nivinvysakh/dracula-dev-portfolio": {
@@ -27296,7 +27296,7 @@
     "license": "MIT",
     "created_at": "2026-10-04T16:48:12Z",
     "updated_at": "2026-11-08T22:49:17Z",
-    "pushed_at": "2026-12-25T16:21:13Z",
+    "pushed_at": "2026-12-25T18:24:32Z",
     "discovered_at": "2026-10-28T12:21:10.021Z"
   },
   "contentrain/contentrain-starter-astro-landing": {
@@ -27679,7 +27679,7 @@
     "license": "MIT",
     "created_at": "2026-10-30T21:50:26Z",
     "updated_at": "2026-12-25T04:58:38Z",
-    "pushed_at": "2026-12-25T16:02:57Z",
+    "pushed_at": "2026-12-25T20:51:07Z",
     "discovered_at": "2026-10-31T18:13:19.969Z"
   },
   "martletdesign/astro": {
@@ -29550,7 +29550,7 @@
   "zz-plant/astro-git-revisions": {
     "name": "zz-plant/astro-git-revisions",
     "url": "https://github.com/zz-plant/astro-git-revisions",
-    "description": "Per-page revision dates from the commit log for Astro sites",
+    "description": "Dates each page of an Astro site from the commits to that page and to the data files it imports, then uses those dates in the sitemap and IndexNow.",
     "stars": 0,
     "forks": 0,
     "topics": [
@@ -29567,7 +29567,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-10-21T18:46:52Z",
-    "updated_at": "2026-11-12T00:12:20Z",
+    "updated_at": "2026-12-25T22:53:40Z",
     "pushed_at": "2026-10-21T18:46:58Z",
     "discovered_at": "2026-11-12T00:33:15.771Z"
   },
@@ -29784,7 +29784,7 @@
     "license": "MIT",
     "created_at": "2026-10-14T22:20:24Z",
     "updated_at": "2026-11-17T00:17:08Z",
-    "pushed_at": "2026-12-25T00:51:06Z",
+    "pushed_at": "2026-12-25T23:19:31Z",
     "discovered_at": "2026-11-13T18:13:50.063Z"
   },
   "pirateandfox/pagestack": {
@@ -32489,7 +32489,7 @@
     "license": "MIT",
     "created_at": "2026-11-25T22:03:26Z",
     "updated_at": "2026-11-28T02:40:15Z",
-    "pushed_at": "2026-12-25T18:05:25Z",
+    "pushed_at": "2026-12-26T00:00:41Z",
     "discovered_at": "2026-11-28T06:19:46.916Z"
   },
   "astrorocket-dev/astro-orbit": {
@@ -34145,7 +34145,7 @@
     "license": "MIT",
     "created_at": "2026-12-09T10:41:32Z",
     "updated_at": "2026-12-14T15:28:30Z",
-    "pushed_at": "2026-12-21T20:21:16Z",
+    "pushed_at": "2026-12-25T23:05:21Z",
     "discovered_at": "2026-12-09T12:21:52.407Z"
   },
   "julfabre/astro-inline-edit": {
@@ -36832,7 +36832,7 @@
     "license": "MIT",
     "created_at": "2026-12-21T18:46:17Z",
     "updated_at": "2026-12-21T22:01:41Z",
-    "pushed_at": "2026-12-25T09:31:37Z",
+    "pushed_at": "2026-12-25T22:06:34Z",
     "discovered_at": "2026-12-22T00:28:15.769Z"
   },
   "carloslurquim/veyo": {
@@ -37745,7 +37745,7 @@
     "license": "MIT",
     "created_at": "2026-12-14T01:19:14Z",
     "updated_at": "2026-12-25T17:49:03Z",
-    "pushed_at": "2026-12-25T18:07:57Z",
+    "pushed_at": "2026-12-25T22:47:12Z",
     "discovered_at": "2026-12-25T18:13:00.300Z"
   },
   "xiang-fur/akira-astro": {
@@ -37759,7 +37759,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-12-25T18:02:01Z",
     "updated_at": "2026-12-25T18:02:31Z",
-    "pushed_at": "2026-12-25T18:02:27Z",
+    "pushed_at": "2026-12-25T18:29:05Z",
     "discovered_at": "2026-12-25T18:13:00.303Z"
   },
   "ocavue/transition-theme-toggle": {
@@ -37775,5 +37775,88 @@
     "updated_at": "2026-12-25T15:51:06Z",
     "pushed_at": "2026-12-25T18:08:07Z",
     "discovered_at": "2026-12-25T18:13:00.303Z"
+  },
+  "itzshoaib/remark-prompt": {
+    "name": "ITZSHOAIB/remark-prompt",
+    "url": "https://github.com/ITZSHOAIB/remark-prompt",
+    "description": "Prompt blocks for Markdown and MDX docs: copy a prompt or open it in Claude, ChatGPT or Cursor. Docusaurus, Fumadocs, Starlight, Nextra, Rspress.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "ai-prompts",
+      "astro",
+      "astro-integration",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "documentation",
+      "docusaurus",
+      "fumadocs",
+      "llm",
+      "markdown",
+      "mdx",
+      "nextra",
+      "remark",
+      "remark-plugin",
+      "rspress",
+      "starlight",
+      "unified"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "created_at": "2026-11-15T19:58:12Z",
+    "updated_at": "2026-12-25T19:47:02Z",
+    "pushed_at": "2026-12-25T19:56:16Z",
+    "discovered_at": "2026-12-26T00:28:39.947Z"
+  },
+  "lab37-media/phase": {
+    "name": "LAB37-Media/phase",
+    "url": "https://github.com/LAB37-Media/phase",
+    "description": "An Astro portfolio for photographers and filmmakers. Includes a price guide, private feedback and the Blender scenes behind the demo.",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-template",
+      "astro-theme",
+      "blender",
+      "cloudflare-workers",
+      "filmmaking",
+      "photography",
+      "photography-portfolio",
+      "portfolio",
+      "portfolio-template",
+      "tailwindcss",
+      "typescript"
+    ],
+    "language": "Astro",
+    "license": "GPL-3.0",
+    "created_at": "2026-12-25T13:52:00Z",
+    "updated_at": "2026-12-25T21:42:04Z",
+    "pushed_at": "2026-12-25T21:43:47Z",
+    "discovered_at": "2026-12-26T00:28:39.947Z"
+  },
+  "atchanawats-debug/lumina-lite": {
+    "name": "atchanawats-debug/lumina-lite",
+    "url": "https://github.com/atchanawats-debug/lumina-lite",
+    "description": "Free, MIT-licensed Astro 5 + Tailwind CSS v4 luxury visual gallery and editorial magazine theme (98-100 Core Web Vitals).",
+    "stars": 0,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "blog",
+      "gallery",
+      "magazine",
+      "portfolio",
+      "static-site",
+      "tailwindcss"
+    ],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-12-25T18:52:08Z",
+    "updated_at": "2026-12-25T18:52:24Z",
+    "pushed_at": "2026-12-25T18:57:04Z",
+    "discovered_at": "2026-12-26T00:28:39.947Z"
   }
 }
