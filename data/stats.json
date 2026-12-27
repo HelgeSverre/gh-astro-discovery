@@ -1,26 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-12-02T00:40:43.341Z",
-      "fetched": 1476,
-      "unique": 1143,
-      "new": 1,
-      "updated": 1083,
-      "archived": 0,
-      "total": 1725,
-      "queries": {
-        "topic:withastro": 223,
-        "topic:astro-integration": 290,
-        "topic:astro-component": 153,
-        "topic:astro-components": 16,
-        "topic:astro-theme": 299,
-        "topic:astro-starter": 52,
-        "topic:starlight-plugin": 34,
-        "astro-integration+in:name": 110,
-        "astro+theme+language:Astro": 299
-      }
-    },
-    {
       "timestamp": "2026-12-02T06:27:54.277Z",
       "fetched": 1476,
       "unique": 1143,
@@ -1999,8 +1979,28 @@
         "astro-integration+in:name": 112,
         "astro+theme+language:Astro": 300
       }
+    },
+    {
+      "timestamp": "2026-12-27T00:31:11.157Z",
+      "fetched": 1529,
+      "unique": 1187,
+      "new": 1,
+      "updated": 1130,
+      "archived": 0,
+      "total": 1954,
+      "queries": {
+        "topic:withastro": 236,
+        "topic:astro-integration": 316,
+        "topic:astro-component": 155,
+        "topic:astro-components": 18,
+        "topic:astro-theme": 299,
+        "topic:astro-starter": 53,
+        "topic:starlight-plugin": 40,
+        "astro-integration+in:name": 112,
+        "astro+theme+language:Astro": 300
+      }
     }
   ],
-  "total_discovered": 1953,
-  "last_run": "2026-12-26T18:12:05.827Z"
+  "total_discovered": 1954,
+  "last_run": "2026-12-27T00:31:11.157Z"
 }
