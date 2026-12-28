@@ -2,13 +2,19 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1957
-**Last updated:** 2026-12-27T18:12:14.661Z
+**Total packages tracked:** 1963
+**Last updated:** 2026-12-28T00:31:51.999Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [slawekkolodziej/bloddie](https://github.com/slawekkolodziej/bloddie) | 0 | A fast Lottie player that doesn't clog the main thread. |
+| [casoon/astro-components](https://github.com/casoon/astro-components) | 2 | Zero-dependency editorial, tactile & motion primitives for Astro — built on mode... |
+| [ponslookspain/astro-app-landing-page](https://github.com/ponslookspain/astro-app-landing-page) | 1 | Free Astro 7 and Tailwind CSS 4 landing page template for a mobile app: phone pr... |
+| [Natalia-Bloom/astro-base](https://github.com/Natalia-Bloom/astro-base) | 0 | A starter theme for building accessible, fast, and secure websites with Astro. |
+| [heydoobie/astro-theme-sun-grown](https://github.com/heydoobie/astro-theme-sun-grown) | 0 | Free Astro theme for farms, CSAs, farm stands, and farm-to-table businesses, wit... |
+| [heydoobie/astro-theme-desert-modern](https://github.com/heydoobie/astro-theme-desert-modern) | 0 | Free Astro theme for boutique hotels, retreats, and Southwest shops, with a disp... |
 | [birchseek/integrations](https://github.com/birchseek/integrations) | 0 | Plugins that connect WordPress, Joomla, Drupal, Strapi, Astro, n8n, browsers and... |
 | [Orynnx/Pounce](https://github.com/Orynnx/Pounce) | 0 | A playful Astro blog theme with day/night artwork, an adaptive article grid and ... |
 | [alvipan/ui-astro](https://github.com/alvipan/ui-astro) | 0 | 36 lightweight, modular, accessible UI components for Astro 5 & Tailwind CSS v4 ... |
@@ -23,12 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [ITZSHOAIB/remark-prompt](https://github.com/ITZSHOAIB/remark-prompt) | 0 | Prompt blocks for Markdown and MDX docs: copy a prompt or open it in Claude, Cha... |
 | [LAB37-Media/phase](https://github.com/LAB37-Media/phase) | 0 | An Astro portfolio for photographers and filmmakers. Includes a price guide, pri... |
 | [atchanawats-debug/lumina-lite](https://github.com/atchanawats-debug/lumina-lite) | 0 | Free, MIT-licensed Astro 5 + Tailwind CSS v4 luxury visual gallery and editorial... |
-| [xiang-fur/akira-Astro](https://github.com/xiang-fur/akira-Astro) | 0 | Akira Ghost theme ported to Astro — static output, Chinese typography, interacti... |
-| [ocavue/transition-theme-toggle](https://github.com/ocavue/transition-theme-toggle) | 62 | Add a ripple-style theme toggle animation to your Astro project with ease |
-| [merfolk-js/mermaid-kit](https://github.com/merfolk-js/mermaid-kit) | 2 | Astro integration for Mermaid diagrams: themed, captioned, enlargeable, with fee... |
-| [007HSingh/portfolio](https://github.com/007HSingh/portfolio) | 0 | A chess-themed portfolio with a live knight's tour and project case studies, bui... |
-| [MsMaryamRezaee/lab](https://github.com/MsMaryamRezaee/lab) | 0 | The source code for MR's academic technical blog and field notes, built with Ast... |
-| [yuhiri/yuhiri-blog-theme](https://github.com/yuhiri/yuhiri-blog-theme) | 0 | yuhiri's blog theme by astro |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [alex-grover/astro-themes](https://github.com/alex-grover/astro-themes) | 86 | 2026-12-27 | Easy dark mode for Astro websites |
-| [birchseek/integrations](https://github.com/birchseek/integrations) | 0 | 2026-12-27 | Plugins that connect WordPress, Joomla, Drupal, Strapi, Astr... |
-| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 134 | 2026-12-27 | A free, lightning-fast, production-ready Astro 7 theme with ... |
-| [federicodiluca/federicodiluca.github.io](https://github.com/federicodiluca/federicodiluca.github.io) | 1 | 2026-12-27 | Personal website & blog built with Astro — bilingual (IT/EN)... |
-| [anglefeint/astro-theme-anglefeint](https://github.com/anglefeint/astro-theme-anglefeint) | 1 | 2026-12-27 | A cinematic, multi-atmosphere Astro theme for personal publi... |
+| [yjl9903/unplugin-analytics](https://github.com/yjl9903/unplugin-analytics) | 6 | 2026-12-28 | Universal Analytics Engines Integration |
+| [slawekkolodziej/bloddie](https://github.com/slawekkolodziej/bloddie) | 0 | 2026-12-28 | A fast Lottie player that doesn't clog the main thread. |
+| [valentineus/popov.link](https://github.com/valentineus/popov.link) | 1 | 2026-12-28 | A fast and minimalist personal website and blog powered by A... |
+| [ponslookspain/astro-app-landing-page](https://github.com/ponslookspain/astro-app-landing-page) | 1 | 2026-12-28 | Free Astro 7 and Tailwind CSS 4 landing page template for a ... |
+| [casoon/astro-components](https://github.com/casoon/astro-components) | 2 | 2026-12-27 | Zero-dependency editorial, tactile & motion primitives for A... |
 | [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 12 | 2026-12-27 | Showcase site for my Home Assistant custom integrations and ... |
-| [mychiffonn/website](https://github.com/mychiffonn/website) | 7 | 2026-12-27 | Personal academic website built with Astro (al-folio alterna... |
-| [yjl9903/unplugin-analytics](https://github.com/yjl9903/unplugin-analytics) | 6 | 2026-12-27 | Universal Analytics Engines Integration |
-| [yaeouk-rajab/portfolio](https://github.com/yaeouk-rajab/portfolio) | 0 | 2026-12-27 | Personal developer portfolio: Astro + Tailwind, dark termina... |
-| [brianlsy98/brianlsy98.github.io](https://github.com/brianlsy98/brianlsy98.github.io) | 0 | 2026-12-27 | A simple Astro theme. Use it to create your blog or website. |
-| [xiang-fur/akira-Astro](https://github.com/xiang-fur/akira-Astro) | 0 | 2026-12-27 | Akira Ghost theme ported to Astro — static output, Chinese t... |
-| [c-c-epr/astro-font-subset](https://github.com/c-c-epr/astro-font-subset) | 0 | 2026-12-27 | 中日韓字體友善的 Astro 字型子集整合，字型任選，設定後 CSS 變數 隨處可用 ～～ |
-| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-27 | Astro integration for the Carve markup language |
-| [Orynnx/Pounce](https://github.com/Orynnx/Pounce) | 0 | 2026-12-27 | A playful Astro blog theme with day/night artwork, an adapti... |
-| [casoon/astro-structured-data](https://github.com/casoon/astro-structured-data) | 2 | 2026-12-27 | Astro integration for automatic JSON-LD structured data gene... |
-| [lifeodyssey/retypeset-odyssey](https://github.com/lifeodyssey/retypeset-odyssey) | 3 | 2026-12-27 | Itoji (糸綴じ) — A typography-first Astro 7 blog theme with tri... |
-| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 1 | 2026-12-27 | Turn long Markdown, text into a quiet, paged reading shelf. ... |
-| [mcp-tool-shop-org/site-theme](https://github.com/mcp-tool-shop-org/site-theme) | 2 | 2026-12-27 | Multi-template Astro toolkit for landing pages, docs, produc... |
-| [lameuler/astro-pdf](https://github.com/lameuler/astro-pdf) | 43 | 2026-12-27 | Astro integration to generate PDFs from pages in your site a... |
+| [mcxiaochenn/Dusklight](https://github.com/mcxiaochenn/Dusklight) | 7 | 2026-12-27 | 基于 Astro 7 与 Svelte 5 的高饱和分层液态玻璃个人博客主题，配备即刻短文、1280px 版心、仿 An... |
+| [nagameTW/astro-flipside](https://github.com/nagameTW/astro-flipside) | 3 | 2026-12-27 | Two sides, one site. A minimal, Chinese-optimized Astro blog... |
+| [AbstractCooler/abstract-cooler-theme](https://github.com/AbstractCooler/abstract-cooler-theme) | 0 | 2026-12-27 | Abstract Cooler — hub de gaming, cinema și tech. Site Astro ... |
+| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 210 | 2026-12-27 | Crisp, minimalistic personal blog theme built with Astro.js ... |
+| [birchseek/integrations](https://github.com/birchseek/integrations) | 0 | 2026-12-27 | Plugins that connect WordPress, Joomla, Drupal, Strapi, Astr... |
+| [rubuqun/astro-toolbar-eclipse](https://github.com/rubuqun/astro-toolbar-eclipse) | 0 | 2026-12-27 | Preview light and dark themes with one click in the Astro De... |
+| [MindfulnessInc/website-base](https://github.com/MindfulnessInc/website-base) | 0 | 2026-12-27 | Shared, themeable Astro foundation for MindfulnessInc brand/... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-27 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [mateopinto56-go/astro-seo-starter](https://github.com/mateopinto56-go/astro-seo-starter) | 0 | 2026-12-27 | Astro starter with meta tags, Open Graph, JSON-LD, sitemap, ... |
+| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-12-27 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
 | [casoon/astro-site-files](https://github.com/casoon/astro-site-files) | 6 | 2026-12-27 | Astro integration that generates robots.txt, llms.txt, sitem... |
+| [Natalia-Bloom/astro-base](https://github.com/Natalia-Bloom/astro-base) | 0 | 2026-12-27 | A starter theme for building accessible, fast, and secure we... |
+| [Robot-Inventor/astro-custom-toc](https://github.com/Robot-Inventor/astro-custom-toc) | 7 | 2026-12-27 | Astro Integration to generate a customizable table of conten... |
+| [casoon/astro-webvitals](https://github.com/casoon/astro-webvitals) | 17 | 2026-12-27 | Track Core Web Vitals & accessibility issues in your Astro s... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-28T00:31 | 6 | 1127 | 1963 |
 | 2026-12-27T18:12 | 2 | 1129 | 1957 |
 | 2026-12-27T12:14 | 1 | 1130 | 1955 |
 | 2026-12-27T06:17 | 0 | 1131 | 1954 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-26T06:17 | 2 | 1129 | 1948 |
 | 2026-12-26T00:28 | 3 | 1128 | 1946 |
 | 2026-12-25T18:13 | 3 | 1128 | 1943 |
-| 2026-12-25T12:15 | 3 | 1128 | 1940 |
 
 ---
 
