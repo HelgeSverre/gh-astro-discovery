@@ -2,13 +2,15 @@
 
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
-**Total packages tracked:** 1963
-**Last updated:** 2026-12-28T00:31:51.999Z
+**Total packages tracked:** 1965
+**Last updated:** 2026-12-28T06:27:19.524Z
 
 ## 📦 Recently Discovered
 
 | Package | ⭐ | Description |
 |---------|-----|-------------|
+| [instabids/disaster-recovery-homeowner-kit](https://github.com/instabids/disaster-recovery-homeowner-kit) | 0 | MIT zero-paywall civic post-storm bid-sheet and municipal .gov permit-lookup sta... |
+| [instabids/contractor-starter-astro](https://github.com/instabids/contractor-starter-astro) | 0 | MIT static-first Astro 5 starter theme for residential contractors with keyless ... |
 | [slawekkolodziej/bloddie](https://github.com/slawekkolodziej/bloddie) | 0 | A fast Lottie player that doesn't clog the main thread. |
 | [casoon/astro-components](https://github.com/casoon/astro-components) | 2 | Zero-dependency editorial, tactile & motion primitives for Astro — built on mode... |
 | [ponslookspain/astro-app-landing-page](https://github.com/ponslookspain/astro-app-landing-page) | 1 | Free Astro 7 and Tailwind CSS 4 landing page template for a mobile app: phone pr... |
@@ -27,8 +29,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | [dreamr-design/surgehall-astro](https://github.com/dreamr-design/surgehall-astro) | 0 | A free Astro fitness studio theme and template. Surgehall Athletic Club, a ficti... |
 | [c-c-epr/astro-font-subset](https://github.com/c-c-epr/astro-font-subset) | 0 | 中日韓字體友善的 Astro 字型子集整合，字型任選，設定後 CSS 變數 隨處可用 ～～ |
 | [ITZSHOAIB/remark-prompt](https://github.com/ITZSHOAIB/remark-prompt) | 0 | Prompt blocks for Markdown and MDX docs: copy a prompt or open it in Claude, Cha... |
-| [LAB37-Media/phase](https://github.com/LAB37-Media/phase) | 0 | An Astro portfolio for photographers and filmmakers. Includes a price guide, pri... |
-| [atchanawats-debug/lumina-lite](https://github.com/atchanawats-debug/lumina-lite) | 0 | Free, MIT-licensed Astro 5 + Tailwind CSS v4 luxury visual gallery and editorial... |
 
 ## 🌟 Top Starred (Under 500)
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [yjl9903/unplugin-analytics](https://github.com/yjl9903/unplugin-analytics) | 6 | 2026-12-28 | Universal Analytics Engines Integration |
-| [slawekkolodziej/bloddie](https://github.com/slawekkolodziej/bloddie) | 0 | 2026-12-28 | A fast Lottie player that doesn't clog the main thread. |
-| [valentineus/popov.link](https://github.com/valentineus/popov.link) | 1 | 2026-12-28 | A fast and minimalist personal website and blog powered by A... |
-| [ponslookspain/astro-app-landing-page](https://github.com/ponslookspain/astro-app-landing-page) | 1 | 2026-12-28 | Free Astro 7 and Tailwind CSS 4 landing page template for a ... |
-| [casoon/astro-components](https://github.com/casoon/astro-components) | 2 | 2026-12-27 | Zero-dependency editorial, tactile & motion primitives for A... |
-| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 12 | 2026-12-27 | Showcase site for my Home Assistant custom integrations and ... |
-| [mcxiaochenn/Dusklight](https://github.com/mcxiaochenn/Dusklight) | 7 | 2026-12-27 | 基于 Astro 7 与 Svelte 5 的高饱和分层液态玻璃个人博客主题，配备即刻短文、1280px 版心、仿 An... |
-| [nagameTW/astro-flipside](https://github.com/nagameTW/astro-flipside) | 3 | 2026-12-27 | Two sides, one site. A minimal, Chinese-optimized Astro blog... |
-| [AbstractCooler/abstract-cooler-theme](https://github.com/AbstractCooler/abstract-cooler-theme) | 0 | 2026-12-27 | Abstract Cooler — hub de gaming, cinema și tech. Site Astro ... |
-| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 210 | 2026-12-27 | Crisp, minimalistic personal blog theme built with Astro.js ... |
-| [birchseek/integrations](https://github.com/birchseek/integrations) | 0 | 2026-12-27 | Plugins that connect WordPress, Joomla, Drupal, Strapi, Astr... |
-| [rubuqun/astro-toolbar-eclipse](https://github.com/rubuqun/astro-toolbar-eclipse) | 0 | 2026-12-27 | Preview light and dark themes with one click in the Astro De... |
-| [MindfulnessInc/website-base](https://github.com/MindfulnessInc/website-base) | 0 | 2026-12-27 | Shared, themeable Astro foundation for MindfulnessInc brand/... |
-| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-27 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
-| [mateopinto56-go/astro-seo-starter](https://github.com/mateopinto56-go/astro-seo-starter) | 0 | 2026-12-27 | Astro starter with meta tags, Open Graph, JSON-LD, sitemap, ... |
-| [casoon/astro-post-audit](https://github.com/casoon/astro-post-audit) | 2 | 2026-12-27 | Fast post-build auditor for Astro sites: SEO, links, and lig... |
-| [casoon/astro-site-files](https://github.com/casoon/astro-site-files) | 6 | 2026-12-27 | Astro integration that generates robots.txt, llms.txt, sitem... |
-| [Natalia-Bloom/astro-base](https://github.com/Natalia-Bloom/astro-base) | 0 | 2026-12-27 | A starter theme for building accessible, fast, and secure we... |
-| [Robot-Inventor/astro-custom-toc](https://github.com/Robot-Inventor/astro-custom-toc) | 7 | 2026-12-27 | Astro Integration to generate a customizable table of conten... |
-| [casoon/astro-webvitals](https://github.com/casoon/astro-webvitals) | 17 | 2026-12-27 | Track Core Web Vitals & accessibility issues in your Astro s... |
+| [lifeodyssey/retypeset-odyssey](https://github.com/lifeodyssey/retypeset-odyssey) | 3 | 2026-12-28 | Itoji (糸綴じ) — A typography-first Astro 7 blog theme with tri... |
+| [kokitree/Inkline](https://github.com/kokitree/Inkline) | 1 | 2026-12-28 | Inkline is a minimal, writer-first blog theme for Astro. It ... |
+| [alvipan/ui-astro](https://github.com/alvipan/ui-astro) | 0 | 2026-12-28 | 36 lightweight, modular, accessible UI components for Astro ... |
+| [Amoswuuuu/Inkwell](https://github.com/Amoswuuuu/Inkwell) | 1 | 2026-12-28 | Inkwell: An AI-native, human-centric blog theme built with A... |
+| [MizuchiLabs/lyvo](https://github.com/MizuchiLabs/lyvo) | 1 | 2026-12-28 | Astro integration for a landing page, docs and OpenAPI refer... |
+| [dvelasquez/astro-prometheus-integration](https://github.com/dvelasquez/astro-prometheus-integration) | 10 | 2026-12-28 | An Astro Prometheus nodejs middleware integration for Astro |
+| [007HSingh/portfolio](https://github.com/007HSingh/portfolio) | 0 | 2026-12-28 | A chess-themed portfolio with a live knight's tour and proje... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-28 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [jonasgeiler/astro-html-minifier-next](https://github.com/jonasgeiler/astro-html-minifier-next) | 3 | 2026-12-28 | 🔌 Minify Astro HTML assets using html-minifier-next! |
+| [markup-carve/astro-carve](https://github.com/markup-carve/astro-carve) | 0 | 2026-12-28 | Astro integration for the Carve markup language |
+| [dsyfb437/awai](https://github.com/dsyfb437/awai) | 1 | 2026-12-28 | Awai（あわい），一个基于 AstroWind 的博客主题。支持 Markdown、MDX、全文搜索与 RSS / A... |
+| [jlarmstrongiv/astro-i18n-aut](https://github.com/jlarmstrongiv/astro-i18n-aut) | 203 | 2026-12-28 | The i18n integration for Astro 🧑‍🚀 |
+| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 134 | 2026-12-28 | A free, lightning-fast, production-ready Astro 7 theme with ... |
+| [merfolk-js/mermaid-kit](https://github.com/merfolk-js/mermaid-kit) | 2 | 2026-12-28 | Astro integration for Mermaid diagrams: themed, captioned, e... |
+| [PlayForm/Inline](https://github.com/PlayForm/Inline) | 284 | 2026-12-28 | Inline 🦔 |
+| [PlayForm/Format](https://github.com/PlayForm/Format) | 41 | 2026-12-28 | Format 🗻 |
+| [nicdun/astro-tech-blog](https://github.com/nicdun/astro-tech-blog) | 210 | 2026-12-28 | Crisp, minimalistic personal blog theme built with Astro.js ... |
+| [instabids/disaster-recovery-homeowner-kit](https://github.com/instabids/disaster-recovery-homeowner-kit) | 0 | 2026-12-28 | MIT zero-paywall civic post-storm bid-sheet and municipal .g... |
+| [instabids/contractor-starter-astro](https://github.com/instabids/contractor-starter-astro) | 0 | 2026-12-28 | MIT static-first Astro 5 starter theme for residential contr... |
+| [julien-deramond/component-anatomy](https://github.com/julien-deramond/component-anatomy) | 28 | 2026-12-28 | Framework-agnostic interactive component anatomy for design ... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-28T06:27 | 2 | 1131 | 1965 |
 | 2026-12-28T00:31 | 6 | 1127 | 1963 |
 | 2026-12-27T18:12 | 2 | 1129 | 1957 |
 | 2026-12-27T12:14 | 1 | 1130 | 1955 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-26T12:14 | 1 | 1130 | 1949 |
 | 2026-12-26T06:17 | 2 | 1129 | 1948 |
 | 2026-12-26T00:28 | 3 | 1128 | 1946 |
-| 2026-12-25T18:13 | 3 | 1128 | 1943 |
 
 ---
 
