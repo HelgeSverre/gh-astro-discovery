@@ -3,7 +3,7 @@
 Auto-discovered Astro integrations, themes, and components from GitHub. Updated every 6 hours.
 
 **Total packages tracked:** 2003
-**Last updated:** 2026-12-31T12:15:46.209Z
+**Last updated:** 2026-12-31T18:13:10.493Z
 
 ## 📦 Recently Discovered
 
@@ -59,26 +59,26 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Package | ⭐ | Last Push | Description |
 |---------|-----|-----------|-------------|
-| [AVGVSTVS96/astro-fouc-killer](https://github.com/AVGVSTVS96/astro-fouc-killer) | 1 | 2026-12-31 | Eliminate Dark Mode FOUC (Flash Of Unstyled Content) in Astr... |
-| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 16 | 2026-12-31 | Showcase site for my Home Assistant custom integrations and ... |
-| [koji-1009/starbind](https://github.com/koji-1009/starbind) | 0 | 2026-12-31 | Typed references to the elements of an Astro component, gene... |
-| [ollijunes/markdown-copies](https://github.com/ollijunes/markdown-copies) | 0 | 2026-12-31 | Give every page of a static site a Markdown copy, a link to ... |
-| [copyboy/product_whoami](https://github.com/copyboy/product_whoami) | 8 | 2026-12-31 | 🏆 Astro Official Theme: Modern, performant blog platform fo... |
-| [KoishiVI2035/astro-theme-sextans](https://github.com/KoishiVI2035/astro-theme-sextans) | 0 | 2026-12-31 | An engraved midnight-sky & interactive astrolabe blog theme ... |
-| [ITZSHOAIB/remark-prompt](https://github.com/ITZSHOAIB/remark-prompt) | 1 | 2026-12-31 | Prompt blocks for Markdown and MDX docs: copy a prompt or op... |
-| [betterlib/astro-flash](https://github.com/betterlib/astro-flash) | 2 | 2026-12-31 | Flash messages for Astro that survive one redirect, with Act... |
-| [dfuchss/astro-studia](https://github.com/dfuchss/astro-studia) | 1 | 2026-12-31 | Astro starter for academic sites: publications from BibTeX, ... |
-| [RPGM-Tools/rpgm-tools-press](https://github.com/RPGM-Tools/rpgm-tools-press) | 0 | 2026-12-31 | Relics & Reckonings (personal blog) and an automated cross-r... |
 | [relative23/payload-live-preview](https://github.com/relative23/payload-live-preview) | 8 | 2026-12-31 | Live preview for Payload CMS on server-rendered and static f... |
-| [Yusaku01/lukurauha-shelf](https://github.com/Yusaku01/lukurauha-shelf) | 0 | 2026-12-31 | Turn long Markdown, text into a quiet, paged reading shelf. ... |
-| [BiswaViraj/starlight-llms-pages](https://github.com/BiswaViraj/starlight-llms-pages) | 0 | 2026-12-31 | A plugin for Starlight, the docs theme of Astro, that writes... |
-| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-31 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
-| [dodopayments/dualmark](https://github.com/dodopayments/dualmark) | 128 | 2026-12-31 | Open-source AEO (Answer Engine Optimization) infrastructure ... |
-| [hansmartensdev/Astro-Rocket](https://github.com/hansmartensdev/Astro-Rocket) | 134 | 2026-12-31 | A free, lightning-fast, production-ready Astro 7 theme with ... |
-| [arraypress/effects-astro](https://github.com/arraypress/effects-astro) | 1 | 2026-12-31 | WebGL, Canvas and CSS effects for Astro sites: shader backgr... |
-| [slackkai/astro-margin-notes](https://github.com/slackkai/astro-margin-notes) | 1 | 2026-12-31 | Margin Notes — a hand-drawn notebook Astro theme with a visu... |
+| [mateopinto56-go/astro-seo-starter](https://github.com/mateopinto56-go/astro-seo-starter) | 0 | 2026-12-31 | Astro SEO starter template: meta tags, Open Graph tags, JSON... |
 | [Yoruxyv/folio-parade](https://github.com/Yoruxyv/folio-parade) | 0 | 2026-12-31 | A growing collection of beautifully crafted, free Astro webs... |
-| [bgalvandev/brunogalvan.dev](https://github.com/bgalvandev/brunogalvan.dev) | 0 | 2026-12-31 | My personal site: static Astro in Spanish and English, a has... |
+| [advanced-astro/rocketbase](https://github.com/advanced-astro/rocketbase) | 4 | 2026-12-31 | 🚀 This Astro template offers more than 'Just the Basics', p... |
+| [advanced-astro/split](https://github.com/advanced-astro/split) | 6 | 2026-12-31 | Port of Split template by One Page Love to Astro 👨‍🚀 |
+| [slackkai/astro-margin-notes](https://github.com/slackkai/astro-margin-notes) | 1 | 2026-12-31 | Margin Notes — a hand-drawn notebook Astro theme with a visu... |
+| [CnBarrier404/astro-theme-misthaven](https://github.com/CnBarrier404/astro-theme-misthaven) | 16 | 2026-12-31 | A clean and minimalist Astro blog theme with calm colors, sp... |
+| [dotgibson/dotfiles-web](https://github.com/dotgibson/dotfiles-web) | 1 | 2026-12-31 | 🌐 The public showcase & docs for a cross-platform dotfiles ... |
+| [ITZSHOAIB/remark-prompt](https://github.com/ITZSHOAIB/remark-prompt) | 1 | 2026-12-31 | Prompt blocks for Markdown and MDX docs: copy a prompt or op... |
+| [xingwangzhe/stalux](https://github.com/xingwangzhe/stalux) | 41 | 2026-12-31 | Astro 博客主题，支持中文字体子集和 Pagefind 搜索。可从源码运行，也可作为 Astro 集成安装。 |
+| [juju35/homeassistant-projects](https://github.com/juju35/homeassistant-projects) | 16 | 2026-12-31 | Showcase site for my Home Assistant custom integrations and ... |
+| [Robot-Inventor/astro-custom-toc](https://github.com/Robot-Inventor/astro-custom-toc) | 7 | 2026-12-31 | Astro Integration to generate a customizable table of conten... |
+| [Sky-Ultra/Firefly](https://github.com/Sky-Ultra/Firefly) | 1 | 2026-12-31 | 流萤，清新美观的 Astro 静态博客主题模板，Material Design 3 风格设计  | Firefly, f... |
+| [dsyfb437/awai](https://github.com/dsyfb437/awai) | 3 | 2026-12-31 | Awai (あわい) is an Astro blog theme with Markdown, MDX, sectio... |
+| [c-c-epr/astro-font-subset](https://github.com/c-c-epr/astro-font-subset) | 0 | 2026-12-31 | 中日韓字體友善的 Astro 字型子集整合，字型任選，設定後 CSS 變數 隨處可用 ～～ |
+| [Zuoyan233/BrightMoon](https://github.com/Zuoyan233/BrightMoon) | 1 | 2026-12-31 | Modern static blog theme with distinctive anime-style featur... |
+| [krysmalskipl/astro-consent-mode](https://github.com/krysmalskipl/astro-consent-mode) | 2 | 2026-12-31 | Zero-config Google Consent Mode v2 integration for Astro. Fe... |
+| [federicodiluca/federicodiluca.github.io](https://github.com/federicodiluca/federicodiluca.github.io) | 1 | 2026-12-31 | Personal website & blog built with Astro — bilingual (IT/EN)... |
+| [ollijunes/markdown-copies](https://github.com/ollijunes/markdown-copies) | 0 | 2026-12-31 | Give every page of a static site a Markdown copy, a link to ... |
+| [IslamAlam/atlas-folio](https://github.com/IslamAlam/atlas-folio) | 0 | 2026-12-31 | Astro theme for academic websites: BibTeX publications, in-b... |
 
 ---
 
@@ -86,6 +86,7 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 
 | Run | New | Updated | Total |
 |-----|-----|---------|-------|
+| 2026-12-31T18:13 | 0 | 1141 | 2003 |
 | 2026-12-31T12:15 | 4 | 1137 | 2003 |
 | 2026-12-31T06:19 | 0 | 1138 | 1999 |
 | 2026-12-31T00:28 | 3 | 1136 | 1999 |
@@ -95,7 +96,6 @@ Auto-discovered Astro integrations, themes, and components from GitHub. Updated 
 | 2026-12-30T00:28 | 3 | 1130 | 1987 |
 | 2026-12-29T18:13 | 1 | 1131 | 1984 |
 | 2026-12-29T12:16 | 3 | 1129 | 1983 |
-| 2026-12-29T06:19 | 3 | 1129 | 1980 |
 
 ---
 
