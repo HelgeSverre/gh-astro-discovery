@@ -1660,5 +1660,28 @@
     "discovered_at": "2026-05-18T10:54:54.926Z",
     "archived_at": "2026-12-21T00:34:33.222Z",
     "archive_reason": "Stale: not seen in search results and last pushed 1346 days ago"
+  },
+  "minggo-commits/cafe-website-starter-kit": {
+    "name": "minggo-commits/cafe-website-starter-kit",
+    "url": "https://github.com/minggo-commits/cafe-website-starter-kit",
+    "description": "Modern & Aesthetic Coffee Shop Landing Page Template. Built with Astro JS & Tailwind CSS. ⚡ Blazing fast, SEO Optimized, and Fully Responsive. Perfect for Cafes/Small Businesses. Template Landing Page Coffee Shop Estetik & Modern. Dibuat dengan Astro JS dan Tailwind CSS. ⚡ Super cepat, SEO Friendly, dan 100% Responsif untuk UMKM/Kafe.",
+    "stars": 1,
+    "forks": 1,
+    "topics": [
+      "astro-theme",
+      "cafe",
+      "coffee-shop",
+      "food-landing-page",
+      "landing-page",
+      "responsive-design"
+    ],
+    "language": "Astro",
+    "license": null,
+    "created_at": "2026-01-01T13:02:30Z",
+    "updated_at": "2026-07-24T23:32:17Z",
+    "pushed_at": "2026-01-01T13:12:21Z",
+    "discovered_at": "2026-05-18T10:54:54.925Z",
+    "archived_at": "2027-01-01T18:12:27.295Z",
+    "archive_reason": "Stale: not seen in search results and last pushed 365 days ago"
   }
 }
