@@ -2635,7 +2635,7 @@
     "license": "MIT",
     "created_at": "2023-06-08T03:40:53Z",
     "updated_at": "2026-12-09T11:51:38Z",
-    "pushed_at": "2027-01-01T06:13:05Z",
+    "pushed_at": "2027-01-01T10:44:51Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "roedwin-afk/astro-blog-kit": {
@@ -3318,7 +3318,7 @@
     "license": null,
     "created_at": "2026-01-05T08:16:51Z",
     "updated_at": "2026-01-05T09:36:01Z",
-    "pushed_at": "2026-01-05T09:35:57Z",
+    "pushed_at": "2027-01-01T12:11:20Z",
     "discovered_at": "2026-05-18T09:58:51.162Z"
   },
   "jcayzac/copepod-modules": {
@@ -5212,7 +5212,7 @@
     "license": null,
     "created_at": "2025-06-29T06:20:56Z",
     "updated_at": "2026-12-26T01:27:34Z",
-    "pushed_at": "2026-12-30T09:55:47Z",
+    "pushed_at": "2027-01-01T10:19:01Z",
     "discovered_at": "2026-05-18T10:54:54.925Z"
   },
   "devgelo-labs/astro-starter-pro": {
@@ -5851,7 +5851,7 @@
     "url": "https://github.com/getastrothemes/folex-lite-astro",
     "description": "A fully customizable creative agency business theme built with Tailwind and Astro. ⭐️ Star to support our work!",
     "stars": 43,
-    "forks": 27,
+    "forks": 28,
     "topics": [
       "agency-template",
       "astro",
@@ -6953,7 +6953,7 @@
     "license": null,
     "created_at": "2023-06-07T14:32:14Z",
     "updated_at": "2026-11-02T10:27:59Z",
-    "pushed_at": "2026-12-25T06:42:35Z",
+    "pushed_at": "2027-01-01T07:04:45Z",
     "discovered_at": "2026-05-18T10:54:54.926Z"
   },
   "baflow/baselayer": {
@@ -8778,7 +8778,7 @@
     "url": "https://github.com/caret-collective/Tally",
     "description": "Your favorite dark mode word counter, now with grammar checking! Count the number of characters, words, sentences, paragraphs, and lines in your text instantly with Tally.",
     "stars": 5,
-    "forks": 4,
+    "forks": 5,
     "topics": [
       "character-counter",
       "css",
@@ -10264,7 +10264,7 @@
     "license": "MIT",
     "created_at": "2026-06-17T21:18:09Z",
     "updated_at": "2026-12-20T22:53:25Z",
-    "pushed_at": "2027-01-01T06:11:46Z",
+    "pushed_at": "2027-01-01T11:48:03Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "mariatta/astro-theme-popular": {
@@ -10698,7 +10698,7 @@
     "license": "MIT",
     "created_at": "2024-03-02T08:54:31Z",
     "updated_at": "2026-12-13T21:52:39Z",
-    "pushed_at": "2027-01-01T03:50:38Z",
+    "pushed_at": "2027-01-01T07:32:48Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "ezzty/krya-en": {
@@ -10740,7 +10740,7 @@
     "license": "MIT",
     "created_at": "2026-04-04T18:10:44Z",
     "updated_at": "2026-12-30T18:15:31Z",
-    "pushed_at": "2026-12-31T23:34:01Z",
+    "pushed_at": "2027-01-01T12:10:22Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "austin-thesing/te-sm-blog": {
@@ -11174,7 +11174,7 @@
     "license": "Apache-2.0",
     "created_at": "2025-12-06T06:18:21Z",
     "updated_at": "2026-11-11T09:01:50Z",
-    "pushed_at": "2027-01-01T05:44:35Z",
+    "pushed_at": "2027-01-01T08:38:57Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "wangjacks/capsule-x": {
@@ -12958,7 +12958,7 @@
     "license": "MIT",
     "created_at": "2026-02-10T03:02:56Z",
     "updated_at": "2026-10-23T14:11:45Z",
-    "pushed_at": "2026-11-23T05:16:49Z",
+    "pushed_at": "2027-01-01T07:20:53Z",
     "discovered_at": "2026-07-11T00:48:16.024Z"
   },
   "purshe911/dante-astro-theme-68111": {
@@ -19922,7 +19922,7 @@
     "license": "MIT",
     "created_at": "2026-08-28T08:31:02Z",
     "updated_at": "2026-11-20T20:38:52Z",
-    "pushed_at": "2026-12-15T12:56:02Z",
+    "pushed_at": "2027-01-01T08:15:16Z",
     "discovered_at": "2026-08-28T09:21:43.417Z"
   },
   "geauxweisbeck4/weisgarden": {
@@ -21831,7 +21831,7 @@
     "license": "MIT",
     "created_at": "2026-02-25T12:59:57Z",
     "updated_at": "2026-12-10T20:05:59Z",
-    "pushed_at": "2026-12-29T18:24:35Z",
+    "pushed_at": "2027-01-01T11:33:41Z",
     "discovered_at": "2026-09-14T04:37:54.156Z"
   },
   "ahsanrahat12/rahat_ahsan_website": {
@@ -25874,7 +25874,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-03-09T02:42:25Z",
     "updated_at": "2026-11-11T02:22:43Z",
-    "pushed_at": "2027-01-01T03:08:38Z",
+    "pushed_at": "2027-01-01T10:54:22Z",
     "discovered_at": "2026-10-19T18:24:35.761Z"
   },
   "amozo-es/houses-boutique": {
@@ -26458,7 +26458,7 @@
     "name": "formgong-hq/contour-astro",
     "url": "https://github.com/formgong-hq/contour-astro",
     "description": "Contour — free Astro portfolio template with a working Formgong contact form",
-    "stars": 3,
+    "stars": 4,
     "forks": 1,
     "topics": [
       "astro-theme",
@@ -26469,7 +26469,7 @@
     "language": "CSS",
     "license": "MIT",
     "created_at": "2026-10-22T14:18:34Z",
-    "updated_at": "2026-11-14T08:58:59Z",
+    "updated_at": "2027-01-01T09:54:24Z",
     "pushed_at": "2026-10-22T14:18:43Z",
     "discovered_at": "2026-10-22T18:22:33.795Z"
   },
@@ -27253,7 +27253,7 @@
     "license": "MIT",
     "created_at": "2026-10-27T15:25:32Z",
     "updated_at": "2026-11-04T04:28:42Z",
-    "pushed_at": "2026-12-01T13:36:32Z",
+    "pushed_at": "2027-01-01T11:47:38Z",
     "discovered_at": "2026-10-28T06:23:59.372Z"
   },
   "inkstudioagency/fexiva-astro-theme": {
@@ -28432,7 +28432,7 @@
     "license": "NOASSERTION",
     "created_at": "2026-10-15T14:20:03Z",
     "updated_at": "2026-11-06T20:08:15Z",
-    "pushed_at": "2027-01-01T05:50:13Z",
+    "pushed_at": "2027-01-01T10:14:04Z",
     "discovered_at": "2026-11-05T12:18:04.877Z"
   },
   "lumithemes/ui-astro": {
@@ -29205,7 +29205,7 @@
     "name": "jaamd/jaamd",
     "url": "https://github.com/jaamd/jaamd",
     "description": "Markdown, refined. ",
-    "stars": 4,
+    "stars": 5,
     "forks": 1,
     "topics": [
       "astro",
@@ -29220,8 +29220,8 @@
     "language": "TypeScript",
     "license": "MIT",
     "created_at": "2026-03-02T22:01:22Z",
-    "updated_at": "2026-12-24T14:35:31Z",
-    "pushed_at": "2026-12-30T10:56:09Z",
+    "updated_at": "2027-01-01T11:10:59Z",
+    "pushed_at": "2027-01-01T11:53:44Z",
     "discovered_at": "2026-11-10T18:13:34.506Z"
   },
   "flokani-digital/erecht24-astro": {
@@ -29606,7 +29606,7 @@
     "license": "MIT",
     "created_at": "2026-11-12T02:24:39Z",
     "updated_at": "2026-11-25T22:24:19Z",
-    "pushed_at": "2026-12-04T18:07:45Z",
+    "pushed_at": "2027-01-01T07:01:04Z",
     "discovered_at": "2026-11-12T06:21:21.032Z"
   },
   "inkstudioagency/mindblossom-astro-theme": {
@@ -29672,7 +29672,7 @@
     "license": null,
     "created_at": "2026-11-12T17:08:12Z",
     "updated_at": "2026-11-12T17:53:00Z",
-    "pushed_at": "2026-12-31T13:36:06Z",
+    "pushed_at": "2027-01-01T11:11:52Z",
     "discovered_at": "2026-11-12T18:14:57.348Z"
   },
   "smallbench-labs/astro-lab-site-lite": {
@@ -30230,7 +30230,7 @@
     "license": "MIT",
     "created_at": "2025-03-21T11:31:07Z",
     "updated_at": "2026-12-27T06:08:16Z",
-    "pushed_at": "2026-12-31T16:49:14Z",
+    "pushed_at": "2027-01-01T10:05:51Z",
     "discovered_at": "2026-11-16T06:33:23.764Z"
   },
   "g96mediaa-bot/nanak-fab": {
@@ -32805,7 +32805,7 @@
     "license": "Apache-2.0",
     "created_at": "2026-11-19T18:43:34Z",
     "updated_at": "2026-12-11T10:58:37Z",
-    "pushed_at": "2026-12-30T13:13:49Z",
+    "pushed_at": "2027-01-01T06:36:16Z",
     "discovered_at": "2026-11-28T18:13:38.441Z"
   },
   "alessio-create/site-starter": {
@@ -33159,7 +33159,7 @@
     "url": "https://github.com/aymu-dev/cloudy-astro-template",
     "description": "Free bright SaaS template in violet and orange: floating dashboard cards, product mockups, pricing, plan comparison and a journal, in 5 pages. Astro 7, Tailwind CSS v4, MIT.",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "topics": [
       "astro",
       "astro-template",
@@ -34676,7 +34676,7 @@
     "license": "MIT",
     "created_at": "2026-12-05T00:19:17Z",
     "updated_at": "2026-12-30T12:37:42Z",
-    "pushed_at": "2026-12-31T17:52:37Z",
+    "pushed_at": "2027-01-01T10:49:44Z",
     "discovered_at": "2026-12-12T18:15:39.016Z"
   },
   "criativiarte/build-astro-skill": {
@@ -36076,7 +36076,7 @@
     "license": "MIT",
     "created_at": "2026-11-28T12:34:48Z",
     "updated_at": "2026-12-31T07:45:48Z",
-    "pushed_at": "2026-12-31T06:12:39Z",
+    "pushed_at": "2027-01-01T12:07:48Z",
     "discovered_at": "2026-12-19T12:14:00.046Z"
   },
   "kalwu33/astro-xwnav-theme": {
@@ -36899,7 +36899,7 @@
     "license": null,
     "created_at": "2026-12-22T03:01:46Z",
     "updated_at": "2026-12-22T07:23:43Z",
-    "pushed_at": "2027-01-01T05:26:57Z",
+    "pushed_at": "2027-01-01T12:10:50Z",
     "discovered_at": "2026-12-22T06:19:42.865Z"
   },
   "switchfrog/astro-poppy": {
@@ -36991,7 +36991,7 @@
     "license": "CC0-1.0",
     "created_at": "2026-12-13T01:23:55Z",
     "updated_at": "2026-12-22T14:23:09Z",
-    "pushed_at": "2026-12-31T07:31:03Z",
+    "pushed_at": "2027-01-01T07:44:39Z",
     "discovered_at": "2026-12-22T18:13:15.729Z"
   },
   "guireboko/telefone-sem-fio": {
@@ -37226,8 +37226,8 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-12-23T02:17:54Z",
-    "updated_at": "2026-12-23T02:25:02Z",
-    "pushed_at": "2026-12-31T13:40:22Z",
+    "updated_at": "2027-01-01T08:30:55Z",
+    "pushed_at": "2027-01-01T08:41:02Z",
     "discovered_at": "2026-12-23T06:19:25.418Z"
   },
   "xocothemes/unframed": {
@@ -38134,7 +38134,7 @@
     "license": "MIT",
     "created_at": "2026-12-27T02:00:20Z",
     "updated_at": "2026-12-28T00:10:27Z",
-    "pushed_at": "2026-12-30T02:36:20Z",
+    "pushed_at": "2027-01-01T09:28:37Z",
     "discovered_at": "2026-12-28T00:31:51.986Z"
   },
   "casoon/astro-components": {
@@ -38415,7 +38415,7 @@
     "license": "MIT",
     "created_at": "2026-12-03T03:51:45Z",
     "updated_at": "2026-12-28T12:51:56Z",
-    "pushed_at": "2027-01-01T00:38:56Z",
+    "pushed_at": "2027-01-01T11:01:56Z",
     "discovered_at": "2026-12-28T18:13:28.234Z"
   },
   "heydoobie/astro-theme-grow-spec": {
@@ -39034,7 +39034,7 @@
     "license": "MIT",
     "created_at": "2026-12-28T11:50:32Z",
     "updated_at": "2026-12-30T21:56:28Z",
-    "pushed_at": "2026-12-30T21:56:27Z",
+    "pushed_at": "2027-01-01T08:21:10Z",
     "discovered_at": "2026-12-31T00:28:18.578Z"
   },
   "koji-1009/starbind": {
@@ -39095,8 +39095,8 @@
     "language": "Astro",
     "license": "MIT",
     "created_at": "2026-12-31T10:54:37Z",
-    "updated_at": "2026-12-31T10:54:47Z",
-    "pushed_at": "2026-12-31T14:05:14Z",
+    "updated_at": "2027-01-01T12:11:59Z",
+    "pushed_at": "2027-01-01T12:13:54Z",
     "discovered_at": "2026-12-31T12:15:46.199Z"
   },
   "w3relay/astro-w3relay-starter": {
@@ -39173,5 +39173,51 @@
     "updated_at": "2027-01-01T04:29:33Z",
     "pushed_at": "2027-01-01T04:29:09Z",
     "discovered_at": "2027-01-01T06:20:10.587Z"
+  },
+  "alvipan/astro-ui": {
+    "name": "alvipan/astro-ui",
+    "url": "https://github.com/alvipan/astro-ui",
+    "description": "36 lightweight, modular, accessible UI components for Astro 5 & Tailwind CSS v4 with zero framework runtime.",
+    "stars": 1,
+    "forks": 0,
+    "topics": [
+      "astro",
+      "astro-component",
+      "design-system",
+      "rtl",
+      "tailwindcss-v4",
+      "ui-library"
+    ],
+    "language": "Astro",
+    "license": "MIT",
+    "created_at": "2026-12-25T17:11:41Z",
+    "updated_at": "2027-01-01T06:50:44Z",
+    "pushed_at": "2026-12-28T06:18:41Z",
+    "discovered_at": "2027-01-01T12:16:11.687Z"
+  },
+  "lifeodyssey/astro-theme-shiori": {
+    "name": "lifeodyssey/astro-theme-shiori",
+    "url": "https://github.com/lifeodyssey/astro-theme-shiori",
+    "description": "Shiori (栞) — A typography-first Astro 7 blog theme with trilingual i18n (en/ja/zh), MDX, KaTeX, Mermaid, Pagefind, and YAML config.",
+    "stars": 3,
+    "forks": 1,
+    "topics": [
+      "astro",
+      "astro-theme",
+      "blog",
+      "cloudflare-pages",
+      "hexo-migration",
+      "i18n",
+      "mdx",
+      "multilingual",
+      "retypeset",
+      "typography"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "created_at": "2026-02-01T12:27:25Z",
+    "updated_at": "2027-01-01T12:07:53Z",
+    "pushed_at": "2026-12-29T15:19:50Z",
+    "discovered_at": "2027-01-01T12:16:11.687Z"
   }
 }
